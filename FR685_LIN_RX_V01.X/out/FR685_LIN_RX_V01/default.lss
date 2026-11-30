@@ -1,0 +1,4107 @@
+
+default.elf:	file format elf32-pic
+
+Sections:
+Idx Name                       Size     VMA      Type
+  0                            00000000 00000000 
+  1 text6                      00000008 00000e4c TEXT
+  2 text7                      00000014 00000eb6 TEXT
+  3 text9                      00000006 00000e31 TEXT
+  4 text10                     00000006 00000e2e TEXT
+  5 text11                     00000006 00000e2b TEXT
+  6 text12                     00000006 00000e28 TEXT
+  7 text13                     00000006 00000e25 TEXT
+  8 text14                     00000006 00000e22 TEXT
+  9 text16                     00000008 00000e48 TEXT
+ 10 text17                     0000000a 00000e5f TEXT
+ 11 text18                     00000002 00000e1e TEXT
+ 12 text19                     00000012 00000ead TEXT
+ 13 text20                     00000008 00000e44 TEXT
+ 14 text21                     00000026 00000fd9 TEXT
+ 15 text22                     00000008 00000e40 TEXT
+ 16 text25                     00000018 00000f55 TEXT
+ 17 text26                     00000016 00000f02 TEXT
+ 18 text27                     00000028 00000fec TEXT
+ 19 text28                     00000008 00000e3c TEXT
+ 20 text29                     00000010 00000e9c TEXT
+ 21 text30                     0000000c 00000e82 TEXT
+ 22 text32                     0000000c 00000e7c TEXT
+ 23 text33                     0000000c 00000e76 TEXT
+ 24 text34                     0000000c 00000e70 TEXT
+ 25 text35                     0000000c 00000e6a TEXT
+ 26 text36                     0000000c 00000e64 TEXT
+ 27 text39                     00000010 00000e94 TEXT
+ 28 text45                     00000026 00000fc6 TEXT
+ 29 text46                     00000018 00000f49 TEXT
+ 30 text47                     00000018 00000f3d TEXT
+ 31 text48                     00000018 00000f31 TEXT
+ 32 text49                     00000018 00000f25 TEXT
+ 33 text50                     00000018 00000f19 TEXT
+ 34 text51                     00000018 00000f0d TEXT
+ 35 text52                     00000026 00000fb3 TEXT
+ 36 text53                     00000016 00000ef7 TEXT
+ 37 text54                     00000016 00000eec TEXT
+ 38 text55                     00000016 00000ee1 TEXT
+ 39 text56                     00000016 00000ed6 TEXT
+ 40 text57                     00000016 00000ecb TEXT
+ 41 text58                     00000016 00000ec0 TEXT
+ 42 text61                     0000001c 00000f61 TEXT
+ 43 text62                     0000000a 00000e5a TEXT
+ 44 text68                     0000000a 00000e55 TEXT
+ 45 text69                     0000000a 00000e50 TEXT
+ 46 text73                     00000026 00000fa0 TEXT
+ 47 text74                     00000006 00000e1f TEXT
+ 48 text76                     00000012 00000ea4 TEXT
+ 49 text80                     00000008 00000e38 TEXT
+ 50 text81                     00000002 00000e1d TEXT
+ 51 text82                     00000008 00000e34 TEXT
+ 52 text84                     00000020 00000f7e TEXT
+ 53 text85                     000004fa 00000583 TEXT
+ 54 text86                     00000002 00000e1c TEXT
+ 55 maintext                   00000024 00000f8e TEXT
+ 56 cstackCOMMON               0000000e 00000070 BSS
+ 57 inittext                   0000000c 00000e8e TEXT
+ 58 stringtext1                00000060 00000553 DATA
+ 59 intentry                   0000006e 00000004 TEXT
+ 60 end_init                   00000004 0000003b DATA
+ 61 cinit                      00000a2c 0000003d TEXT
+ 62 reset_vec                  00000004 00000000 DATA
+ 63 text15                     00000002 00000002 TEXT
+ 64 bssBANK0                   00000050 00000020 BSS
+ 65 bssBANK1                   00000037 000000a0 BSS
+ 66 idataBANK0                 00000002 00000003 DATA
+ 67 idataBANK1                 0000001e 00000f6f DATA
+ 68 clrtext                    0000000c 00000e88 TEXT
+ 69 dabs$0                     00000002 0000007e BSS
+ 70 _stray_data_0_             00000008 00008000 DATA
+ 71 _stray_data_1_             00000004 00008007 DATA
+ 72 .strtab                    00001de4 00000000 
+ 73 .symtab                    00001c20 00000000 
+ 74 .debug_abbrev              00000189 00000000 DEBUG
+ 75 .debug_info                00002d8f 00000000 DEBUG
+ 76 .debug_line                00000da5 00000000 DEBUG
+ 77 .debug_ranges              00000114 00000000 DEBUG
+ 78 .debug_pubnames            00000aef 00000000 DEBUG
+ 79 .debug_aranges             000004e8 00000000 DEBUG
+ 80 .note.microchip.deviceinfo 00000020 00000000 
+ 81 .shstrtab                  000002a9 00000000 
+
+Disassembly of section text6:
+
+00000e4c <_change_ID>:
+; _change_ID():
+; D:\yiming\00work\FR685_LIN_RX_V01.X\mcc_generated_files\LINDrivers/lin_app.c:50
+;     scheduleTable[2].cmd = 0x18U;
+     e4c: 18 30        	movlw	0x18
+     e4d: 21 00        	movlb	0x1
+     e4e: d2 00        	movwf	0x52
+; D:\yiming\00work\FR685_LIN_RX_V01.X\mcc_generated_files\LINDrivers/lin_app.c:51
+; }
+     e4f: 08 00        	return
+
+Disassembly of section text7:
+
+00000eb6 <__ptext7>:
+; _UART_RX_GuardInitialize():
+; D:\yiming\00work\FR685_LIN_RX_V01.X/uart_rx_guard.c:23
+;     uartRxOverflow = false;
+     eb6: 20 00        	movlb	0x0
+     eb7: c0 01        	clrf	0x40
+; D:\yiming\00work\FR685_LIN_RX_V01.X/uart_rx_guard.c:29
+;     EUSART_SetRxInterruptHandler(UART_RX_GuardISR);
+     eb8: 37 30        	movlw	0x37
+     eb9: f0 00        	movwf	0x70
+     eba: 07 30        	movlw	0x7
+     ebb: f1 00        	movwf	0x71
+     ebc: 8e 31        	movlp	0xe
+     ebd: 76 26        	call	0x676
+     ebe: 8e 31        	movlp	0xe
+; D:\yiming\00work\FR685_LIN_RX_V01.X/uart_rx_guard.c:30
+; }
+     ebf: 08 00        	return
+
+Disassembly of section text9:
+
+00000e31 <__ptext9>:
+; _LED_TURN_RIGHT_IS_ON():
+; D:\yiming\00work\FR685_LIN_RX_V01.X/LED.c:118
+;   return led_states[TURN_RIGHT];
+     e31: 20 00        	movlb	0x0
+     e32: 2d 08        	movf	0x2d, w
+; D:\yiming\00work\FR685_LIN_RX_V01.X/LED.c:119
+; }
+     e33: 08 00        	return
+
+Disassembly of section text10:
+
+00000e2e <__ptext10>:
+; __ptext10():
+; D:\yiming\00work\FR685_LIN_RX_V01.X/LED.c:100
+;   return led_states[TURN_LEFT];
+     e2e: 20 00        	movlb	0x0
+     e2f: 2c 08        	movf	0x2c, w
+; D:\yiming\00work\FR685_LIN_RX_V01.X/LED.c:101
+; }
+     e30: 08 00        	return
+
+Disassembly of section text11:
+
+00000e2b <__ptext11>:
+; _LED_POS_IS_ON():
+; D:\yiming\00work\FR685_LIN_RX_V01.X/LED.c:28
+;   return led_states[POS];
+     e2b: 20 00        	movlb	0x0
+     e2c: 28 08        	movf	0x28, w
+; D:\yiming\00work\FR685_LIN_RX_V01.X/LED.c:29
+; }
+     e2d: 08 00        	return
+
+Disassembly of section text12:
+
+00000e28 <__ptext12>:
+; __ptext12():
+; D:\yiming\00work\FR685_LIN_RX_V01.X/LED.c:64
+;   return led_states[LO_BEAM];
+     e28: 20 00        	movlb	0x0
+     e29: 2a 08        	movf	0x2a, w
+; D:\yiming\00work\FR685_LIN_RX_V01.X/LED.c:65
+; }
+     e2a: 08 00        	return
+
+Disassembly of section text13:
+
+00000e25 <__ptext13>:
+; __ptext13():
+; D:\yiming\00work\FR685_LIN_RX_V01.X/LED.c:82
+;   return led_states[HI_BEAM];
+     e25: 20 00        	movlb	0x0
+     e26: 2b 08        	movf	0x2b, w
+; D:\yiming\00work\FR685_LIN_RX_V01.X/LED.c:83
+; }
+     e27: 08 00        	return
+
+Disassembly of section text14:
+
+00000e22 <__ptext14>:
+; __end_of_EUSART_get_last_status():
+; D:\yiming\00work\FR685_LIN_RX_V01.X/LED.c:46
+;   return led_states[DRL];
+     e22: 20 00        	movlb	0x0
+     e23: 29 08        	movf	0x29, w
+; D:\yiming\00work\FR685_LIN_RX_V01.X/LED.c:47
+; }
+     e24: 08 00        	return
+
+Disassembly of section text16:
+
+00000e48 <__ptext16>:
+; __end_of_EUSART_is_tx_done():
+; D:\yiming\00work\FR685_LIN_RX_V01.X\mcc_generated_files/tmr0.c:105
+;     TMR0 = timer0ReloadVal;
+     e48: 20 00        	movlb	0x0
+     e49: 41 08        	movf	0x41, w
+     e4a: 95 00        	movwf	0x15
+; D:\yiming\00work\FR685_LIN_RX_V01.X\mcc_generated_files/tmr0.c:106
+; }
+     e4b: 08 00        	return
+
+Disassembly of section text17:
+
+00000e5f <__ptext17>:
+; __end_of_TMR0_WriteTimer():
+; D:\yiming\00work\FR685_LIN_RX_V01.X\mcc_generated_files/tmr0.c:91
+;     readVal = TMR0;
+     e5f: 20 00        	movlb	0x0
+     e60: 15 08        	movf	0x15, w
+     e61: f0 00        	movwf	0x70
+; D:\yiming\00work\FR685_LIN_RX_V01.X\mcc_generated_files/tmr0.c:93
+;     return readVal;
+     e62: 70 08        	movf	0x70, w
+; D:\yiming\00work\FR685_LIN_RX_V01.X\mcc_generated_files/tmr0.c:94
+; }
+     e63: 08 00        	return
+
+Disassembly of section text18:
+
+00000e1e <__ptext18>:
+; __ptext18():
+; D:\yiming\00work\FR685_LIN_RX_V01.X\mcc_generated_files/pin_manager.c:101
+; }
+     e1e: 08 00        	return
+
+Disassembly of section text19:
+
+00000ead <__ptext19>:
+; __ptext19():
+; D:\yiming\00work\FR685_LIN_RX_V01.X\mcc_generated_files/eusart.c:134
+;     return (eusartTxBufferRemaining ? true : false);
+     ead: 20 00        	movlb	0x0
+     eae: 46 08        	movf	0x46, w
+     eaf: 03 1d        	btfss	0x3, 0x2
+     eb0: b2 2e        	goto	0x6b2
+     eb1: b4 2e        	goto	0x6b4
+     eb2: 01 30        	movlw	0x1
+     eb3: b5 2e        	goto	0x6b5
+     eb4: 00 30        	movlw	0x0
+; D:\yiming\00work\FR685_LIN_RX_V01.X\mcc_generated_files/eusart.c:135
+; }
+     eb5: 08 00        	return
+
+Disassembly of section text20:
+
+00000e44 <__ptext20>:
+; _EUSART_is_tx_done():
+; D:\yiming\00work\FR685_LIN_RX_V01.X\mcc_generated_files/eusart.c:144
+;     return TXSTAbits.TRMT;
+     e44: 23 00        	movlb	0x3
+     e45: 1e 0c        	rrf	0x1e, w
+     e46: 01 39        	andlw	0x1
+; D:\yiming\00work\FR685_LIN_RX_V01.X\mcc_generated_files/eusart.c:145
+; }
+     e47: 08 00        	return
+
+Disassembly of section text21:
+
+00000fd9 <__ptext21>:
+; __end_of_drlOff_PosOn():
+; D:\yiming\00work\FR685_LIN_RX_V01.X\mcc_generated_files/mcc.c:53
+;     PIN_MANAGER_Initialize();
+     fd9: 87 31        	movlp	0x7
+     fda: 53 27        	call	0x753
+     fdb: 8f 31        	movlp	0xf
+; D:\yiming\00work\FR685_LIN_RX_V01.X\mcc_generated_files/mcc.c:54
+;     OSCILLATOR_Initialize();
+     fdc: 8f 31        	movlp	0xf
+     fdd: 55 27        	call	0x755
+     fde: 8f 31        	movlp	0xf
+; D:\yiming\00work\FR685_LIN_RX_V01.X\mcc_generated_files/mcc.c:55
+;     WDT_Initialize();
+     fdf: 8e 31        	movlp	0xe
+     fe0: 40 26        	call	0x640
+     fe1: 8f 31        	movlp	0xf
+; D:\yiming\00work\FR685_LIN_RX_V01.X\mcc_generated_files/mcc.c:56
+;     TMR0_Initialize();
+     fe2: 87 31        	movlp	0x7
+     fe3: e1 27        	call	0x7e1
+     fe4: 8f 31        	movlp	0xf
+; D:\yiming\00work\FR685_LIN_RX_V01.X\mcc_generated_files/mcc.c:57
+;     EUSART_Initialize();
+     fe5: 84 31        	movlp	0x4
+     fe6: 72 24        	call	0x472
+     fe7: 8f 31        	movlp	0xf
+; D:\yiming\00work\FR685_LIN_RX_V01.X\mcc_generated_files/mcc.c:58
+;     LIN_Slave_Initialize();
+     fe8: 8f 31        	movlp	0xf
+     fe9: 02 27        	call	0x702
+     fea: 8f 31        	movlp	0xf
+; D:\yiming\00work\FR685_LIN_RX_V01.X\mcc_generated_files/mcc.c:59
+; }
+     feb: 08 00        	return
+
+Disassembly of section text22:
+
+00000e40 <__ptext22>:
+; _WDT_Initialize():
+; D:\yiming\00work\FR685_LIN_RX_V01.X\mcc_generated_files/mcc.c:78
+;     WDTCON = 0x16;
+     e40: 16 30        	movlw	0x16
+     e41: 21 00        	movlb	0x1
+     e42: 97 00        	movwf	0x17
+; D:\yiming\00work\FR685_LIN_RX_V01.X\mcc_generated_files/mcc.c:79
+; }
+     e43: 08 00        	return
+
+Disassembly of section text25:
+
+00000f55 <__ptext25>:
+; _OSCILLATOR_Initialize():
+; D:\yiming\00work\FR685_LIN_RX_V01.X\mcc_generated_files/mcc.c:64
+;     OSCCON = 0x70;
+     f55: 70 30        	movlw	0x70
+     f56: 21 00        	movlb	0x1
+     f57: 99 00        	movwf	0x19
+; D:\yiming\00work\FR685_LIN_RX_V01.X\mcc_generated_files/mcc.c:66
+;     OSCTUNE = 0x00;
+     f58: 98 01        	clrf	0x18
+; D:\yiming\00work\FR685_LIN_RX_V01.X\mcc_generated_files/mcc.c:68
+;     BORCON = 0x00;
+     f59: 22 00        	movlb	0x2
+     f5a: 96 01        	clrf	0x16
+; D:\yiming\00work\FR685_LIN_RX_V01.X\mcc_generated_files/mcc.c:72
+;     }
+     f5b: 21 00        	movlb	0x1
+     f5c: 1a 1f        	btfss	0x1a, 0x6
+     f5d: 5f 2f        	goto	0x75f
+     f5e: 60 2f        	goto	0x760
+     f5f: 5b 2f        	goto	0x75b
+; D:\yiming\00work\FR685_LIN_RX_V01.X\mcc_generated_files/mcc.c:73
+; }
+     f60: 08 00        	return
+
+Disassembly of section text26:
+
+00000f02 <__ptext26>:
+; __ptext26():
+; D:\yiming\00work\FR685_LIN_RX_V01.X\mcc_generated_files\LINDrivers/lin_app.c:46
+;   LIN_init(TABLE_SIZE, scheduleTable, processLIN);
+     f02: c8 30        	movlw	0xc8
+     f03: f2 00        	movwf	0x72
+     f04: 69 30        	movlw	0x69
+     f05: f3 00        	movwf	0x73
+     f06: 06 30        	movlw	0x6
+     f07: f4 00        	movwf	0x74
+     f08: 03 30        	movlw	0x3
+     f09: 8f 31        	movlp	0xf
+     f0a: ec 27        	call	0x7ec
+     f0b: 8f 31        	movlp	0xf
+; D:\yiming\00work\FR685_LIN_RX_V01.X\mcc_generated_files\LINDrivers/lin_app.c:47
+; }
+     f0c: 08 00        	return
+
+Disassembly of section text27:
+
+00000fec <__ptext27>:
+; __ptext27():
+; D:\yiming\00work\FR685_LIN_RX_V01.X\mcc_generated_files\LINDrivers/lin_slave.c:61
+; void LIN_init(uint8_t tableLength, const lin_rx_cmd_t *command, void (*processData)(void))
+     fec: f5 00        	movwf	0x75
+; D:\yiming\00work\FR685_LIN_RX_V01.X\mcc_generated_files\LINDrivers/lin_slave.c:64
+;     LIN_rxCommand = command; //scheduleTable
+     fed: 72 08        	movf	0x72, w
+     fee: 20 00        	movlb	0x0
+     fef: d1 00        	movwf	0x51
+; D:\yiming\00work\FR685_LIN_RX_V01.X\mcc_generated_files\LINDrivers/lin_slave.c:65
+;     LIN_rxCommandLength = tableLength;
+     ff0: 75 08        	movf	0x75, w
+     ff1: d0 00        	movwf	0x50
+; D:\yiming\00work\FR685_LIN_RX_V01.X\mcc_generated_files\LINDrivers/lin_slave.c:66
+;     LIN_processData = processData;
+     ff2: 74 08        	movf	0x74, w
+     ff3: bf 00        	movwf	0x3f
+     ff4: 73 08        	movf	0x73, w
+     ff5: be 00        	movwf	0x3e
+; D:\yiming\00work\FR685_LIN_RX_V01.X\mcc_generated_files\LINDrivers/lin_slave.c:68
+;     LIN_stopTimer();
+     ff6: 8e 31        	movlp	0xe
+     ff7: 3c 26        	call	0x63c
+     ff8: 8f 31        	movlp	0xf
+; D:\yiming\00work\FR685_LIN_RX_V01.X\mcc_generated_files\LINDrivers/lin_slave.c:71
+;     LIN_enableRx();
+     ff9: 8e 31        	movlp	0xe
+     ffa: 55 26        	call	0x655
+     ffb: 8f 31        	movlp	0xf
+; D:\yiming\00work\FR685_LIN_RX_V01.X\mcc_generated_files\LINDrivers/lin_slave.c:72
+;     LIN_setTimerHandler();
+     ffc: 8e 31        	movlp	0xe
+     ffd: 9c 26        	call	0x69c
+     ffe: 8f 31        	movlp	0xf
+; D:\yiming\00work\FR685_LIN_RX_V01.X\mcc_generated_files\LINDrivers/lin_slave.c:73
+; }
+     fff: 08 00        	return
+
+Disassembly of section text28:
+
+00000e3c <__ptext28>:
+; __ptext28():
+; D:\yiming\00work\FR685_LIN_RX_V01.X\mcc_generated_files\LINDrivers/lin_slave.c:428
+;     CountCallBack = 0;
+     e3c: 20 00        	movlb	0x0
+     e3d: ce 01        	clrf	0x4e
+; D:\yiming\00work\FR685_LIN_RX_V01.X\mcc_generated_files\LINDrivers/lin_slave.c:429
+;     LIN_timerRunning = false;
+     e3e: cf 01        	clrf	0x4f
+; D:\yiming\00work\FR685_LIN_RX_V01.X\mcc_generated_files\LINDrivers/lin_slave.c:430
+; }
+     e3f: 08 00        	return
+
+Disassembly of section text29:
+
+00000e9c <__ptext29>:
+; _LIN_setTimerHandler():
+; D:\yiming\00work\FR685_LIN_RX_V01.X\mcc_generated_files\LINDrivers/lin_slave.c:422
+;     TMR0_SetInterruptHandler(LIN_timerHandler);
+     e9c: 83 30        	movlw	0x83
+     e9d: f0 00        	movwf	0x70
+     e9e: 05 30        	movlw	0x5
+     e9f: f1 00        	movwf	0x71
+     ea0: 8e 31        	movlp	0xe
+     ea1: 82 26        	call	0x682
+     ea2: 8e 31        	movlp	0xe
+; D:\yiming\00work\FR685_LIN_RX_V01.X\mcc_generated_files\LINDrivers/lin_slave.c:423
+; }
+     ea3: 08 00        	return
+
+Disassembly of section text30:
+
+00000e82 <__ptext30>:
+; __end_of_EUSART_SetTxInterruptHandler():
+; D:\yiming\00work\FR685_LIN_RX_V01.X\mcc_generated_files/tmr0.c:126
+;     TMR0_InterruptHandler = InterruptHandler;
+     e82: 71 08        	movf	0x71, w
+     e83: 20 00        	movlb	0x0
+     e84: b1 00        	movwf	0x31
+     e85: 70 08        	movf	0x70, w
+     e86: b0 00        	movwf	0x30
+; D:\yiming\00work\FR685_LIN_RX_V01.X\mcc_generated_files/tmr0.c:127
+; }
+     e87: 08 00        	return
+
+Disassembly of section text32:
+
+00000e7c <__ptext32>:
+; __end_of_EUSART_SetRxInterruptHandler():
+; D:\yiming\00work\FR685_LIN_RX_V01.X\mcc_generated_files/eusart.c:277
+;     EUSART_TxDefaultInterruptHandler = interruptHandler;
+     e7c: 71 08        	movf	0x71, w
+     e7d: 20 00        	movlb	0x0
+     e7e: bb 00        	movwf	0x3b
+     e7f: 70 08        	movf	0x70, w
+     e80: ba 00        	movwf	0x3a
+; D:\yiming\00work\FR685_LIN_RX_V01.X\mcc_generated_files/eusart.c:278
+; }
+     e81: 08 00        	return
+
+Disassembly of section text33:
+
+00000e76 <__ptext33>:
+; _EUSART_SetRxInterruptHandler():
+; D:\yiming\00work\FR685_LIN_RX_V01.X\mcc_generated_files/eusart.c:281
+;     EUSART_RxDefaultInterruptHandler = interruptHandler;
+     e76: 71 08        	movf	0x71, w
+     e77: 20 00        	movlb	0x0
+     e78: b9 00        	movwf	0x39
+     e79: 70 08        	movf	0x70, w
+     e7a: b8 00        	movwf	0x38
+; D:\yiming\00work\FR685_LIN_RX_V01.X\mcc_generated_files/eusart.c:282
+; }
+     e7b: 08 00        	return
+
+Disassembly of section text34:
+
+00000e70 <__ptext34>:
+; _EUSART_SetOverrunErrorHandler():
+; D:\yiming\00work\FR685_LIN_RX_V01.X\mcc_generated_files/eusart.c:269
+;     EUSART_OverrunErrorHandler = interruptHandler;
+     e70: 71 08        	movf	0x71, w
+     e71: 20 00        	movlb	0x0
+     e72: b5 00        	movwf	0x35
+     e73: 70 08        	movf	0x70, w
+     e74: b4 00        	movwf	0x34
+; D:\yiming\00work\FR685_LIN_RX_V01.X\mcc_generated_files/eusart.c:270
+; }
+     e75: 08 00        	return
+
+Disassembly of section text35:
+
+00000e6a <__ptext35>:
+; _EUSART_SetFramingErrorHandler():
+; D:\yiming\00work\FR685_LIN_RX_V01.X\mcc_generated_files/eusart.c:265
+;     EUSART_FramingErrorHandler = interruptHandler;
+     e6a: 71 08        	movf	0x71, w
+     e6b: 20 00        	movlb	0x0
+     e6c: b7 00        	movwf	0x37
+     e6d: 70 08        	movf	0x70, w
+     e6e: b6 00        	movwf	0x36
+; D:\yiming\00work\FR685_LIN_RX_V01.X\mcc_generated_files/eusart.c:266
+; }
+     e6f: 08 00        	return
+
+Disassembly of section text36:
+
+00000e64 <__ptext36>:
+; __ptext36():
+; D:\yiming\00work\FR685_LIN_RX_V01.X\mcc_generated_files/eusart.c:273
+;     EUSART_ErrorHandler = interruptHandler;
+     e64: 71 08        	movf	0x71, w
+     e65: 20 00        	movlb	0x0
+     e66: b3 00        	movwf	0x33
+     e67: 70 08        	movf	0x70, w
+     e68: b2 00        	movwf	0x32
+; D:\yiming\00work\FR685_LIN_RX_V01.X\mcc_generated_files/eusart.c:274
+; }
+     e69: 08 00        	return
+
+Disassembly of section text39:
+
+00000e94 <_feedbacksignal>:
+; _feedbacksignal():
+; D:\yiming\00work\FR685_LIN_RX_V01.X/board.c:64
+;   ID_18_Data[1] = data[1] & 0x07U;
+     e94: 70 0a        	incf	0x70, w
+     e95: 86 00        	movwf	0x6
+     e96: 87 01        	clrf	0x7
+     e97: 01 08        	movf	0x1, w
+     e98: 07 39        	andlw	0x7
+     e99: 21 00        	movlb	0x1
+     e9a: c1 00        	movwf	0x41
+; D:\yiming\00work\FR685_LIN_RX_V01.X/board.c:65
+; }
+     e9b: 08 00        	return
+
+Disassembly of section text45:
+
+00000fc6 <_drlOff_PosOn>:
+; _drlOff_PosOn():
+; D:\yiming\00work\FR685_LIN_RX_V01.X/LED.c:232
+;   led.drl.off();
+     fc6: 5b 30        	movlw	0x5b
+     fc7: 84 00        	movwf	0x4
+     fc8: 85 30        	movlw	0x85
+     fc9: 85 00        	movwf	0x5
+     fca: 01 3f        	moviw	1[FSR0]
+     fcb: 8a 00        	movwf	0xa
+     fcc: 00 3f        	moviw	0[FSR0]
+     fcd: 0a 00        	callw
+     fce: 8f 31        	movlp	0xf
+; D:\yiming\00work\FR685_LIN_RX_V01.X/LED.c:233
+;   led.pos.on();
+     fcf: 53 30        	movlw	0x53
+     fd0: 84 00        	movwf	0x4
+     fd1: 85 30        	movlw	0x85
+     fd2: 85 00        	movwf	0x5
+     fd3: 01 3f        	moviw	1[FSR0]
+     fd4: 8a 00        	movwf	0xa
+     fd5: 00 3f        	moviw	0[FSR0]
+     fd6: 0a 00        	callw
+     fd7: 8f 31        	movlp	0xf
+; D:\yiming\00work\FR685_LIN_RX_V01.X/LED.c:234
+; }
+     fd8: 08 00        	return
+
+Disassembly of section text46:
+
+00000f49 <__ptext46>:
+; __ptext46():
+; D:\yiming\00work\FR685_LIN_RX_V01.X/LED.c:86
+;   if (led_states[TURN_LEFT] == LED_OFF) {
+     f49: 20 00        	movlb	0x0
+     f4a: 2c 08        	movf	0x2c, w
+     f4b: 03 1d        	btfss	0x3, 0x2
+     f4c: 4e 2f        	goto	0x74e
+     f4d: 4f 2f        	goto	0x74f
+     f4e: 54 2f        	goto	0x754
+; D:\yiming\00work\FR685_LIN_RX_V01.X/LED.c:87
+;     LED5_SetHigh();
+     f4f: 22 00        	movlb	0x2
+     f50: 8d 14        	bsf	0xd, 0x1
+; D:\yiming\00work\FR685_LIN_RX_V01.X/LED.c:88
+;     led_states[TURN_LEFT] = LED_ON;
+     f51: 01 30        	movlw	0x1
+     f52: 20 00        	movlb	0x0
+     f53: ac 00        	movwf	0x2c
+; D:\yiming\00work\FR685_LIN_RX_V01.X/LED.c:90
+; }
+     f54: 08 00        	return
+
+Disassembly of section text47:
+
+00000f3d <__ptext47>:
+; _HI_BEAM_ON():
+; D:\yiming\00work\FR685_LIN_RX_V01.X/LED.c:68
+;   if (led_states[HI_BEAM] == LED_OFF) {
+     f3d: 20 00        	movlb	0x0
+     f3e: 2b 08        	movf	0x2b, w
+     f3f: 03 1d        	btfss	0x3, 0x2
+     f40: 42 2f        	goto	0x742
+     f41: 43 2f        	goto	0x743
+     f42: 48 2f        	goto	0x748
+; D:\yiming\00work\FR685_LIN_RX_V01.X/LED.c:69
+;     LED4_SetHigh();
+     f43: 22 00        	movlb	0x2
+     f44: 0d 15        	bsf	0xd, 0x2
+; D:\yiming\00work\FR685_LIN_RX_V01.X/LED.c:70
+;     led_states[HI_BEAM] = LED_ON;
+     f45: 01 30        	movlw	0x1
+     f46: 20 00        	movlb	0x0
+     f47: ab 00        	movwf	0x2b
+; D:\yiming\00work\FR685_LIN_RX_V01.X/LED.c:72
+; }
+     f48: 08 00        	return
+
+Disassembly of section text48:
+
+00000f31 <__ptext48>:
+; __end_of_DRL_ON():
+; D:\yiming\00work\FR685_LIN_RX_V01.X/LED.c:50
+;   if (led_states[LO_BEAM] == LED_OFF) {
+     f31: 20 00        	movlb	0x0
+     f32: 2a 08        	movf	0x2a, w
+     f33: 03 1d        	btfss	0x3, 0x2
+     f34: 36 2f        	goto	0x736
+     f35: 37 2f        	goto	0x737
+     f36: 3c 2f        	goto	0x73c
+; D:\yiming\00work\FR685_LIN_RX_V01.X/LED.c:51
+;     LED3_SetHigh();
+     f37: 22 00        	movlb	0x2
+     f38: 8d 15        	bsf	0xd, 0x3
+; D:\yiming\00work\FR685_LIN_RX_V01.X/LED.c:52
+;     led_states[LO_BEAM] = LED_ON;
+     f39: 01 30        	movlw	0x1
+     f3a: 20 00        	movlb	0x0
+     f3b: aa 00        	movwf	0x2a
+; D:\yiming\00work\FR685_LIN_RX_V01.X/LED.c:54
+; }
+     f3c: 08 00        	return
+
+Disassembly of section text49:
+
+00000f25 <__ptext49>:
+; __ptext49():
+; D:\yiming\00work\FR685_LIN_RX_V01.X/LED.c:32
+;   if (led_states[DRL] == LED_OFF) {
+     f25: 20 00        	movlb	0x0
+     f26: 29 08        	movf	0x29, w
+     f27: 03 1d        	btfss	0x3, 0x2
+     f28: 2a 2f        	goto	0x72a
+     f29: 2b 2f        	goto	0x72b
+     f2a: 30 2f        	goto	0x730
+; D:\yiming\00work\FR685_LIN_RX_V01.X/LED.c:33
+;     LED2_SetHigh();
+     f2b: 22 00        	movlb	0x2
+     f2c: 0d 16        	bsf	0xd, 0x4
+; D:\yiming\00work\FR685_LIN_RX_V01.X/LED.c:34
+;     led_states[DRL] = LED_ON;
+     f2d: 01 30        	movlw	0x1
+     f2e: 20 00        	movlb	0x0
+     f2f: a9 00        	movwf	0x29
+; D:\yiming\00work\FR685_LIN_RX_V01.X/LED.c:36
+; }
+     f30: 08 00        	return
+
+Disassembly of section text50:
+
+00000f19 <__ptext50>:
+; __ptext50():
+; D:\yiming\00work\FR685_LIN_RX_V01.X/LED.c:14
+;   if (led_states[POS] == LED_OFF) {
+     f19: 20 00        	movlb	0x0
+     f1a: 28 08        	movf	0x28, w
+     f1b: 03 1d        	btfss	0x3, 0x2
+     f1c: 1e 2f        	goto	0x71e
+     f1d: 1f 2f        	goto	0x71f
+     f1e: 24 2f        	goto	0x724
+; D:\yiming\00work\FR685_LIN_RX_V01.X/LED.c:15
+;     LED1_SetHigh();
+     f1f: 22 00        	movlb	0x2
+     f20: 8d 16        	bsf	0xd, 0x5
+; D:\yiming\00work\FR685_LIN_RX_V01.X/LED.c:16
+;     led_states[POS] = LED_ON;
+     f21: 01 30        	movlw	0x1
+     f22: 20 00        	movlb	0x0
+     f23: a8 00        	movwf	0x28
+; D:\yiming\00work\FR685_LIN_RX_V01.X/LED.c:18
+; }
+     f24: 08 00        	return
+
+Disassembly of section text51:
+
+00000f0d <__ptext51>:
+; _TURN_RIGHT_ON():
+; D:\yiming\00work\FR685_LIN_RX_V01.X/LED.c:104
+;   if (led_states[TURN_RIGHT] == LED_OFF) {
+     f0d: 20 00        	movlb	0x0
+     f0e: 2d 08        	movf	0x2d, w
+     f0f: 03 1d        	btfss	0x3, 0x2
+     f10: 12 2f        	goto	0x712
+     f11: 13 2f        	goto	0x713
+     f12: 18 2f        	goto	0x718
+; D:\yiming\00work\FR685_LIN_RX_V01.X/LED.c:105
+;     LED6_SetHigh();
+     f13: 22 00        	movlb	0x2
+     f14: 0d 14        	bsf	0xd, 0x0
+; D:\yiming\00work\FR685_LIN_RX_V01.X/LED.c:106
+;     led_states[TURN_RIGHT] = LED_ON;
+     f15: 01 30        	movlw	0x1
+     f16: 20 00        	movlb	0x0
+     f17: ad 00        	movwf	0x2d
+; D:\yiming\00work\FR685_LIN_RX_V01.X/LED.c:108
+; }
+     f18: 08 00        	return
+
+Disassembly of section text52:
+
+00000fb3 <_drlOff_PosOff>:
+; __end_of_LIN_breakCheck():
+; D:\yiming\00work\FR685_LIN_RX_V01.X/LED.c:222
+;   led.drl.off();
+     fb3: 5b 30        	movlw	0x5b
+     fb4: 84 00        	movwf	0x4
+     fb5: 85 30        	movlw	0x85
+     fb6: 85 00        	movwf	0x5
+     fb7: 01 3f        	moviw	1[FSR0]
+     fb8: 8a 00        	movwf	0xa
+     fb9: 00 3f        	moviw	0[FSR0]
+     fba: 0a 00        	callw
+     fbb: 8f 31        	movlp	0xf
+; D:\yiming\00work\FR685_LIN_RX_V01.X/LED.c:223
+;   led.pos.off();
+     fbc: 55 30        	movlw	0x55
+     fbd: 84 00        	movwf	0x4
+     fbe: 85 30        	movlw	0x85
+     fbf: 85 00        	movwf	0x5
+     fc0: 01 3f        	moviw	1[FSR0]
+     fc1: 8a 00        	movwf	0xa
+     fc2: 00 3f        	moviw	0[FSR0]
+     fc3: 0a 00        	callw
+     fc4: 8f 31        	movlp	0xf
+; D:\yiming\00work\FR685_LIN_RX_V01.X/LED.c:224
+; }
+     fc5: 08 00        	return
+
+Disassembly of section text53:
+
+00000ef7 <__ptext53>:
+; __ptext53():
+; D:\yiming\00work\FR685_LIN_RX_V01.X/LED.c:93
+;   if (led_states[TURN_LEFT] != LED_OFF) {
+     ef7: 20 00        	movlb	0x0
+     ef8: 2c 08        	movf	0x2c, w
+     ef9: 03 19        	btfsc	0x3, 0x2
+     efa: fc 2e        	goto	0x6fc
+     efb: fd 2e        	goto	0x6fd
+     efc: 01 2f        	goto	0x701
+; D:\yiming\00work\FR685_LIN_RX_V01.X/LED.c:94
+;     LED5_SetLow();
+     efd: 22 00        	movlb	0x2
+     efe: 8d 10        	bcf	0xd, 0x1
+; D:\yiming\00work\FR685_LIN_RX_V01.X/LED.c:95
+;     led_states[TURN_LEFT] = LED_OFF;
+     eff: 20 00        	movlb	0x0
+     f00: ac 01        	clrf	0x2c
+; D:\yiming\00work\FR685_LIN_RX_V01.X/LED.c:97
+; }
+     f01: 08 00        	return
+
+Disassembly of section text54:
+
+00000eec <__ptext54>:
+; _HI_BEAM_OFF():
+; D:\yiming\00work\FR685_LIN_RX_V01.X/LED.c:75
+;   if (led_states[HI_BEAM] != LED_OFF) {
+     eec: 20 00        	movlb	0x0
+     eed: 2b 08        	movf	0x2b, w
+     eee: 03 19        	btfsc	0x3, 0x2
+     eef: f1 2e        	goto	0x6f1
+     ef0: f2 2e        	goto	0x6f2
+     ef1: f6 2e        	goto	0x6f6
+; D:\yiming\00work\FR685_LIN_RX_V01.X/LED.c:76
+;     LED4_SetLow();
+     ef2: 22 00        	movlb	0x2
+     ef3: 0d 11        	bcf	0xd, 0x2
+; D:\yiming\00work\FR685_LIN_RX_V01.X/LED.c:77
+;     led_states[HI_BEAM] = LED_OFF;
+     ef4: 20 00        	movlb	0x0
+     ef5: ab 01        	clrf	0x2b
+; D:\yiming\00work\FR685_LIN_RX_V01.X/LED.c:79
+; }
+     ef6: 08 00        	return
+
+Disassembly of section text55:
+
+00000ee1 <__ptext55>:
+; _LO_BEAM_OFF():
+; D:\yiming\00work\FR685_LIN_RX_V01.X/LED.c:57
+;   if (led_states[LO_BEAM] != LED_OFF) {
+     ee1: 20 00        	movlb	0x0
+     ee2: 2a 08        	movf	0x2a, w
+     ee3: 03 19        	btfsc	0x3, 0x2
+     ee4: e6 2e        	goto	0x6e6
+     ee5: e7 2e        	goto	0x6e7
+     ee6: eb 2e        	goto	0x6eb
+; D:\yiming\00work\FR685_LIN_RX_V01.X/LED.c:58
+;     LED3_SetLow();
+     ee7: 22 00        	movlb	0x2
+     ee8: 8d 11        	bcf	0xd, 0x3
+; D:\yiming\00work\FR685_LIN_RX_V01.X/LED.c:59
+;     led_states[LO_BEAM] = LED_OFF;
+     ee9: 20 00        	movlb	0x0
+     eea: aa 01        	clrf	0x2a
+; D:\yiming\00work\FR685_LIN_RX_V01.X/LED.c:61
+; }
+     eeb: 08 00        	return
+
+Disassembly of section text56:
+
+00000ed6 <__ptext56>:
+; __ptext56():
+; D:\yiming\00work\FR685_LIN_RX_V01.X/LED.c:39
+;   if (led_states[DRL] != LED_OFF) {
+     ed6: 20 00        	movlb	0x0
+     ed7: 29 08        	movf	0x29, w
+     ed8: 03 19        	btfsc	0x3, 0x2
+     ed9: db 2e        	goto	0x6db
+     eda: dc 2e        	goto	0x6dc
+     edb: e0 2e        	goto	0x6e0
+; D:\yiming\00work\FR685_LIN_RX_V01.X/LED.c:40
+;     LED2_SetLow();
+     edc: 22 00        	movlb	0x2
+     edd: 0d 12        	bcf	0xd, 0x4
+; D:\yiming\00work\FR685_LIN_RX_V01.X/LED.c:41
+;     led_states[DRL] = LED_OFF;
+     ede: 20 00        	movlb	0x0
+     edf: a9 01        	clrf	0x29
+; D:\yiming\00work\FR685_LIN_RX_V01.X/LED.c:43
+; }
+     ee0: 08 00        	return
+
+Disassembly of section text57:
+
+00000ecb <__ptext57>:
+; _POS_OFF():
+; D:\yiming\00work\FR685_LIN_RX_V01.X/LED.c:21
+;   if (led_states[POS] != LED_OFF) {
+     ecb: 20 00        	movlb	0x0
+     ecc: 28 08        	movf	0x28, w
+     ecd: 03 19        	btfsc	0x3, 0x2
+     ece: d0 2e        	goto	0x6d0
+     ecf: d1 2e        	goto	0x6d1
+     ed0: d5 2e        	goto	0x6d5
+; D:\yiming\00work\FR685_LIN_RX_V01.X/LED.c:22
+;     LED1_SetLow();
+     ed1: 22 00        	movlb	0x2
+     ed2: 8d 12        	bcf	0xd, 0x5
+; D:\yiming\00work\FR685_LIN_RX_V01.X/LED.c:23
+;     led_states[POS] = LED_OFF;
+     ed3: 20 00        	movlb	0x0
+     ed4: a8 01        	clrf	0x28
+; D:\yiming\00work\FR685_LIN_RX_V01.X/LED.c:25
+; }
+     ed5: 08 00        	return
+
+Disassembly of section text58:
+
+00000ec0 <__ptext58>:
+; __end_of_UART_RX_GuardInitialize():
+; D:\yiming\00work\FR685_LIN_RX_V01.X/LED.c:111
+;   if (led_states[TURN_RIGHT] != LED_OFF) {
+     ec0: 20 00        	movlb	0x0
+     ec1: 2d 08        	movf	0x2d, w
+     ec2: 03 19        	btfsc	0x3, 0x2
+     ec3: c5 2e        	goto	0x6c5
+     ec4: c6 2e        	goto	0x6c6
+     ec5: ca 2e        	goto	0x6ca
+; D:\yiming\00work\FR685_LIN_RX_V01.X/LED.c:112
+;     LED6_SetLow();
+     ec6: 22 00        	movlb	0x2
+     ec7: 0d 10        	bcf	0xd, 0x0
+; D:\yiming\00work\FR685_LIN_RX_V01.X/LED.c:113
+;     led_states[TURN_RIGHT] = LED_OFF;
+     ec8: 20 00        	movlb	0x0
+     ec9: ad 01        	clrf	0x2d
+; D:\yiming\00work\FR685_LIN_RX_V01.X/LED.c:115
+; }
+     eca: 08 00        	return
+
+Disassembly of section text61:
+
+00000f61 <__ptext61>:
+; __end_of_OSCILLATOR_Initialize():
+; D:\yiming\00work\FR685_LIN_RX_V01.X\mcc_generated_files\LINDrivers/lin_slave.c:378
+; void LIN_startTimer(uint8_t timeout)
+     f61: f1 00        	movwf	0x71
+; D:\yiming\00work\FR685_LIN_RX_V01.X\mcc_generated_files\LINDrivers/lin_slave.c:381
+;     LIN_timeout = timeout;
+     f62: 71 08        	movf	0x71, w
+     f63: 20 00        	movlb	0x0
+     f64: ef 00        	movwf	0x6f
+; D:\yiming\00work\FR685_LIN_RX_V01.X\mcc_generated_files\LINDrivers/lin_slave.c:382
+;     TMR0_WriteTimer(0);
+     f65: 00 30        	movlw	0x0
+     f66: 8e 31        	movlp	0xe
+     f67: 5a 26        	call	0x65a
+     f68: 8f 31        	movlp	0xf
+; D:\yiming\00work\FR685_LIN_RX_V01.X\mcc_generated_files\LINDrivers/lin_slave.c:383
+;     NOP();
+     f69: 00 00        	nop
+; D:\yiming\00work\FR685_LIN_RX_V01.X\mcc_generated_files\LINDrivers/lin_slave.c:384
+;     LIN_timerRunning = true;
+     f6a: 01 30        	movlw	0x1
+     f6b: 20 00        	movlb	0x0
+     f6c: cf 00        	movwf	0x4f
+; D:\yiming\00work\FR685_LIN_RX_V01.X\mcc_generated_files\LINDrivers/lin_slave.c:385
+;     CountCallBack = 0;
+     f6d: ce 01        	clrf	0x4e
+; D:\yiming\00work\FR685_LIN_RX_V01.X\mcc_generated_files\LINDrivers/lin_slave.c:386
+; }
+     f6e: 08 00        	return
+
+Disassembly of section text62:
+
+00000e5a <__ptext62>:
+; _TMR0_WriteTimer():
+; D:\yiming\00work\FR685_LIN_RX_V01.X\mcc_generated_files/tmr0.c:96
+; void TMR0_WriteTimer(uint8_t timerVal)
+     e5a: f0 00        	movwf	0x70
+; D:\yiming\00work\FR685_LIN_RX_V01.X\mcc_generated_files/tmr0.c:99
+;     TMR0 = timerVal;
+     e5b: 70 08        	movf	0x70, w
+     e5c: 20 00        	movlb	0x0
+     e5d: 95 00        	movwf	0x15
+; D:\yiming\00work\FR685_LIN_RX_V01.X\mcc_generated_files/tmr0.c:100
+; }
+     e5e: 08 00        	return
+
+Disassembly of section text68:
+
+00000e55 <__ptext68>:
+; __end_of_LIN_disableRx():
+; D:\yiming\00work\FR685_LIN_RX_V01.X\mcc_generated_files\LINDrivers/lin_slave.c:435
+;     RCSTAbits.CREN = 1;
+     e55: 23 00        	movlb	0x3
+     e56: 1d 16        	bsf	0x1d, 0x4
+; D:\yiming\00work\FR685_LIN_RX_V01.X\mcc_generated_files\LINDrivers/lin_slave.c:436
+;     PIE1bits.RCIE = 1;
+     e57: 21 00        	movlb	0x1
+     e58: 91 16        	bsf	0x11, 0x5
+; D:\yiming\00work\FR685_LIN_RX_V01.X\mcc_generated_files\LINDrivers/lin_slave.c:437
+; }
+     e59: 08 00        	return
+
+Disassembly of section text69:
+
+00000e50 <__ptext69>:
+; __end_of_change_ID():
+; D:\yiming\00work\FR685_LIN_RX_V01.X\mcc_generated_files\LINDrivers/lin_slave.c:442
+;     RCSTAbits.CREN = 0;
+     e50: 23 00        	movlb	0x3
+     e51: 1d 12        	bcf	0x1d, 0x4
+; D:\yiming\00work\FR685_LIN_RX_V01.X\mcc_generated_files\LINDrivers/lin_slave.c:443
+;     PIE1bits.RCIE = 0;
+     e52: 21 00        	movlb	0x1
+     e53: 91 12        	bcf	0x11, 0x5
+; D:\yiming\00work\FR685_LIN_RX_V01.X\mcc_generated_files\LINDrivers/lin_slave.c:444
+; }
+     e54: 08 00        	return
+
+Disassembly of section text73:
+
+00000fa0 <__ptext73>:
+; __end_of_main():
+; D:\yiming\00work\FR685_LIN_RX_V01.X\mcc_generated_files\LINDrivers/lin_slave.c:452
+;     if ((EUSART_Read() == 0x00) && (EUSART_get_last_status().ferr == 1))
+     fa0: 86 31        	movlp	0x6
+     fa1: 45 26        	call	0x645
+     fa2: 8f 31        	movlp	0xf
+     fa3: 00 3a        	xorlw	0x0
+     fa4: 03 1d        	btfss	0x3, 0x2
+     fa5: a7 2f        	goto	0x7a7
+     fa6: a8 2f        	goto	0x7a8
+     fa7: b1 2f        	goto	0x7b1
+     fa8: 8e 31        	movlp	0xe
+     fa9: 1f 26        	call	0x61f
+     faa: 8f 31        	movlp	0xf
+     fab: 89 1c        	btfss	0x9, 0x1
+     fac: ae 2f        	goto	0x7ae
+     fad: af 2f        	goto	0x7af
+     fae: b1 2f        	goto	0x7b1
+; D:\yiming\00work\FR685_LIN_RX_V01.X\mcc_generated_files\LINDrivers/lin_slave.c:454
+;         return true;
+     faf: 01 30        	movlw	0x1
+     fb0: b2 2f        	goto	0x7b2
+; D:\yiming\00work\FR685_LIN_RX_V01.X\mcc_generated_files\LINDrivers/lin_slave.c:457
+;     return false;
+     fb1: 00 30        	movlw	0x0
+; D:\yiming\00work\FR685_LIN_RX_V01.X\mcc_generated_files\LINDrivers/lin_slave.c:458
+; }
+     fb2: 08 00        	return
+
+Disassembly of section text74:
+
+00000e1f <__ptext74>:
+; __ptext74():
+; D:\yiming\00work\FR685_LIN_RX_V01.X\mcc_generated_files/eusart.c:148
+;     return eusartRxLastError;
+     e1f: 20 00        	movlb	0x0
+     e20: 42 08        	movf	0x42, w
+; D:\yiming\00work\FR685_LIN_RX_V01.X\mcc_generated_files/eusart.c:149
+; }
+     e21: 08 00        	return
+
+Disassembly of section text76:
+
+00000ea4 <__ptext76>:
+; __ptext76():
+; D:\yiming\00work\FR685_LIN_RX_V01.X\mcc_generated_files/eusart.c:139
+;     return (eusartRxCount ? true : false);
+     ea4: 20 00        	movlb	0x0
+     ea5: 43 08        	movf	0x43, w
+     ea6: 03 1d        	btfss	0x3, 0x2
+     ea7: a9 2e        	goto	0x6a9
+     ea8: ab 2e        	goto	0x6ab
+     ea9: 01 30        	movlw	0x1
+     eaa: ac 2e        	goto	0x6ac
+     eab: 00 30        	movlw	0x0
+; D:\yiming\00work\FR685_LIN_RX_V01.X\mcc_generated_files/eusart.c:140
+; }
+     eac: 08 00        	return
+
+Disassembly of section text80:
+
+00000e38 <__ptext80>:
+; __ptext80():
+; D:\yiming\00work\FR685_LIN_RX_V01.X\mcc_generated_files/eusart.c:255
+;     RCSTAbits.CREN = 0;
+     e38: 23 00        	movlb	0x3
+     e39: 1d 12        	bcf	0x1d, 0x4
+; D:\yiming\00work\FR685_LIN_RX_V01.X\mcc_generated_files/eusart.c:256
+;     RCSTAbits.CREN = 1;
+     e3a: 1d 16        	bsf	0x1d, 0x4
+; D:\yiming\00work\FR685_LIN_RX_V01.X\mcc_generated_files/eusart.c:258
+; }
+     e3b: 08 00        	return
+
+Disassembly of section text81:
+
+00000e1d <__ptext81>:
+; __ptext81():
+; D:\yiming\00work\FR685_LIN_RX_V01.X\mcc_generated_files/eusart.c:250
+; void EUSART_DefaultFramingErrorHandler(void){}
+     e1d: 08 00        	return
+
+Disassembly of section text82:
+
+00000e34 <__ptext82>:
+; _EUSART_DefaultErrorHandler():
+; D:\yiming\00work\FR685_LIN_RX_V01.X\mcc_generated_files/eusart.c:261
+;     EUSART_RxDataHandler();
+     e34: 87 31        	movlp	0x7
+     e35: cc 27        	call	0x7cc
+     e36: 8e 31        	movlp	0xe
+; D:\yiming\00work\FR685_LIN_RX_V01.X\mcc_generated_files/eusart.c:262
+; }
+     e37: 08 00        	return
+
+Disassembly of section text84:
+
+00000f7e <__ptext84>:
+; __ptext84():
+; D:\yiming\00work\FR685_LIN_RX_V01.X\mcc_generated_files/tmr0.c:112
+;     INTCONbits.TMR0IF = 0;
+     f7e: 0b 11        	bcf	0xb, 0x2
+; D:\yiming\00work\FR685_LIN_RX_V01.X\mcc_generated_files/tmr0.c:114
+;     TMR0 = timer0ReloadVal;
+     f7f: 20 00        	movlb	0x0
+     f80: 41 08        	movf	0x41, w
+     f81: 95 00        	movwf	0x15
+; D:\yiming\00work\FR685_LIN_RX_V01.X\mcc_generated_files/tmr0.c:116
+;     if(TMR0_InterruptHandler)
+     f82: 30 08        	movf	0x30, w
+     f83: 31 04        	iorwf	0x31, w
+     f84: 03 19        	btfsc	0x3, 0x2
+     f85: 87 2f        	goto	0x787
+     f86: 88 2f        	goto	0x788
+     f87: 8d 2f        	goto	0x78d
+; D:\yiming\00work\FR685_LIN_RX_V01.X\mcc_generated_files/tmr0.c:118
+;         TMR0_InterruptHandler();
+     f88: 31 08        	movf	0x31, w
+     f89: 8a 00        	movwf	0xa
+     f8a: 30 08        	movf	0x30, w
+     f8b: 0a 00        	callw
+     f8c: 8f 31        	movlp	0xf
+; D:\yiming\00work\FR685_LIN_RX_V01.X\mcc_generated_files/tmr0.c:122
+; }
+     f8d: 08 00        	return
+
+Disassembly of section text85:
+
+00000583 <__ptext85>:
+; _LIN_timerHandler():
+; D:\yiming\00work\FR685_LIN_RX_V01.X\mcc_generated_files\LINDrivers/lin_slave.c:392
+;     if (LIN_validSignalReceived)
+     583: 20 00        	movlb	0x0
+     584: 4d 08        	movf	0x4d, w
+     585: 03 19        	btfsc	0x3, 0x2
+     586: 88 2d        	goto	0x588
+     587: 89 2d        	goto	0x589
+     588: 8f 2d        	goto	0x58f
+; D:\yiming\00work\FR685_LIN_RX_V01.X\mcc_generated_files\LINDrivers/lin_slave.c:394
+;         LIN_validSignalReceived = false;
+     589: cd 01        	clrf	0x4d
+; D:\yiming\00work\FR685_LIN_RX_V01.X\mcc_generated_files\LINDrivers/lin_slave.c:395
+;         LIN_signalElapsedMs = 0;
+     58a: bc 01        	clrf	0x3c
+     58b: bd 01        	clrf	0x3d
+; D:\yiming\00work\FR685_LIN_RX_V01.X\mcc_generated_files\LINDrivers/lin_slave.c:396
+;         LIN_signalTimedOut = false;
+     58c: cc 01        	clrf	0x4c
+; D:\yiming\00work\FR685_LIN_RX_V01.X\mcc_generated_files\LINDrivers/lin_slave.c:397
+;         LIN_signalTimeoutPending = false;
+     58d: cb 01        	clrf	0x4b
+; D:\yiming\00work\FR685_LIN_RX_V01.X\mcc_generated_files\LINDrivers/lin_slave.c:398
+;     }
+     58e: a5 2d        	goto	0x5a5
+; D:\yiming\00work\FR685_LIN_RX_V01.X\mcc_generated_files\LINDrivers/lin_slave.c:399
+;     else if (!LIN_signalTimedOut)
+     58f: 4c 08        	movf	0x4c, w
+     590: 03 1d        	btfss	0x3, 0x2
+     591: 93 2d        	goto	0x593
+     592: 94 2d        	goto	0x594
+     593: a5 2d        	goto	0x5a5
+; D:\yiming\00work\FR685_LIN_RX_V01.X\mcc_generated_files\LINDrivers/lin_slave.c:401
+;         if (++LIN_signalElapsedMs >= SIGNAL_TIMEOUT_MS)
+     594: 01 30        	movlw	0x1
+     595: bc 07        	addwf	0x3c, f
+     596: 00 30        	movlw	0x0
+     597: bd 3d        	addwfc	0x3d, f
+     598: 07 30        	movlw	0x7
+     599: 3d 02        	subwf	0x3d, w
+     59a: d0 30        	movlw	0xd0
+     59b: 03 19        	btfsc	0x3, 0x2
+     59c: 3c 02        	subwf	0x3c, w
+     59d: 03 1c        	btfss	0x3, 0x0
+     59e: a0 2d        	goto	0x5a0
+     59f: a1 2d        	goto	0x5a1
+     5a0: a5 2d        	goto	0x5a5
+; D:\yiming\00work\FR685_LIN_RX_V01.X\mcc_generated_files\LINDrivers/lin_slave.c:404
+;             LIN_signalTimedOut = true;
+     5a1: 01 30        	movlw	0x1
+     5a2: cc 00        	movwf	0x4c
+; D:\yiming\00work\FR685_LIN_RX_V01.X\mcc_generated_files\LINDrivers/lin_slave.c:405
+;             LIN_signalTimeoutPending = true;
+     5a3: 01 30        	movlw	0x1
+     5a4: cb 00        	movwf	0x4b
+; D:\yiming\00work\FR685_LIN_RX_V01.X\mcc_generated_files\LINDrivers/lin_slave.c:410
+;     if (++CountCallBack >= LIN_timeout)
+     5a5: 01 30        	movlw	0x1
+     5a6: ce 07        	addwf	0x4e, f
+     5a7: 6f 08        	movf	0x6f, w
+     5a8: 4e 02        	subwf	0x4e, w
+     5a9: 03 1c        	btfss	0x3, 0x0
+     5aa: ac 2d        	goto	0x5ac
+     5ab: ad 2d        	goto	0x5ad
+     5ac: af 2d        	goto	0x5af
+; D:\yiming\00work\FR685_LIN_RX_V01.X\mcc_generated_files\LINDrivers/lin_slave.c:414
+;         CountCallBack = 0;
+     5ad: ce 01        	clrf	0x4e
+; D:\yiming\00work\FR685_LIN_RX_V01.X\mcc_generated_files\LINDrivers/lin_slave.c:415
+;         LIN_timerRunning = false;
+     5ae: cf 01        	clrf	0x4f
+; D:\yiming\00work\FR685_LIN_RX_V01.X\mcc_generated_files\LINDrivers/lin_slave.c:417
+; }
+     5af: 08 00        	return
+
+000005b0 <__ptext67>:
+; __ptext67():
+; D:\yiming\00work\FR685_LIN_RX_V01.X\mcc_generated_files/eusart.c:173
+; void EUSART_Write(uint8_t txData)
+     5b0: f9 00        	movwf	0x79
+; D:\yiming\00work\FR685_LIN_RX_V01.X\mcc_generated_files/eusart.c:175
+;     while(0 == eusartTxBufferRemaining)
+     5b1: 20 00        	movlb	0x0
+     5b2: 46 08        	movf	0x46, w
+     5b3: 03 19        	btfsc	0x3, 0x2
+     5b4: b6 2d        	goto	0x5b6
+     5b5: b7 2d        	goto	0x5b7
+     5b6: b1 2d        	goto	0x5b1
+; D:\yiming\00work\FR685_LIN_RX_V01.X\mcc_generated_files/eusart.c:179
+;     if(0 == PIE1bits.TXIE)
+     5b7: 21 00        	movlb	0x1
+     5b8: 11 1a        	btfsc	0x11, 0x4
+     5b9: bb 2d        	goto	0x5bb
+     5ba: bc 2d        	goto	0x5bc
+     5bb: c0 2d        	goto	0x5c0
+; D:\yiming\00work\FR685_LIN_RX_V01.X\mcc_generated_files/eusart.c:181
+;         TXREG = txData;
+     5bc: 79 08        	movf	0x79, w
+     5bd: 23 00        	movlb	0x3
+     5be: 9a 00        	movwf	0x1a
+; D:\yiming\00work\FR685_LIN_RX_V01.X\mcc_generated_files/eusart.c:182
+;     }
+     5bf: d3 2d        	goto	0x5d3
+; D:\yiming\00work\FR685_LIN_RX_V01.X\mcc_generated_files/eusart.c:185
+;         PIE1bits.TXIE = 0;
+     5c0: 11 12        	bcf	0x11, 0x4
+; D:\yiming\00work\FR685_LIN_RX_V01.X\mcc_generated_files/eusart.c:186
+;         eusartTxBuffer[eusartTxHead++] = txData;
+     5c1: 20 00        	movlb	0x0
+     5c2: 48 08        	movf	0x48, w
+     5c3: a8 3e        	addlw	0x28, f
+     5c4: 86 00        	movwf	0x6
+     5c5: 87 01        	clrf	0x7
+     5c6: 79 08        	movf	0x79, w
+     5c7: 81 00        	movwf	0x1
+     5c8: 01 30        	movlw	0x1
+     5c9: c8 07        	addwf	0x48, f
+; D:\yiming\00work\FR685_LIN_RX_V01.X\mcc_generated_files/eusart.c:187
+;         if(sizeof(eusartTxBuffer) <= eusartTxHead)
+     5ca: 08 30        	movlw	0x8
+     5cb: 48 02        	subwf	0x48, w
+     5cc: 03 1c        	btfss	0x3, 0x0
+     5cd: cf 2d        	goto	0x5cf
+     5ce: d0 2d        	goto	0x5d0
+     5cf: d1 2d        	goto	0x5d1
+; D:\yiming\00work\FR685_LIN_RX_V01.X\mcc_generated_files/eusart.c:189
+;             eusartTxHead = 0;
+     5d0: c8 01        	clrf	0x48
+; D:\yiming\00work\FR685_LIN_RX_V01.X\mcc_generated_files/eusart.c:191
+;         eusartTxBufferRemaining--;
+     5d1: 01 30        	movlw	0x1
+     5d2: c6 02        	subwf	0x46, f
+; D:\yiming\00work\FR685_LIN_RX_V01.X\mcc_generated_files/eusart.c:193
+;     PIE1bits.TXIE = 1;
+     5d3: 21 00        	movlb	0x1
+     5d4: 11 16        	bsf	0x11, 0x4
+; D:\yiming\00work\FR685_LIN_RX_V01.X\mcc_generated_files/eusart.c:194
+; }
+     5d5: 08 00        	return
+
+000005d6 <_hiBeamOff_loBeamOff_drlOff_PosOn>:
+; __ptext2():
+; D:\yiming\00work\FR685_LIN_RX_V01.X/LED.c:215
+;   led.hiBeam.off();
+     5d6: 67 30        	movlw	0x67
+     5d7: 84 00        	movwf	0x4
+     5d8: 85 30        	movlw	0x85
+     5d9: 85 00        	movwf	0x5
+     5da: 01 3f        	moviw	1[FSR0]
+     5db: 8a 00        	movwf	0xa
+     5dc: 00 3f        	moviw	0[FSR0]
+     5dd: 0a 00        	callw
+     5de: 85 31        	movlp	0x5
+; D:\yiming\00work\FR685_LIN_RX_V01.X/LED.c:216
+;   led.loBeam.off();
+     5df: 61 30        	movlw	0x61
+     5e0: 84 00        	movwf	0x4
+     5e1: 85 30        	movlw	0x85
+     5e2: 85 00        	movwf	0x5
+     5e3: 01 3f        	moviw	1[FSR0]
+     5e4: 8a 00        	movwf	0xa
+     5e5: 00 3f        	moviw	0[FSR0]
+     5e6: 0a 00        	callw
+     5e7: 85 31        	movlp	0x5
+; D:\yiming\00work\FR685_LIN_RX_V01.X/LED.c:217
+;   led.drl.off();
+     5e8: 5b 30        	movlw	0x5b
+     5e9: 84 00        	movwf	0x4
+     5ea: 85 30        	movlw	0x85
+     5eb: 85 00        	movwf	0x5
+     5ec: 01 3f        	moviw	1[FSR0]
+     5ed: 8a 00        	movwf	0xa
+     5ee: 00 3f        	moviw	0[FSR0]
+     5ef: 0a 00        	callw
+     5f0: 85 31        	movlp	0x5
+; D:\yiming\00work\FR685_LIN_RX_V01.X/LED.c:218
+;   led.pos.on();
+     5f1: 53 30        	movlw	0x53
+     5f2: 84 00        	movwf	0x4
+     5f3: 85 30        	movlw	0x85
+     5f4: 85 00        	movwf	0x5
+     5f5: 01 3f        	moviw	1[FSR0]
+     5f6: 8a 00        	movwf	0xa
+     5f7: 00 3f        	moviw	0[FSR0]
+     5f8: 0a 00        	callw
+     5f9: 85 31        	movlp	0x5
+; D:\yiming\00work\FR685_LIN_RX_V01.X/LED.c:219
+; }
+     5fa: 08 00        	return
+
+000005fb <__ptext59>:
+; __ptext59():
+; D:\yiming\00work\FR685_LIN_RX_V01.X\mcc_generated_files\LINDrivers/lin_slave.c:278
+;     uint8_t cmd = LIN_packet.PID & 0x3F;
+     5fb: 20 00        	movlb	0x0
+     5fc: 54 08        	movf	0x54, w
+     5fd: 3f 39        	andlw	0x3f
+     5fe: fa 00        	movwf	0x7a
+; D:\yiming\00work\FR685_LIN_RX_V01.X\mcc_generated_files\LINDrivers/lin_slave.c:280
+;     memcpy(data, LIN_packet.data, sizeof(LIN_packet.data));
+     5ff: 79 08        	movf	0x79, w
+     600: f0 00        	movwf	0x70
+     601: f1 01        	clrf	0x71
+     602: 55 30        	movlw	0x55
+     603: f2 00        	movwf	0x72
+     604: 00 30        	movlw	0x0
+     605: f3 00        	movwf	0x73
+     606: 08 30        	movlw	0x8
+     607: f4 00        	movwf	0x74
+     608: 00 30        	movlw	0x0
+     609: f5 00        	movwf	0x75
+     60a: 86 31        	movlp	0x6
+     60b: 89 26        	call	0x689
+     60c: 85 31        	movlp	0x5
+; D:\yiming\00work\FR685_LIN_RX_V01.X\mcc_generated_files\LINDrivers/lin_slave.c:281
+;     memset(LIN_packet.rawPacket, 0, sizeof(LIN_packet.rawPacket));
+     60d: 54 30        	movlw	0x54
+     60e: f0 00        	movwf	0x70
+     60f: 00 30        	movlw	0x0
+     610: f1 00        	movwf	0x71
+     611: 00 30        	movlw	0x0
+     612: f2 00        	movwf	0x72
+     613: f3 00        	movwf	0x73
+     614: 0d 30        	movlw	0xd
+     615: f4 00        	movwf	0x74
+     616: 00 30        	movlw	0x0
+     617: f5 00        	movwf	0x75
+     618: 87 31        	movlp	0x7
+     619: b5 27        	call	0x7b5
+     61a: 85 31        	movlp	0x5
+; D:\yiming\00work\FR685_LIN_RX_V01.X\mcc_generated_files\LINDrivers/lin_slave.c:282
+;     LIN_validSignalReceived = 1;
+     61b: 01 30        	movlw	0x1
+     61c: 20 00        	movlb	0x0
+     61d: cd 00        	movwf	0x4d
+; D:\yiming\00work\FR685_LIN_RX_V01.X\mcc_generated_files\LINDrivers/lin_slave.c:283
+;     return cmd;
+     61e: 7a 08        	movf	0x7a, w
+; D:\yiming\00work\FR685_LIN_RX_V01.X\mcc_generated_files\LINDrivers/lin_slave.c:284
+; }
+     61f: 08 00        	return
+
+00000620 <__ptext65>:
+; _LIN_sendPacket():
+; D:\yiming\00work\FR685_LIN_RX_V01.X\mcc_generated_files\LINDrivers/lin_slave.c:262
+; void LIN_sendPacket(uint8_t length, uint8_t pid, uint8_t *data)
+     620: 20 00        	movlb	0x0
+     621: e1 00        	movwf	0x61
+; D:\yiming\00work\FR685_LIN_RX_V01.X\mcc_generated_files\LINDrivers/lin_slave.c:265
+;     for (uint8_t i = 0; i < length; i++)
+     622: e2 01        	clrf	0x62
+     623: 31 2e        	goto	0x631
+; D:\yiming\00work\FR685_LIN_RX_V01.X\mcc_generated_files\LINDrivers/lin_slave.c:267
+;         EUSART_Write(*(data + i));
+     624: 62 08        	movf	0x62, w
+     625: 7b 07        	addwf	0x7b, w
+     626: 86 00        	movwf	0x6
+     627: 00 30        	movlw	0x0
+     628: 7c 3d        	addwfc	0x7c, w
+     629: 87 00        	movwf	0x7
+     62a: 01 08        	movf	0x1, w
+     62b: 85 31        	movlp	0x5
+     62c: b0 25        	call	0x5b0
+     62d: 86 31        	movlp	0x6
+; D:\yiming\00work\FR685_LIN_RX_V01.X\mcc_generated_files\LINDrivers/lin_slave.c:268
+;     }
+     62e: 01 30        	movlw	0x1
+     62f: 20 00        	movlb	0x0
+     630: e2 07        	addwf	0x62, f
+     631: 61 08        	movf	0x61, w
+     632: 62 02        	subwf	0x62, w
+     633: 03 1c        	btfss	0x3, 0x0
+     634: 36 2e        	goto	0x636
+     635: 37 2e        	goto	0x637
+     636: 24 2e        	goto	0x624
+; D:\yiming\00work\FR685_LIN_RX_V01.X\mcc_generated_files\LINDrivers/lin_slave.c:269
+;     EUSART_Write(LIN_getChecksum(length, pid, data));
+     637: 7a 08        	movf	0x7a, w
+     638: f0 00        	movwf	0x70
+     639: 7c 08        	movf	0x7c, w
+     63a: f2 00        	movwf	0x72
+     63b: 7b 08        	movf	0x7b, w
+     63c: f1 00        	movwf	0x71
+     63d: 61 08        	movf	0x61, w
+     63e: 85 31        	movlp	0x5
+     63f: 21 25        	call	0x521
+     640: 86 31        	movlp	0x6
+     641: 85 31        	movlp	0x5
+     642: b0 25        	call	0x5b0
+     643: 86 31        	movlp	0x6
+; D:\yiming\00work\FR685_LIN_RX_V01.X\mcc_generated_files\LINDrivers/lin_slave.c:270
+; }
+     644: 08 00        	return
+
+00000645 <__ptext75>:
+; __ptext75():
+; D:\yiming\00work\FR685_LIN_RX_V01.X\mcc_generated_files/eusart.c:155
+;     while(0 == eusartRxCount)
+     645: 20 00        	movlb	0x0
+     646: 43 08        	movf	0x43, w
+     647: 03 19        	btfsc	0x3, 0x2
+     648: 4a 2e        	goto	0x64a
+     649: 4b 2e        	goto	0x64b
+     64a: 45 2e        	goto	0x645
+; D:\yiming\00work\FR685_LIN_RX_V01.X\mcc_generated_files/eusart.c:159
+;     eusartRxLastError = eusartRxStatusBuffer[eusartRxTail];
+     64b: 44 08        	movf	0x44, w
+     64c: 20 3e        	addlw	0x20, w
+     64d: 86 00        	movwf	0x6
+     64e: 87 01        	clrf	0x7
+     64f: 01 08        	movf	0x1, w
+     650: c2 00        	movwf	0x42
+; D:\yiming\00work\FR685_LIN_RX_V01.X\mcc_generated_files/eusart.c:161
+;     readValue = eusartRxBuffer[eusartRxTail++];
+     651: 44 08        	movf	0x44, w
+     652: a0 3e        	addlw	0x20, f
+     653: 86 00        	movwf	0x6
+     654: 87 01        	clrf	0x7
+     655: 01 08        	movf	0x1, w
+     656: f0 00        	movwf	0x70
+     657: 01 30        	movlw	0x1
+     658: c4 07        	addwf	0x44, f
+; D:\yiming\00work\FR685_LIN_RX_V01.X\mcc_generated_files/eusart.c:162
+;     if(sizeof(eusartRxBuffer) <= eusartRxTail)
+     659: 08 30        	movlw	0x8
+     65a: 44 02        	subwf	0x44, w
+     65b: 03 1c        	btfss	0x3, 0x0
+     65c: 5e 2e        	goto	0x65e
+     65d: 5f 2e        	goto	0x65f
+     65e: 60 2e        	goto	0x660
+; D:\yiming\00work\FR685_LIN_RX_V01.X\mcc_generated_files/eusart.c:164
+;         eusartRxTail = 0;
+     65f: c4 01        	clrf	0x44
+; D:\yiming\00work\FR685_LIN_RX_V01.X\mcc_generated_files/eusart.c:166
+;     PIE1bits.RCIE = 0;
+     660: 21 00        	movlb	0x1
+     661: 91 12        	bcf	0x11, 0x5
+; D:\yiming\00work\FR685_LIN_RX_V01.X\mcc_generated_files/eusart.c:167
+;     eusartRxCount--;
+     662: 01 30        	movlw	0x1
+     663: 20 00        	movlb	0x0
+     664: c3 02        	subwf	0x43, f
+; D:\yiming\00work\FR685_LIN_RX_V01.X\mcc_generated_files/eusart.c:168
+;     PIE1bits.RCIE = 1;
+     665: 21 00        	movlb	0x1
+     666: 91 16        	bsf	0x11, 0x5
+; D:\yiming\00work\FR685_LIN_RX_V01.X\mcc_generated_files/eusart.c:170
+;     return readValue;
+     667: 70 08        	movf	0x70, w
+; D:\yiming\00work\FR685_LIN_RX_V01.X\mcc_generated_files/eusart.c:171
+; }
+     668: 08 00        	return
+
+00000669 <_processLIN>:
+; __ptext38():
+; D:\yiming\00work\FR685_LIN_RX_V01.X\mcc_generated_files\LINDrivers/lin_app.c:57
+;   cmd = LIN_getPacket(tempRxData);
+     669: 61 30        	movlw	0x61
+     66a: f9 00        	movwf	0x79
+     66b: 85 31        	movlp	0x5
+     66c: fb 25        	call	0x5fb
+     66d: 86 31        	movlp	0x6
+     66e: 20 00        	movlb	0x0
+     66f: e9 00        	movwf	0x69
+; D:\yiming\00work\FR685_LIN_RX_V01.X\mcc_generated_files\LINDrivers/lin_app.c:58
+;   switch (cmd) {
+     670: 7d 2e        	goto	0x67d
+; D:\yiming\00work\FR685_LIN_RX_V01.X\mcc_generated_files\LINDrivers/lin_app.c:60
+;     feedbacksignal(tempRxData);
+     671: 61 30        	movlw	0x61
+     672: f0 00        	movwf	0x70
+     673: 8e 31        	movlp	0xe
+     674: 94 26        	call	0x694
+     675: 86 31        	movlp	0x6
+; D:\yiming\00work\FR685_LIN_RX_V01.X\mcc_generated_files\LINDrivers/lin_app.c:61
+;     break;
+     676: 88 2e        	goto	0x688
+; D:\yiming\00work\FR685_LIN_RX_V01.X\mcc_generated_files\LINDrivers/lin_app.c:63
+;     dataSetLed(tempRxData);
+     677: 61 30        	movlw	0x61
+     678: f0 00        	movwf	0x70
+     679: 80 31        	movlp	0x0
+     67a: 61 20        	call	0x61
+     67b: 86 31        	movlp	0x6
+; D:\yiming\00work\FR685_LIN_RX_V01.X\mcc_generated_files\LINDrivers/lin_app.c:64
+;     break;
+     67c: 88 2e        	goto	0x688
+; D:\yiming\00work\FR685_LIN_RX_V01.X\mcc_generated_files\LINDrivers/lin_app.c:69
+;   }
+     67d: 69 08        	movf	0x69, w
+     67e: 00 3a        	xorlw	0x0
+     67f: 03 19        	btfsc	0x3, 0x2
+     680: 71 2e        	goto	0x671
+     681: 01 3a        	xorlw	0x1
+     682: 03 19        	btfsc	0x3, 0x2
+     683: 77 2e        	goto	0x677
+     684: 19 3a        	xorlw	0x19
+     685: 03 19        	btfsc	0x3, 0x2
+     686: 88 2e        	goto	0x688
+     687: 88 2e        	goto	0x688
+; D:\yiming\00work\FR685_LIN_RX_V01.X\mcc_generated_files\LINDrivers/lin_app.c:70
+; }
+     688: 08 00        	return
+
+00000689 <_memcpy>:
+; __ptext64():
+; c:\PROGRA~1\MICROC~1\xc8\v3.10\pic\sources\c99\common/memcpy.c:11
+; 	s = s1;
+     689: 72 08        	movf	0x72, w
+     68a: f8 00        	movwf	0x78
+; c:\PROGRA~1\MICROC~1\xc8\v3.10\pic\sources\c99\common/memcpy.c:12
+; 	d = d1;
+     68b: 70 08        	movf	0x70, w
+     68c: f7 00        	movwf	0x77
+; c:\PROGRA~1\MICROC~1\xc8\v3.10\pic\sources\c99\common/memcpy.c:13
+; 	while(n--) {
+     68d: 9c 2e        	goto	0x69c
+; c:\PROGRA~1\MICROC~1\xc8\v3.10\pic\sources\c99\common/memcpy.c:14
+; 		tmp = *s++;
+     68e: 78 08        	movf	0x78, w
+     68f: 86 00        	movwf	0x6
+     690: 87 01        	clrf	0x7
+     691: 01 08        	movf	0x1, w
+     692: f6 00        	movwf	0x76
+     693: 01 30        	movlw	0x1
+     694: f8 07        	addwf	0x78, f
+; c:\PROGRA~1\MICROC~1\xc8\v3.10\pic\sources\c99\common/memcpy.c:15
+; 		*d++ = tmp;
+     695: 77 08        	movf	0x77, w
+     696: 86 00        	movwf	0x6
+     697: 87 01        	clrf	0x7
+     698: 76 08        	movf	0x76, w
+     699: 81 00        	movwf	0x1
+     69a: 01 30        	movlw	0x1
+     69b: f7 07        	addwf	0x77, f
+; c:\PROGRA~1\MICROC~1\xc8\v3.10\pic\sources\c99\common/memcpy.c:16
+; 	}
+     69c: 01 30        	movlw	0x1
+     69d: f4 02        	subwf	0x74, f
+     69e: 00 30        	movlw	0x0
+     69f: f5 3b        	<unknown>
+     6a0: 74 0a        	incf	0x74, w
+; c:\PROGRA~1\MICROC~1\xc8\v3.10\pic\sources\c99\common/memcpy.c:13
+; 	while(n--) {
+     6a1: 03 1d        	btfss	0x3, 0x2
+     6a2: a7 2e        	goto	0x6a7
+     6a3: 75 0a        	incf	0x75, w
+     6a4: 03 1d        	btfss	0x3, 0x2
+     6a5: a7 2e        	goto	0x6a7
+     6a6: a8 2e        	goto	0x6a8
+     6a7: 8e 2e        	goto	0x68e
+; c:\PROGRA~1\MICROC~1\xc8\v3.10\pic\sources\c99\common/memcpy.c:18
+; }
+     6a8: 08 00        	return
+
+000006a9 <__ptext87>:
+; _EUSART_Transmit_ISR():
+; D:\yiming\00work\FR685_LIN_RX_V01.X\mcc_generated_files/eusart.c:201
+;     if(sizeof(eusartTxBuffer) > eusartTxBufferRemaining)
+     6a9: 08 30        	movlw	0x8
+     6aa: 20 00        	movlb	0x0
+     6ab: 46 02        	subwf	0x46, w
+     6ac: 03 18        	btfsc	0x3, 0x0
+     6ad: af 2e        	goto	0x6af
+     6ae: b0 2e        	goto	0x6b0
+     6af: c4 2e        	goto	0x6c4
+; D:\yiming\00work\FR685_LIN_RX_V01.X\mcc_generated_files/eusart.c:203
+;         TXREG = eusartTxBuffer[eusartTxTail++];
+     6b0: 47 08        	movf	0x47, w
+     6b1: a8 3e        	addlw	0x28, f
+     6b2: 86 00        	movwf	0x6
+     6b3: 87 01        	clrf	0x7
+     6b4: 01 08        	movf	0x1, w
+     6b5: 23 00        	movlb	0x3
+     6b6: 9a 00        	movwf	0x1a
+     6b7: 01 30        	movlw	0x1
+     6b8: 20 00        	movlb	0x0
+     6b9: c7 07        	addwf	0x47, f
+; D:\yiming\00work\FR685_LIN_RX_V01.X\mcc_generated_files/eusart.c:204
+;         if(sizeof(eusartTxBuffer) <= eusartTxTail)
+     6ba: 08 30        	movlw	0x8
+     6bb: 47 02        	subwf	0x47, w
+     6bc: 03 1c        	btfss	0x3, 0x0
+     6bd: bf 2e        	goto	0x6bf
+     6be: c0 2e        	goto	0x6c0
+     6bf: c1 2e        	goto	0x6c1
+; D:\yiming\00work\FR685_LIN_RX_V01.X\mcc_generated_files/eusart.c:206
+;             eusartTxTail = 0;
+     6c0: c7 01        	clrf	0x47
+; D:\yiming\00work\FR685_LIN_RX_V01.X\mcc_generated_files/eusart.c:208
+;         eusartTxBufferRemaining++;
+     6c1: 01 30        	movlw	0x1
+     6c2: c6 07        	addwf	0x46, f
+; D:\yiming\00work\FR685_LIN_RX_V01.X\mcc_generated_files/eusart.c:209
+;     }
+     6c3: c6 2e        	goto	0x6c6
+; D:\yiming\00work\FR685_LIN_RX_V01.X\mcc_generated_files/eusart.c:212
+;         PIE1bits.TXIE = 0;
+     6c4: 21 00        	movlb	0x1
+     6c5: 11 12        	bcf	0x11, 0x4
+; D:\yiming\00work\FR685_LIN_RX_V01.X\mcc_generated_files/eusart.c:214
+; }
+     6c6: 08 00        	return
+
+000006c7 <_loBeamOn_drlOff_PosOn>:
+; __ptext41():
+; D:\yiming\00work\FR685_LIN_RX_V01.X/LED.c:191
+;   led.loBeam.on();
+     6c7: 5f 30        	movlw	0x5f
+     6c8: 84 00        	movwf	0x4
+     6c9: 85 30        	movlw	0x85
+     6ca: 85 00        	movwf	0x5
+     6cb: 01 3f        	moviw	1[FSR0]
+     6cc: 8a 00        	movwf	0xa
+     6cd: 00 3f        	moviw	0[FSR0]
+     6ce: 0a 00        	callw
+     6cf: 86 31        	movlp	0x6
+; D:\yiming\00work\FR685_LIN_RX_V01.X/LED.c:192
+;   led.drl.off();
+     6d0: 5b 30        	movlw	0x5b
+     6d1: 84 00        	movwf	0x4
+     6d2: 85 30        	movlw	0x85
+     6d3: 85 00        	movwf	0x5
+     6d4: 01 3f        	moviw	1[FSR0]
+     6d5: 8a 00        	movwf	0xa
+     6d6: 00 3f        	moviw	0[FSR0]
+     6d7: 0a 00        	callw
+     6d8: 86 31        	movlp	0x6
+; D:\yiming\00work\FR685_LIN_RX_V01.X/LED.c:193
+;   led.pos.on();
+     6d9: 53 30        	movlw	0x53
+     6da: 84 00        	movwf	0x4
+     6db: 85 30        	movlw	0x85
+     6dc: 85 00        	movwf	0x5
+     6dd: 01 3f        	moviw	1[FSR0]
+     6de: 8a 00        	movwf	0xa
+     6df: 00 3f        	moviw	0[FSR0]
+     6e0: 0a 00        	callw
+     6e1: 86 31        	movlp	0x6
+; D:\yiming\00work\FR685_LIN_RX_V01.X/LED.c:194
+; }
+     6e2: 08 00        	return
+
+000006e3 <_loBeamOff_drlOn_PosOff>:
+; __ptext42():
+; D:\yiming\00work\FR685_LIN_RX_V01.X/LED.c:203
+;   led.loBeam.off();
+     6e3: 61 30        	movlw	0x61
+     6e4: 84 00        	movwf	0x4
+     6e5: 85 30        	movlw	0x85
+     6e6: 85 00        	movwf	0x5
+     6e7: 01 3f        	moviw	1[FSR0]
+     6e8: 8a 00        	movwf	0xa
+     6e9: 00 3f        	moviw	0[FSR0]
+     6ea: 0a 00        	callw
+     6eb: 86 31        	movlp	0x6
+; D:\yiming\00work\FR685_LIN_RX_V01.X/LED.c:204
+;   led.drl.on();
+     6ec: 59 30        	movlw	0x59
+     6ed: 84 00        	movwf	0x4
+     6ee: 85 30        	movlw	0x85
+     6ef: 85 00        	movwf	0x5
+     6f0: 01 3f        	moviw	1[FSR0]
+     6f1: 8a 00        	movwf	0xa
+     6f2: 00 3f        	moviw	0[FSR0]
+     6f3: 0a 00        	callw
+     6f4: 86 31        	movlp	0x6
+; D:\yiming\00work\FR685_LIN_RX_V01.X/LED.c:205
+;   led.pos.off();
+     6f5: 55 30        	movlw	0x55
+     6f6: 84 00        	movwf	0x4
+     6f7: 85 30        	movlw	0x85
+     6f8: 85 00        	movwf	0x5
+     6f9: 01 3f        	moviw	1[FSR0]
+     6fa: 8a 00        	movwf	0xa
+     6fb: 00 3f        	moviw	0[FSR0]
+     6fc: 0a 00        	callw
+     6fd: 86 31        	movlp	0x6
+; D:\yiming\00work\FR685_LIN_RX_V01.X/LED.c:206
+; }
+     6fe: 08 00        	return
+
+000006ff <_loBeamOff_drlOff_PosOn>:
+; _loBeamOff_drlOff_PosOn():
+; D:\yiming\00work\FR685_LIN_RX_V01.X/LED.c:209
+;   led.loBeam.off();
+     6ff: 61 30        	movlw	0x61
+     700: 84 00        	movwf	0x4
+     701: 85 30        	movlw	0x85
+     702: 85 00        	movwf	0x5
+     703: 01 3f        	moviw	1[FSR0]
+     704: 8a 00        	movwf	0xa
+     705: 00 3f        	moviw	0[FSR0]
+     706: 0a 00        	callw
+     707: 87 31        	movlp	0x7
+; D:\yiming\00work\FR685_LIN_RX_V01.X/LED.c:210
+;   led.drl.off();
+     708: 5b 30        	movlw	0x5b
+     709: 84 00        	movwf	0x4
+     70a: 85 30        	movlw	0x85
+     70b: 85 00        	movwf	0x5
+     70c: 01 3f        	moviw	1[FSR0]
+     70d: 8a 00        	movwf	0xa
+     70e: 00 3f        	moviw	0[FSR0]
+     70f: 0a 00        	callw
+     710: 87 31        	movlp	0x7
+; D:\yiming\00work\FR685_LIN_RX_V01.X/LED.c:211
+;   led.pos.on();
+     711: 53 30        	movlw	0x53
+     712: 84 00        	movwf	0x4
+     713: 85 30        	movlw	0x85
+     714: 85 00        	movwf	0x5
+     715: 01 3f        	moviw	1[FSR0]
+     716: 8a 00        	movwf	0xa
+     717: 00 3f        	moviw	0[FSR0]
+     718: 0a 00        	callw
+     719: 87 31        	movlp	0x7
+; D:\yiming\00work\FR685_LIN_RX_V01.X/LED.c:212
+; }
+     71a: 08 00        	return
+
+0000071b <_loBeamOff_drlOff_PosOff>:
+; __ptext44():
+; D:\yiming\00work\FR685_LIN_RX_V01.X/LED.c:197
+;   led.loBeam.off();
+     71b: 61 30        	movlw	0x61
+     71c: 84 00        	movwf	0x4
+     71d: 85 30        	movlw	0x85
+     71e: 85 00        	movwf	0x5
+     71f: 01 3f        	moviw	1[FSR0]
+     720: 8a 00        	movwf	0xa
+     721: 00 3f        	moviw	0[FSR0]
+     722: 0a 00        	callw
+     723: 87 31        	movlp	0x7
+; D:\yiming\00work\FR685_LIN_RX_V01.X/LED.c:198
+;   led.drl.off();
+     724: 5b 30        	movlw	0x5b
+     725: 84 00        	movwf	0x4
+     726: 85 30        	movlw	0x85
+     727: 85 00        	movwf	0x5
+     728: 01 3f        	moviw	1[FSR0]
+     729: 8a 00        	movwf	0xa
+     72a: 00 3f        	moviw	0[FSR0]
+     72b: 0a 00        	callw
+     72c: 87 31        	movlp	0x7
+; D:\yiming\00work\FR685_LIN_RX_V01.X/LED.c:199
+;   led.pos.off();
+     72d: 55 30        	movlw	0x55
+     72e: 84 00        	movwf	0x4
+     72f: 85 30        	movlw	0x85
+     730: 85 00        	movwf	0x5
+     731: 01 3f        	moviw	1[FSR0]
+     732: 8a 00        	movwf	0xa
+     733: 00 3f        	moviw	0[FSR0]
+     734: 0a 00        	callw
+     735: 87 31        	movlp	0x7
+; D:\yiming\00work\FR685_LIN_RX_V01.X/LED.c:200
+; }
+     736: 08 00        	return
+
+00000737 <__ptext79>:
+; _UART_RX_GuardISR():
+; D:\yiming\00work\FR685_LIN_RX_V01.X/uart_rx_guard.c:37
+;     if (uartRxOverflow || (eusartRxCount >= UART_RX_BUFFER_CAPACITY)) {
+     737: 20 00        	movlb	0x0
+     738: 40 08        	movf	0x40, w
+     739: 03 1d        	btfss	0x3, 0x2
+     73a: 3c 2f        	goto	0x73c
+     73b: 3d 2f        	goto	0x73d
+     73c: 43 2f        	goto	0x743
+     73d: 08 30        	movlw	0x8
+     73e: 43 02        	subwf	0x43, w
+     73f: 03 1c        	btfss	0x3, 0x0
+     740: 42 2f        	goto	0x742
+     741: 43 2f        	goto	0x743
+     742: 4f 2f        	goto	0x74f
+; D:\yiming\00work\FR685_LIN_RX_V01.X/uart_rx_guard.c:38
+;         uint8_t discardedData = RCREG;
+     743: 23 00        	movlb	0x3
+     744: 19 08        	movf	0x19, w
+; D:\yiming\00work\FR685_LIN_RX_V01.X/uart_rx_guard.c:41
+;         uartRxOverflow = true;
+     745: 01 30        	movlw	0x1
+     746: 20 00        	movlb	0x0
+     747: c0 00        	movwf	0x40
+; D:\yiming\00work\FR685_LIN_RX_V01.X/uart_rx_guard.c:43
+;         if (RCSTAbits.OERR != 0U) {
+     748: 23 00        	movlb	0x3
+     749: 9d 1c        	btfss	0x1d, 0x1
+     74a: 4c 2f        	goto	0x74c
+     74b: 4d 2f        	goto	0x74d
+     74c: 4f 2f        	goto	0x74f
+; D:\yiming\00work\FR685_LIN_RX_V01.X/uart_rx_guard.c:44
+;             RCSTAbits.CREN = 0U;
+     74d: 1d 12        	bcf	0x1d, 0x4
+; D:\yiming\00work\FR685_LIN_RX_V01.X/uart_rx_guard.c:45
+;             RCSTAbits.CREN = 1U;
+     74e: 1d 16        	bsf	0x1d, 0x4
+; D:\yiming\00work\FR685_LIN_RX_V01.X/uart_rx_guard.c:55
+;     EUSART_Receive_ISR();
+     74f: 84 31        	movlp	0x4
+     750: b0 24        	call	0x4b0
+     751: 87 31        	movlp	0x7
+; D:\yiming\00work\FR685_LIN_RX_V01.X/uart_rx_guard.c:56
+; }
+     752: 08 00        	return
+
+00000753 <__ptext24>:
+; __end_of_UART_RX_GuardISR():
+; D:\yiming\00work\FR685_LIN_RX_V01.X\mcc_generated_files/pin_manager.c:60
+;     LATE = 0x00;
+     753: 22 00        	movlb	0x2
+     754: 90 01        	clrf	0x10
+; D:\yiming\00work\FR685_LIN_RX_V01.X\mcc_generated_files/pin_manager.c:61
+;     LATA = 0x00;
+     755: 8c 01        	clrf	0xc
+; D:\yiming\00work\FR685_LIN_RX_V01.X\mcc_generated_files/pin_manager.c:62
+;     LATB = 0x00;
+     756: 8d 01        	clrf	0xd
+; D:\yiming\00work\FR685_LIN_RX_V01.X\mcc_generated_files/pin_manager.c:63
+;     LATC = 0x00;
+     757: 8e 01        	clrf	0xe
+; D:\yiming\00work\FR685_LIN_RX_V01.X\mcc_generated_files/pin_manager.c:68
+;     TRISE = 0x08;
+     758: 08 30        	movlw	0x8
+     759: 21 00        	movlb	0x1
+     75a: 90 00        	movwf	0x10
+; D:\yiming\00work\FR685_LIN_RX_V01.X\mcc_generated_files/pin_manager.c:69
+;     TRISA = 0xFF;
+     75b: ff 30        	movlw	0xff
+     75c: 8c 00        	movwf	0xc
+; D:\yiming\00work\FR685_LIN_RX_V01.X\mcc_generated_files/pin_manager.c:70
+;     TRISB = 0xC0;
+     75d: c0 30        	movlw	0xc0
+     75e: 8d 00        	movwf	0xd
+; D:\yiming\00work\FR685_LIN_RX_V01.X\mcc_generated_files/pin_manager.c:71
+;     TRISC = 0xBF;
+     75f: bf 30        	movlw	0xbf
+     760: 8e 00        	movwf	0xe
+; D:\yiming\00work\FR685_LIN_RX_V01.X\mcc_generated_files/pin_manager.c:76
+;     ANSELB = 0x00;
+     761: 23 00        	movlb	0x3
+     762: 8d 01        	clrf	0xd
+; D:\yiming\00work\FR685_LIN_RX_V01.X\mcc_generated_files/pin_manager.c:77
+;     ANSELA = 0x3F;
+     763: 3f 30        	movlw	0x3f
+     764: 8c 00        	movwf	0xc
+; D:\yiming\00work\FR685_LIN_RX_V01.X\mcc_generated_files/pin_manager.c:82
+;     WPUE = 0x00;
+     765: 24 00        	movlb	0x4
+     766: 90 01        	clrf	0x10
+; D:\yiming\00work\FR685_LIN_RX_V01.X\mcc_generated_files/pin_manager.c:83
+;     WPUB = 0x00;
+     767: 8d 01        	clrf	0xd
+; D:\yiming\00work\FR685_LIN_RX_V01.X\mcc_generated_files/pin_manager.c:84
+;     OPTION_REGbits.nWPUEN = 1;
+     768: 21 00        	movlb	0x1
+     769: 95 17        	bsf	0x15, 0x7
+; D:\yiming\00work\FR685_LIN_RX_V01.X\mcc_generated_files/pin_manager.c:90
+;     APFCON = 0x00;
+     76a: 22 00        	movlb	0x2
+     76b: 9d 01        	clrf	0x1d
+; D:\yiming\00work\FR685_LIN_RX_V01.X\mcc_generated_files/pin_manager.c:97
+; }
+     76c: 08 00        	return
+
+0000076d <__ptext70>:
+; __end_of_PIN_MANAGER_Initialize():
+; D:\yiming\00work\FR685_LIN_RX_V01.X\mcc_generated_files\LINDrivers/lin_slave.c:322
+; bool LIN_checkPID(uint8_t pid)
+     76d: f6 00        	movwf	0x76
+; D:\yiming\00work\FR685_LIN_RX_V01.X\mcc_generated_files\LINDrivers/lin_slave.c:325
+;     if (LIN_getFromTable(pid, TYPE) == ERROR)
+     76e: f0 01        	clrf	0x70
+     76f: f0 0a        	incf	0x70, f
+     770: 76 08        	movf	0x76, w
+     771: 83 31        	movlp	0x3
+     772: d8 23        	call	0x3d8
+     773: 87 31        	movlp	0x7
+     774: 02 3a        	xorlw	0x2
+     775: 03 1d        	btfss	0x3, 0x2
+     776: 78 2f        	goto	0x778
+     777: 79 2f        	goto	0x779
+     778: 7b 2f        	goto	0x77b
+; D:\yiming\00work\FR685_LIN_RX_V01.X\mcc_generated_files\LINDrivers/lin_slave.c:326
+;         return false; // PID not in schedule table
+     779: 00 30        	movlw	0x0
+     77a: 86 2f        	goto	0x786
+; D:\yiming\00work\FR685_LIN_RX_V01.X\mcc_generated_files\LINDrivers/lin_slave.c:328
+;     if (pid == LIN_calcParity(pid & 0x3F))
+     77b: 76 08        	movf	0x76, w
+     77c: 3f 39        	andlw	0x3f
+     77d: 82 31        	movlp	0x2
+     77e: f1 22        	call	0x2f1
+     77f: 87 31        	movlp	0x7
+     780: 76 06        	xorwf	0x76, w
+     781: 03 1d        	btfss	0x3, 0x2
+     782: 84 2f        	goto	0x784
+     783: 85 2f        	goto	0x785
+     784: 79 2f        	goto	0x779
+; D:\yiming\00work\FR685_LIN_RX_V01.X\mcc_generated_files\LINDrivers/lin_slave.c:329
+;         return true;
+     785: 01 30        	movlw	0x1
+; D:\yiming\00work\FR685_LIN_RX_V01.X\mcc_generated_files\LINDrivers/lin_slave.c:332
+; }
+     786: 08 00        	return
+
+00000787 <_board_updata>:
+; _board_updata():
+; D:\yiming\00work\FR685_LIN_RX_V01.X/board.c:199
+;   if (UART_RX_GuardRecoverOverflow()) {
+     787: 84 31        	movlp	0x4
+     788: ea 24        	call	0x4ea
+     789: 87 31        	movlp	0x7
+     78a: 00 3a        	xorlw	0x0
+     78b: 03 19        	btfsc	0x3, 0x2
+     78c: 8e 2f        	goto	0x78e
+     78d: 8f 2f        	goto	0x78f
+     78e: 92 2f        	goto	0x792
+; D:\yiming\00work\FR685_LIN_RX_V01.X/board.c:204
+;     LIN_stopTimer();
+     78f: 8e 31        	movlp	0xe
+     790: 3c 26        	call	0x63c
+     791: 87 31        	movlp	0x7
+; D:\yiming\00work\FR685_LIN_RX_V01.X/board.c:207
+;   if (LIN_signalTimeoutOccurred()) {
+     792: 87 31        	movlp	0x7
+     793: f5 27        	call	0x7f5
+     794: 87 31        	movlp	0x7
+     795: 00 3a        	xorlw	0x0
+     796: 03 19        	btfsc	0x3, 0x2
+     797: 99 2f        	goto	0x799
+     798: 9a 2f        	goto	0x79a
+     799: 9d 2f        	goto	0x79d
+; D:\yiming\00work\FR685_LIN_RX_V01.X/board.c:208
+;     hiBeamOff_loBeamOff_drlOff_PosOn();
+     79a: 85 31        	movlp	0x5
+     79b: d6 25        	call	0x5d6
+     79c: 87 31        	movlp	0x7
+; D:\yiming\00work\FR685_LIN_RX_V01.X/board.c:212
+; }
+     79d: 08 00        	return
+
+0000079e <_board_init>:
+; __end_of_board_updata():
+; D:\yiming\00work\FR685_LIN_RX_V01.X/board.c:187
+;   LED_Init();
+     79e: 84 31        	movlp	0x4
+     79f: 29 24        	call	0x429
+     7a0: 87 31        	movlp	0x7
+; D:\yiming\00work\FR685_LIN_RX_V01.X/board.c:188
+;   Clear_No_Call_Warning();
+     7a1: 80 31        	movlp	0x0
+     7a2: 02 20        	call	0x2
+     7a3: 87 31        	movlp	0x7
+; D:\yiming\00work\FR685_LIN_RX_V01.X/board.c:189
+;   UART_RX_GuardInitialize();
+     7a4: 8e 31        	movlp	0xe
+     7a5: b6 26        	call	0x6b6
+     7a6: 87 31        	movlp	0x7
+; D:\yiming\00work\FR685_LIN_RX_V01.X/board.c:192
+;   fLamp_RL_Side = (!!Lamp_R_EN_PORT);
+     7a7: 20 00        	movlb	0x0
+     7a8: 0e 0e        	swapf	0xe, w
+     7a9: 89 0c        	rrf	0x9, f
+     7aa: 01 39        	andlw	0x1
+     7ab: d3 00        	movwf	0x53
+; D:\yiming\00work\FR685_LIN_RX_V01.X/board.c:193
+;   if (fLamp_RL_Side == R_SIDE) {
+     7ac: 53 08        	movf	0x53, w
+     7ad: 03 1d        	btfss	0x3, 0x2
+     7ae: b0 2f        	goto	0x7b0
+     7af: b1 2f        	goto	0x7b1
+     7b0: b4 2f        	goto	0x7b4
+; D:\yiming\00work\FR685_LIN_RX_V01.X/board.c:194
+;     change_ID();
+     7b1: 8e 31        	movlp	0xe
+     7b2: 4c 26        	call	0x64c
+     7b3: 87 31        	movlp	0x7
+; D:\yiming\00work\FR685_LIN_RX_V01.X/board.c:196
+; }
+     7b4: 08 00        	return
+
+000007b5 <_memset>:
+; __ptext60():
+; c:\PROGRA~1\MICROC~1\xc8\v3.10\pic\sources\c99\common/memset.c:5
+; 	unsigned char * p = dest;
+     7b5: 70 08        	movf	0x70, w
+     7b6: f6 00        	movwf	0x76
+; c:\PROGRA~1\MICROC~1\xc8\v3.10\pic\sources\c99\common/memset.c:6
+; 	while (n--) {
+     7b7: bf 2f        	goto	0x7bf
+; c:\PROGRA~1\MICROC~1\xc8\v3.10\pic\sources\c99\common/memset.c:7
+; 		*p++ = (unsigned char)c;
+     7b8: 76 08        	movf	0x76, w
+     7b9: 86 00        	movwf	0x6
+     7ba: 87 01        	clrf	0x7
+     7bb: 72 08        	movf	0x72, w
+     7bc: 81 00        	movwf	0x1
+     7bd: 01 30        	movlw	0x1
+     7be: f6 07        	addwf	0x76, f
+; c:\PROGRA~1\MICROC~1\xc8\v3.10\pic\sources\c99\common/memset.c:6
+; 	while (n--) {
+     7bf: 01 30        	movlw	0x1
+     7c0: f4 02        	subwf	0x74, f
+     7c1: 00 30        	movlw	0x0
+     7c2: f5 3b        	<unknown>
+     7c3: 74 0a        	incf	0x74, w
+     7c4: 03 1d        	btfss	0x3, 0x2
+     7c5: ca 2f        	goto	0x7ca
+     7c6: 75 0a        	incf	0x75, w
+     7c7: 03 1d        	btfss	0x3, 0x2
+     7c8: ca 2f        	goto	0x7ca
+     7c9: cb 2f        	goto	0x7cb
+     7ca: b8 2f        	goto	0x7b8
+; c:\PROGRA~1\MICROC~1\xc8\v3.10\pic\sources\c99\common/memset.c:10
+; }
+     7cb: 08 00        	return
+
+000007cc <__ptext83>:
+; __ptext83():
+; D:\yiming\00work\FR685_LIN_RX_V01.X\mcc_generated_files/eusart.c:242
+;     eusartRxBuffer[eusartRxHead++] = RCREG;
+     7cc: 20 00        	movlb	0x0
+     7cd: 45 08        	movf	0x45, w
+     7ce: a0 3e        	addlw	0x20, f
+     7cf: 86 00        	movwf	0x6
+     7d0: 87 01        	clrf	0x7
+     7d1: 23 00        	movlb	0x3
+     7d2: 19 08        	movf	0x19, w
+     7d3: 81 00        	movwf	0x1
+     7d4: 01 30        	movlw	0x1
+     7d5: 20 00        	movlb	0x0
+     7d6: c5 07        	addwf	0x45, f
+; D:\yiming\00work\FR685_LIN_RX_V01.X\mcc_generated_files/eusart.c:243
+;     if(sizeof(eusartRxBuffer) <= eusartRxHead)
+     7d7: 08 30        	movlw	0x8
+     7d8: 45 02        	subwf	0x45, w
+     7d9: 03 1c        	btfss	0x3, 0x0
+     7da: dc 2f        	goto	0x7dc
+     7db: dd 2f        	goto	0x7dd
+     7dc: de 2f        	goto	0x7de
+; D:\yiming\00work\FR685_LIN_RX_V01.X\mcc_generated_files/eusart.c:245
+;         eusartRxHead = 0;
+     7dd: c5 01        	clrf	0x45
+; D:\yiming\00work\FR685_LIN_RX_V01.X\mcc_generated_files/eusart.c:247
+;     eusartRxCount++;
+     7de: 01 30        	movlw	0x1
+     7df: c3 07        	addwf	0x43, f
+; D:\yiming\00work\FR685_LIN_RX_V01.X\mcc_generated_files/eusart.c:248
+; }
+     7e0: 08 00        	return
+
+000007e1 <__ptext23>:
+; __end_of_EUSART_RxDataHandler():
+; D:\yiming\00work\FR685_LIN_RX_V01.X\mcc_generated_files/tmr0.c:69
+;     OPTION_REG = (uint8_t)((OPTION_REG & 0xC0) | (0xD4 & 0x3F)); 
+     7e1: 21 00        	movlb	0x1
+     7e2: 15 08        	movf	0x15, w
+     7e3: c0 39        	andlw	0xc0
+     7e4: 14 38        	iorlw	0x14
+     7e5: 95 00        	movwf	0x15
+; D:\yiming\00work\FR685_LIN_RX_V01.X\mcc_generated_files/tmr0.c:72
+;     TMR0 = 0x06;
+     7e6: 06 30        	movlw	0x6
+     7e7: 20 00        	movlb	0x0
+     7e8: 95 00        	movwf	0x15
+; D:\yiming\00work\FR685_LIN_RX_V01.X\mcc_generated_files/tmr0.c:75
+;     timer0ReloadVal= 6;
+     7e9: 06 30        	movlw	0x6
+     7ea: c1 00        	movwf	0x41
+; D:\yiming\00work\FR685_LIN_RX_V01.X\mcc_generated_files/tmr0.c:78
+;     INTCONbits.TMR0IF = 0;
+     7eb: 0b 11        	bcf	0xb, 0x2
+; D:\yiming\00work\FR685_LIN_RX_V01.X\mcc_generated_files/tmr0.c:81
+;     INTCONbits.TMR0IE = 1;
+     7ec: 8b 16        	bsf	0xb, 0x5
+; D:\yiming\00work\FR685_LIN_RX_V01.X\mcc_generated_files/tmr0.c:84
+;     TMR0_SetInterruptHandler(TMR0_DefaultInterruptHandler);
+     7ed: 1c 30        	movlw	0x1c
+     7ee: f0 00        	movwf	0x70
+     7ef: 0e 30        	movlw	0xe
+     7f0: f1 00        	movwf	0x71
+     7f1: 8e 31        	movlp	0xe
+     7f2: 82 26        	call	0x682
+     7f3: 87 31        	movlp	0x7
+; D:\yiming\00work\FR685_LIN_RX_V01.X\mcc_generated_files/tmr0.c:85
+; }
+     7f4: 08 00        	return
+
+000007f5 <__ptext4>:
+; _LIN_signalTimeoutOccurred():
+; D:\yiming\00work\FR685_LIN_RX_V01.X\mcc_generated_files\LINDrivers/lin_slave.c:53
+;   if (LIN_signalTimeoutPending) { // LIN 訊號超時待處理
+     7f5: 20 00        	movlb	0x0
+     7f6: 4b 08        	movf	0x4b, w
+     7f7: 03 19        	btfsc	0x3, 0x2
+     7f8: fa 2f        	goto	0x7fa
+     7f9: fb 2f        	goto	0x7fb
+     7fa: fe 2f        	goto	0x7fe
+; D:\yiming\00work\FR685_LIN_RX_V01.X\mcc_generated_files\LINDrivers/lin_slave.c:54
+;     LIN_signalTimeoutPending = false;
+     7fb: cb 01        	clrf	0x4b
+; D:\yiming\00work\FR685_LIN_RX_V01.X\mcc_generated_files\LINDrivers/lin_slave.c:55
+;     return true;
+     7fc: 01 30        	movlw	0x1
+     7fd: ff 2f        	goto	0x7ff
+; D:\yiming\00work\FR685_LIN_RX_V01.X\mcc_generated_files\LINDrivers/lin_slave.c:58
+;   return false;
+     7fe: 00 30        	movlw	0x0
+; D:\yiming\00work\FR685_LIN_RX_V01.X\mcc_generated_files\LINDrivers/lin_slave.c:59
+; }
+     7ff: 08 00        	return
+
+Disassembly of section text86:
+
+00000e1c <__ptext86>:
+; __ptext86():
+; D:\yiming\00work\FR685_LIN_RX_V01.X\mcc_generated_files/tmr0.c:132
+; }
+     e1c: 08 00        	return
+
+Disassembly of section maintext:
+
+00000f8e <_main>:
+; __end_of_TMR0_ISR():
+; D:\yiming\00work\FR685_LIN_RX_V01.X/main.c:35
+;   SYSTEM_Initialize();
+     f8e: 8f 31        	movlp	0xf
+     f8f: d9 27        	call	0x7d9
+     f90: 8f 31        	movlp	0xf
+; D:\yiming\00work\FR685_LIN_RX_V01.X/main.c:36
+;   board_init();
+     f91: 87 31        	movlp	0x7
+     f92: 9e 27        	call	0x79e
+     f93: 8f 31        	movlp	0xf
+; D:\yiming\00work\FR685_LIN_RX_V01.X/main.c:39
+;   INTERRUPT_GlobalInterruptEnable();
+     f94: 8b 17        	bsf	0xb, 0x7
+; D:\yiming\00work\FR685_LIN_RX_V01.X/main.c:41
+;   INTERRUPT_PeripheralInterruptEnable();
+     f95: 0b 17        	bsf	0xb, 0x6
+; D:\yiming\00work\FR685_LIN_RX_V01.X/main.c:45
+;     CLRWDT(); // 2 second
+     f96: 64 00        	tris	0x4
+; D:\yiming\00work\FR685_LIN_RX_V01.X/main.c:46
+;     lin_rx_state_t tmp_handler = LIN_handler();
+     f97: 81 31        	movlp	0x1
+     f98: c6 21        	call	0x1c6
+     f99: 8f 31        	movlp	0xf
+; D:\yiming\00work\FR685_LIN_RX_V01.X/main.c:47
+;     board_updata();
+     f9a: 87 31        	movlp	0x7
+     f9b: 87 27        	call	0x787
+     f9c: 8f 31        	movlp	0xf
+     f9d: 96 2f        	goto	0x796
+     f9e: 80 31        	movlp	0x0
+     f9f: 3b 28        	goto	0x3b
+
+Disassembly of section inittext:
+
+00000e8e <init_ram>:
+; init_ram():
+     e8e: fe 00        	movwf	0x7e
+     e8f: 12 00        	moviw	FSR0++
+     e90: 1e 00        	movwi	FSR1++
+     e91: fe 0b        	decfsz	0x7e, f
+     e92: 8f 2e        	goto	0x68f
+     e93: 00 34        	retlw	0x0
+
+Disassembly of section intentry:
+
+00000004 <__pintentry>:
+; __pintentry():
+; D:\yiming\00work\FR685_LIN_RX_V01.X\mcc_generated_files/interrupt_manager.c:52
+; void __interrupt() INTERRUPT_InterruptManager (void)
+       4: 7e 14        	bsf	0x7e, 0x0
+       5: 80 31        	movlp	0x0
+       6: 00 30        	movlw	0x0
+       7: 86 00        	movwf	0x6
+       8: 00 30        	movlw	0x0
+       9: 87 00        	movwf	0x7
+; D:\yiming\00work\FR685_LIN_RX_V01.X\mcc_generated_files/interrupt_manager.c:55
+;     if(INTCONbits.TMR0IE == 1 && INTCONbits.TMR0IF == 1)
+       a: 8b 1e        	btfss	0xb, 0x5
+       b: 0d 28        	goto	0xd
+       c: 0e 28        	goto	0xe
+       d: 16 28        	goto	0x16
+       e: 0b 1d        	btfss	0xb, 0x2
+       f: 11 28        	goto	0x11
+      10: 12 28        	goto	0x12
+      11: 16 28        	goto	0x16
+; D:\yiming\00work\FR685_LIN_RX_V01.X\mcc_generated_files/interrupt_manager.c:57
+;         TMR0_ISR();
+      12: 8f 31        	movlp	0xf
+      13: 7e 27        	call	0x77e
+      14: 80 31        	movlp	0x0
+; D:\yiming\00work\FR685_LIN_RX_V01.X\mcc_generated_files/interrupt_manager.c:58
+;     }
+      15: 39 28        	goto	0x39
+; D:\yiming\00work\FR685_LIN_RX_V01.X\mcc_generated_files/interrupt_manager.c:59
+;     else if(INTCONbits.PEIE == 1)
+      16: 0b 1f        	btfss	0xb, 0x6
+      17: 19 28        	goto	0x19
+      18: 1a 28        	goto	0x1a
+      19: 39 28        	goto	0x39
+; D:\yiming\00work\FR685_LIN_RX_V01.X\mcc_generated_files/interrupt_manager.c:61
+;         if(PIE1bits.TXIE == 1 && PIR1bits.TXIF == 1)
+      1a: 21 00        	movlb	0x1
+      1b: 11 1e        	btfss	0x11, 0x4
+      1c: 1e 28        	goto	0x1e
+      1d: 1f 28        	goto	0x1f
+      1e: 2a 28        	goto	0x2a
+      1f: 20 00        	movlb	0x0
+; __pbssBANK0():
+; D:\yiming\00work\FR685_LIN_RX_V01.X\mcc_generated_files/interrupt_manager.c:61
+      20: 11 1e        	btfss	0x11, 0x4
+      21: 23 28        	goto	0x23
+      22: 24 28        	goto	0x24
+      23: 2a 28        	goto	0x2a
+; D:\yiming\00work\FR685_LIN_RX_V01.X\mcc_generated_files/interrupt_manager.c:63
+;             EUSART_TxDefaultInterruptHandler();
+      24: 3b 08        	movf	0x3b, w
+      25: 8a 00        	movwf	0xa
+      26: 3a 08        	movf	0x3a, w
+      27: 0a 00        	callw
+; _led_states():
+; D:\yiming\00work\FR685_LIN_RX_V01.X\mcc_generated_files/interrupt_manager.c:63
+      28: 80 31        	movlp	0x0
+; D:\yiming\00work\FR685_LIN_RX_V01.X\mcc_generated_files/interrupt_manager.c:64
+;         } 
+      29: 39 28        	goto	0x39
+; D:\yiming\00work\FR685_LIN_RX_V01.X\mcc_generated_files/interrupt_manager.c:65
+;         else if(PIE1bits.RCIE == 1 && PIR1bits.RCIF == 1)
+      2a: 21 00        	movlb	0x1
+      2b: 91 1e        	btfss	0x11, 0x5
+      2c: 2e 28        	goto	0x2e
+      2d: 2f 28        	goto	0x2f
+      2e: 39 28        	goto	0x39
+      2f: 20 00        	movlb	0x0
+; _TMR0_InterruptHandler():
+; D:\yiming\00work\FR685_LIN_RX_V01.X\mcc_generated_files/interrupt_manager.c:65
+      30: 91 1e        	btfss	0x11, 0x5
+      31: 33 28        	goto	0x33
+; _EUSART_ErrorHandler():
+; D:\yiming\00work\FR685_LIN_RX_V01.X\mcc_generated_files/interrupt_manager.c:65
+      32: 34 28        	goto	0x34
+      33: 39 28        	goto	0x39
+; _EUSART_OverrunErrorHandler():
+; D:\yiming\00work\FR685_LIN_RX_V01.X\mcc_generated_files/interrupt_manager.c:67
+;             EUSART_RxDefaultInterruptHandler();
+      34: 39 08        	movf	0x39, w
+      35: 8a 00        	movwf	0xa
+; _EUSART_FramingErrorHandler():
+; D:\yiming\00work\FR685_LIN_RX_V01.X\mcc_generated_files/interrupt_manager.c:67
+      36: 38 08        	movf	0x38, w
+      37: 0a 00        	callw
+; _EUSART_RxDefaultInterruptHandler():
+; D:\yiming\00work\FR685_LIN_RX_V01.X\mcc_generated_files/interrupt_manager.c:67
+      38: 80 31        	movlp	0x0
+; D:\yiming\00work\FR685_LIN_RX_V01.X\mcc_generated_files/interrupt_manager.c:78
+; }
+      39: 7e 10        	bcf	0x7e, 0x0
+; _EUSART_TxDefaultInterruptHandler():
+      3a: 09 00        	retfie
+
+Disassembly of section cinit:
+
+0000003d <start_initialization>:
+; __initialization():
+      3d: 80 31        	movlp	0x0
+; _LIN_processData():
+      3e: 03 20        	call	0x3
+      3f: 80 31        	movlp	0x0
+; _uartRxOverflow():
+      40: ef 00        	movwf	0x6f
+; _timer0ReloadVal():
+      41: 6f 30        	movlw	0x6f
+; _eusartRxLastError():
+      42: 84 00        	movwf	0x4
+; _eusartRxCount():
+      43: 8f 30        	movlw	0x8f
+; _eusartRxTail():
+      44: 85 00        	movwf	0x5
+; _eusartRxHead():
+      45: c8 30        	movlw	0xc8
+; _eusartTxBufferRemaining():
+      46: 86 00        	movwf	0x6
+; _eusartTxTail():
+      47: 00 30        	movlw	0x0
+; _eusartTxHead():
+      48: 87 00        	movwf	0x7
+; LIN_handler@rxDataIndex():
+      49: 0f 30        	movlw	0xf
+; LIN_handler@LIN_rxState():
+      4a: 8e 31        	movlp	0xe
+; _LIN_signalTimeoutPending():
+      4b: 8e 26        	call	0x68e
+; _LIN_signalTimedOut():
+      4c: 80 31        	movlp	0x0
+; _LIN_validSignalReceived():
+      4d: 20 30        	movlw	0x20
+; _CountCallBack():
+      4e: 84 00        	movwf	0x4
+; _LIN_timerRunning():
+      4f: 00 30        	movlw	0x0
+; _LIN_rxCommandLength():
+      50: 85 00        	movwf	0x5
+; _LIN_rxCommand():
+      51: 41 30        	movlw	0x41
+; _LIN_rxInProgress():
+      52: 8e 31        	movlp	0xe
+; _fLamp_RL_Side():
+      53: 88 26        	call	0x688
+; _LIN_packet():
+      54: 80 31        	movlp	0x0
+      55: a0 30        	movlw	0xa0
+      56: 84 00        	movwf	0x4
+      57: 00 30        	movlw	0x0
+      58: 85 00        	movwf	0x5
+      59: 28 30        	movlw	0x28
+      5a: 8e 31        	movlp	0xe
+      5b: 88 26        	call	0x688
+      5c: 80 31        	movlp	0x0
+
+0000005d <end_of_initialization>:
+; __end_of__initialization():
+      5d: 7e 10        	bcf	0x7e, 0x0
+      5e: 20 00        	movlb	0x0
+      5f: 8f 31        	movlp	0xf
+      60: 8e 2f        	goto	0x78e
+
+00000061 <_dataSetLed>:
+; LIN_sendPacket@length():
+; D:\yiming\00work\FR685_LIN_RX_V01.X/board.c:70
+;   for (uint8_t i = 0; i < 8; i++) {
+      61: f9 01        	clrf	0x79
+; LIN_sendPacket@i():
+; D:\yiming\00work\FR685_LIN_RX_V01.X/board.c:71
+;     LEDdata[i] = RxData[i];
+      62: 79 08        	movf	0x79, w
+      63: 71 3e        	addlw	0x71, w
+      64: 86 00        	movwf	0x6
+; LIN_queuePacket@cmd():
+; D:\yiming\00work\FR685_LIN_RX_V01.X/board.c:71
+      65: 87 01        	clrf	0x7
+; LIN_queuePacket@i():
+; D:\yiming\00work\FR685_LIN_RX_V01.X/board.c:71
+      66: 70 08        	movf	0x70, w
+; LIN_queuePacket@found():
+; D:\yiming\00work\FR685_LIN_RX_V01.X/board.c:71
+      67: 79 07        	addwf	0x79, w
+; LIN_queuePacket@tempSchedule():
+; D:\yiming\00work\FR685_LIN_RX_V01.X/board.c:71
+      68: 84 00        	movwf	0x4
+; processLIN@cmd():
+; D:\yiming\00work\FR685_LIN_RX_V01.X/board.c:71
+      69: 85 01        	clrf	0x5
+      6a: 00 08        	movf	0x0, w
+      6b: 81 00        	movwf	0x1
+; D:\yiming\00work\FR685_LIN_RX_V01.X/board.c:72
+;   }
+      6c: 01 30        	movlw	0x1
+      6d: f9 07        	addwf	0x79, f
+      6e: 08 30        	movlw	0x8
+; __pdataBANK0():
+; D:\yiming\00work\FR685_LIN_RX_V01.X/board.c:72
+      6f: 79 02        	subwf	0x79, w
+; LIN_getChecksum@pid():
+; D:\yiming\00work\FR685_LIN_RX_V01.X/board.c:72
+      70: 03 1c        	btfss	0x3, 0x0
+; LIN_getChecksum@data():
+; D:\yiming\00work\FR685_LIN_RX_V01.X/board.c:72
+      71: 73 28        	goto	0x73
+; LIN_calcParity@PID():
+; D:\yiming\00work\FR685_LIN_RX_V01.X/board.c:72
+      72: 74 28        	goto	0x74
+; LIN_init@processData():
+; D:\yiming\00work\FR685_LIN_RX_V01.X/board.c:72
+      73: 62 28        	goto	0x62
+; LIN_getFromTable@length():
+; D:\yiming\00work\FR685_LIN_RX_V01.X/board.c:74
+;   if (LEDdata[0] == 0x24U) {
+      74: 24 30        	movlw	0x24
+; LIN_init@tableLength():
+; D:\yiming\00work\FR685_LIN_RX_V01.X/board.c:74
+      75: 71 06        	xorwf	0x71, w
+; LIN_checkPID@pid():
+; D:\yiming\00work\FR685_LIN_RX_V01.X/board.c:74
+      76: 03 1d        	btfss	0x3, 0x2
+; LIN_getChecksum@checksum():
+; D:\yiming\00work\FR685_LIN_RX_V01.X/board.c:74
+      77: 79 28        	goto	0x79
+; memcpy@s():
+; D:\yiming\00work\FR685_LIN_RX_V01.X/board.c:74
+      78: 7a 28        	goto	0x7a
+; EUSART_Write@txData():
+; D:\yiming\00work\FR685_LIN_RX_V01.X/board.c:74
+      79: ca 28        	goto	0xca
+; LIN_getPacket@cmd():
+; D:\yiming\00work\FR685_LIN_RX_V01.X/board.c:75
+;     NOP();
+      7a: 00 00        	nop
+; LIN_sendPacket@data():
+; D:\yiming\00work\FR685_LIN_RX_V01.X/board.c:76
+;     NOP();
+      7b: 00 00        	nop
+; D:\yiming\00work\FR685_LIN_RX_V01.X/board.c:77
+;     NOP();
+      7c: 00 00        	nop
+; LIN_handler@TxStatus():
+; D:\yiming\00work\FR685_LIN_RX_V01.X/board.c:78
+;     switch (LEDdata[2]) {
+      7d: 8e 28        	goto	0x8e
+; D:\yiming\00work\FR685_LIN_RX_V01.X/board.c:80
+;       loBeamOff_drlOff_PosOff();
+      7e: 87 31        	movlp	0x7
+      7f: 1b 27        	call	0x71b
+      80: 80 31        	movlp	0x0
+; D:\yiming\00work\FR685_LIN_RX_V01.X/board.c:81
+;       break;
+      81: b7 28        	goto	0xb7
+; D:\yiming\00work\FR685_LIN_RX_V01.X/board.c:92
+;       loBeamOff_drlOn_PosOff();
+      82: 86 31        	movlp	0x6
+      83: e3 26        	call	0x6e3
+      84: 80 31        	movlp	0x0
+; D:\yiming\00work\FR685_LIN_RX_V01.X/board.c:93
+;       break;
+      85: b7 28        	goto	0xb7
+; D:\yiming\00work\FR685_LIN_RX_V01.X/board.c:96
+;       loBeamOff_drlOff_PosOn();
+      86: 86 31        	movlp	0x6
+      87: ff 26        	call	0x6ff
+      88: 80 31        	movlp	0x0
+; D:\yiming\00work\FR685_LIN_RX_V01.X/board.c:97
+;       break;
+      89: b7 28        	goto	0xb7
+; D:\yiming\00work\FR685_LIN_RX_V01.X/board.c:113
+;       loBeamOn_drlOff_PosOn();
+      8a: 86 31        	movlp	0x6
+      8b: c7 26        	call	0x6c7
+      8c: 80 31        	movlp	0x0
+; D:\yiming\00work\FR685_LIN_RX_V01.X/board.c:114
+;       break;
+      8d: b7 28        	goto	0xb7
+; D:\yiming\00work\FR685_LIN_RX_V01.X/board.c:134
+;     }
+      8e: 73 08        	movf	0x73, w
+      8f: 29 3a        	xorlw	0x29
+      90: 03 19        	btfsc	0x3, 0x2
+      91: 7e 28        	goto	0x7e
+      92: 03 3a        	xorlw	0x3
+      93: 03 19        	btfsc	0x3, 0x2
+      94: 86 28        	goto	0x86
+      95: 01 3a        	xorlw	0x1
+      96: 03 19        	btfsc	0x3, 0x2
+      97: 8a 28        	goto	0x8a
+      98: 07 3a        	xorlw	0x7
+      99: 03 19        	btfsc	0x3, 0x2
+      9a: 7e 28        	goto	0x7e
+      9b: 1d 3a        	xorlw	0x1d
+      9c: 03 19        	btfsc	0x3, 0x2
+      9d: 7e 28        	goto	0x7e
+      9e: 03 3a        	xorlw	0x3
+      9f: 03 19        	btfsc	0x3, 0x2
+; __pbssBANK1():
+; D:\yiming\00work\FR685_LIN_RX_V01.X/board.c:134
+      a0: 86 28        	goto	0x86
+      a1: 01 3a        	xorlw	0x1
+      a2: 03 19        	btfsc	0x3, 0x2
+      a3: 8a 28        	goto	0x8a
+      a4: 5a 3a        	xorlw	0x5a
+      a5: 03 19        	btfsc	0x3, 0x2
+      a6: 82 28        	goto	0x82
+      a7: 03 3a        	xorlw	0x3
+; _eusartTxBuffer():
+; D:\yiming\00work\FR685_LIN_RX_V01.X/board.c:134
+      a8: 03 19        	btfsc	0x3, 0x2
+      a9: 82 28        	goto	0x82
+      aa: 06 3a        	xorlw	0x6
+      ab: 03 19        	btfsc	0x3, 0x2
+      ac: 82 28        	goto	0x82
+      ad: 1d 3a        	xorlw	0x1d
+      ae: 03 19        	btfsc	0x3, 0x2
+      af: 7e 28        	goto	0x7e
+; _ID_01_Data():
+; D:\yiming\00work\FR685_LIN_RX_V01.X/board.c:134
+      b0: 03 3a        	xorlw	0x3
+      b1: 03 19        	btfsc	0x3, 0x2
+      b2: 82 28        	goto	0x82
+      b3: c6 3a        	xorlw	0xc6
+      b4: 03 19        	btfsc	0x3, 0x2
+      b5: 8a 28        	goto	0x8a
+      b6: b7 28        	goto	0xb7
+; D:\yiming\00work\FR685_LIN_RX_V01.X/board.c:137
+;     if ((RxData[1] & HI_BEAM_MASK) != 0U) {
+      b7: 70 0a        	incf	0x70, w
+; _ID_00_Data():
+; D:\yiming\00work\FR685_LIN_RX_V01.X/board.c:137
+      b8: 86 00        	movwf	0x6
+      b9: 87 01        	clrf	0x7
+      ba: 01 08        	movf	0x1, w
+      bb: c0 39        	andlw	0xc0
+      bc: 03 19        	btfsc	0x3, 0x2
+      bd: bf 28        	goto	0xbf
+      be: c0 28        	goto	0xc0
+      bf: b3 29        	goto	0x1b3
+; _ID_18_Data():
+; D:\yiming\00work\FR685_LIN_RX_V01.X/board.c:139
+;       led.hiBeam.on();
+      c0: 65 30        	movlw	0x65
+      c1: 84 00        	movwf	0x4
+      c2: 85 30        	movlw	0x85
+      c3: 85 00        	movwf	0x5
+      c4: 01 3f        	moviw	1[FSR0]
+      c5: 8a 00        	movwf	0xa
+      c6: 00 3f        	moviw	0[FSR0]
+      c7: 0a 00        	callw
+; __pdataBANK1():
+; D:\yiming\00work\FR685_LIN_RX_V01.X/board.c:139
+      c8: 80 31        	movlp	0x0
+      c9: b3 29        	goto	0x1b3
+; D:\yiming\00work\FR685_LIN_RX_V01.X/board.c:142
+;   } else if ((RxData[0] == 0x01U) && (RxData[1] == 0x08U)) // lock
+      ca: 70 08        	movf	0x70, w
+      cb: 86 00        	movwf	0x6
+      cc: 87 01        	clrf	0x7
+      cd: 01 03        	decf	0x1, w
+      ce: 03 1d        	btfss	0x3, 0x2
+      cf: d1 28        	goto	0xd1
+      d0: d2 28        	goto	0xd2
+      d1: df 28        	goto	0xdf
+      d2: 70 0a        	incf	0x70, w
+      d3: 86 00        	movwf	0x6
+      d4: 87 01        	clrf	0x7
+      d5: 08 30        	movlw	0x8
+      d6: 01 06        	xorwf	0x1, w
+      d7: 03 1d        	btfss	0x3, 0x2
+      d8: da 28        	goto	0xda
+      d9: db 28        	goto	0xdb
+      da: df 28        	goto	0xdf
+; D:\yiming\00work\FR685_LIN_RX_V01.X/board.c:144
+;     drlOff_PosOff();
+      db: 8f 31        	movlp	0xf
+      dc: b3 27        	call	0x7b3
+      dd: 80 31        	movlp	0x0
+; D:\yiming\00work\FR685_LIN_RX_V01.X/board.c:145
+;   } else if ((RxData[0] == 0x11U) && (RxData[1] == 0x08U)) // unlock LED off
+      de: b3 29        	goto	0x1b3
+      df: 70 08        	movf	0x70, w
+      e0: 86 00        	movwf	0x6
+      e1: 87 01        	clrf	0x7
+      e2: 11 30        	movlw	0x11
+      e3: 01 06        	xorwf	0x1, w
+      e4: 03 1d        	btfss	0x3, 0x2
+      e5: e7 28        	goto	0xe7
+      e6: e8 28        	goto	0xe8
+      e7: f2 28        	goto	0xf2
+      e8: 70 0a        	incf	0x70, w
+      e9: 86 00        	movwf	0x6
+      ea: 87 01        	clrf	0x7
+      eb: 08 30        	movlw	0x8
+      ec: 01 06        	xorwf	0x1, w
+      ed: 03 1d        	btfss	0x3, 0x2
+      ee: f0 28        	goto	0xf0
+      ef: f1 28        	goto	0xf1
+      f0: f2 28        	goto	0xf2
+      f1: db 28        	goto	0xdb
+; D:\yiming\00work\FR685_LIN_RX_V01.X/board.c:148
+;   } else if ((RxData[0] == 0x11U) && (RxData[1] == 0x09U)) // unlock
+      f2: 70 08        	movf	0x70, w
+      f3: 86 00        	movwf	0x6
+      f4: 87 01        	clrf	0x7
+      f5: 11 30        	movlw	0x11
+      f6: 01 06        	xorwf	0x1, w
+      f7: 03 1d        	btfss	0x3, 0x2
+      f8: fa 28        	goto	0xfa
+      f9: fb 28        	goto	0xfb
+      fa: 08 29        	goto	0x108
+      fb: 70 0a        	incf	0x70, w
+      fc: 86 00        	movwf	0x6
+      fd: 87 01        	clrf	0x7
+      fe: 09 30        	movlw	0x9
+      ff: 01 06        	xorwf	0x1, w
+     100: 03 1d        	btfss	0x3, 0x2
+     101: 03 29        	goto	0x103
+     102: 04 29        	goto	0x104
+     103: 08 29        	goto	0x108
+; D:\yiming\00work\FR685_LIN_RX_V01.X/board.c:150
+;     drlOff_PosOn();
+     104: 8f 31        	movlp	0xf
+     105: c6 27        	call	0x7c6
+     106: 80 31        	movlp	0x0
+; D:\yiming\00work\FR685_LIN_RX_V01.X/board.c:151
+;   } else if ((RxData[0] == 0x11U) && (RxData[1] == 0x0AU)) // unlock
+     107: b3 29        	goto	0x1b3
+     108: 70 08        	movf	0x70, w
+     109: 86 00        	movwf	0x6
+     10a: 87 01        	clrf	0x7
+     10b: 11 30        	movlw	0x11
+     10c: 01 06        	xorwf	0x1, w
+     10d: 03 1d        	btfss	0x3, 0x2
+     10e: 10 29        	goto	0x110
+     10f: 11 29        	goto	0x111
+     110: 1b 29        	goto	0x11b
+     111: 70 0a        	incf	0x70, w
+     112: 86 00        	movwf	0x6
+     113: 87 01        	clrf	0x7
+     114: 0a 30        	movlw	0xa
+     115: 01 06        	xorwf	0x1, w
+     116: 03 1d        	btfss	0x3, 0x2
+     117: 19 29        	goto	0x119
+     118: 1a 29        	goto	0x11a
+     119: 1b 29        	goto	0x11b
+     11a: 04 29        	goto	0x104
+; D:\yiming\00work\FR685_LIN_RX_V01.X/board.c:154
+;   } else if ((RxData[0] == 0x11U) && (RxData[1] == 0x0DU)) // unlock 鑰匙靠近
+     11b: 70 08        	movf	0x70, w
+     11c: 86 00        	movwf	0x6
+     11d: 87 01        	clrf	0x7
+     11e: 11 30        	movlw	0x11
+     11f: 01 06        	xorwf	0x1, w
+     120: 03 1d        	btfss	0x3, 0x2
+     121: 23 29        	goto	0x123
+     122: 24 29        	goto	0x124
+     123: 2e 29        	goto	0x12e
+     124: 70 0a        	incf	0x70, w
+     125: 86 00        	movwf	0x6
+     126: 87 01        	clrf	0x7
+     127: 0d 30        	movlw	0xd
+     128: 01 06        	xorwf	0x1, w
+     129: 03 1d        	btfss	0x3, 0x2
+     12a: 2c 29        	goto	0x12c
+     12b: 2d 29        	goto	0x12d
+     12c: 2e 29        	goto	0x12e
+     12d: 04 29        	goto	0x104
+; D:\yiming\00work\FR685_LIN_RX_V01.X/board.c:157
+;   } else if ((RxData[0] == 0x11U) && (RxData[1] == 0x0BU)) // unlock
+     12e: 70 08        	movf	0x70, w
+     12f: 86 00        	movwf	0x6
+     130: 87 01        	clrf	0x7
+     131: 11 30        	movlw	0x11
+     132: 01 06        	xorwf	0x1, w
+     133: 03 1d        	btfss	0x3, 0x2
+     134: 36 29        	goto	0x136
+     135: 37 29        	goto	0x137
+     136: 41 29        	goto	0x141
+     137: 70 0a        	incf	0x70, w
+     138: 86 00        	movwf	0x6
+     139: 87 01        	clrf	0x7
+     13a: 0b 30        	movlw	0xb
+     13b: 01 06        	xorwf	0x1, w
+     13c: 03 1d        	btfss	0x3, 0x2
+     13d: 3f 29        	goto	0x13f
+     13e: 40 29        	goto	0x140
+     13f: 41 29        	goto	0x141
+     140: 04 29        	goto	0x104
+; D:\yiming\00work\FR685_LIN_RX_V01.X/board.c:160
+;   } else if ((RxData[0] == 0x11U) && (RxData[1] == 0x0CU)) // unlock
+     141: 70 08        	movf	0x70, w
+     142: 86 00        	movwf	0x6
+     143: 87 01        	clrf	0x7
+     144: 11 30        	movlw	0x11
+     145: 01 06        	xorwf	0x1, w
+     146: 03 1d        	btfss	0x3, 0x2
+     147: 49 29        	goto	0x149
+     148: 4a 29        	goto	0x14a
+     149: 54 29        	goto	0x154
+     14a: 70 0a        	incf	0x70, w
+     14b: 86 00        	movwf	0x6
+     14c: 87 01        	clrf	0x7
+     14d: 0c 30        	movlw	0xc
+     14e: 01 06        	xorwf	0x1, w
+     14f: 03 1d        	btfss	0x3, 0x2
+     150: 52 29        	goto	0x152
+     151: 53 29        	goto	0x153
+     152: 54 29        	goto	0x154
+     153: 04 29        	goto	0x104
+; D:\yiming\00work\FR685_LIN_RX_V01.X/board.c:163
+;   } else if ((RxData[0] == 0x28U) && (RxData[1] == 0x08U)) // unlock
+     154: 70 08        	movf	0x70, w
+     155: 86 00        	movwf	0x6
+     156: 87 01        	clrf	0x7
+     157: 28 30        	movlw	0x28
+     158: 01 06        	xorwf	0x1, w
+     159: 03 1d        	btfss	0x3, 0x2
+     15a: 5c 29        	goto	0x15c
+     15b: 5d 29        	goto	0x15d
+     15c: 67 29        	goto	0x167
+     15d: 70 0a        	incf	0x70, w
+     15e: 86 00        	movwf	0x6
+     15f: 87 01        	clrf	0x7
+     160: 08 30        	movlw	0x8
+     161: 01 06        	xorwf	0x1, w
+     162: 03 1d        	btfss	0x3, 0x2
+     163: 65 29        	goto	0x165
+     164: 66 29        	goto	0x166
+     165: 67 29        	goto	0x167
+     166: db 28        	goto	0xdb
+; D:\yiming\00work\FR685_LIN_RX_V01.X/board.c:166
+;   } else if ((RxData[0] == 0x31U) && (RxData[1] == 0x0AU)) // 熄火1
+     167: 70 08        	movf	0x70, w
+     168: 86 00        	movwf	0x6
+     169: 87 01        	clrf	0x7
+     16a: 31 30        	movlw	0x31
+     16b: 01 06        	xorwf	0x1, w
+     16c: 03 1d        	btfss	0x3, 0x2
+     16d: 6f 29        	goto	0x16f
+     16e: 70 29        	goto	0x170
+     16f: 7a 29        	goto	0x17a
+     170: 70 0a        	incf	0x70, w
+     171: 86 00        	movwf	0x6
+     172: 87 01        	clrf	0x7
+     173: 0a 30        	movlw	0xa
+     174: 01 06        	xorwf	0x1, w
+     175: 03 1d        	btfss	0x3, 0x2
+     176: 78 29        	goto	0x178
+     177: 79 29        	goto	0x179
+     178: 7a 29        	goto	0x17a
+     179: 04 29        	goto	0x104
+; D:\yiming\00work\FR685_LIN_RX_V01.X/board.c:169
+;   } else if ((RxData[0] == 0x31U) && (RxData[1] == 0x0BU)) // 熄火2 開門
+     17a: 70 08        	movf	0x70, w
+     17b: 86 00        	movwf	0x6
+     17c: 87 01        	clrf	0x7
+     17d: 31 30        	movlw	0x31
+     17e: 01 06        	xorwf	0x1, w
+     17f: 03 1d        	btfss	0x3, 0x2
+     180: 82 29        	goto	0x182
+     181: 83 29        	goto	0x183
+     182: 8d 29        	goto	0x18d
+     183: 70 0a        	incf	0x70, w
+     184: 86 00        	movwf	0x6
+     185: 87 01        	clrf	0x7
+     186: 0b 30        	movlw	0xb
+     187: 01 06        	xorwf	0x1, w
+     188: 03 1d        	btfss	0x3, 0x2
+     189: 8b 29        	goto	0x18b
+     18a: 8c 29        	goto	0x18c
+     18b: 8d 29        	goto	0x18d
+     18c: b3 29        	goto	0x1b3
+; D:\yiming\00work\FR685_LIN_RX_V01.X/board.c:171
+;   } else if ((RxData[0] == 0x31U) && (RxData[1] == 0x0CU)) // 熄火3 關門
+     18d: 70 08        	movf	0x70, w
+     18e: 86 00        	movwf	0x6
+     18f: 87 01        	clrf	0x7
+     190: 31 30        	movlw	0x31
+     191: 01 06        	xorwf	0x1, w
+     192: 03 1d        	btfss	0x3, 0x2
+     193: 95 29        	goto	0x195
+     194: 96 29        	goto	0x196
+     195: a0 29        	goto	0x1a0
+     196: 70 0a        	incf	0x70, w
+     197: 86 00        	movwf	0x6
+     198: 87 01        	clrf	0x7
+     199: 0c 30        	movlw	0xc
+     19a: 01 06        	xorwf	0x1, w
+     19b: 03 1d        	btfss	0x3, 0x2
+     19c: 9e 29        	goto	0x19e
+     19d: 9f 29        	goto	0x19f
+     19e: a0 29        	goto	0x1a0
+     19f: b3 29        	goto	0x1b3
+; D:\yiming\00work\FR685_LIN_RX_V01.X/board.c:173
+;   } else if ((RxData[0] == 0x31U) && (RxData[1] == 0x08U)) // 熄火4
+     1a0: 70 08        	movf	0x70, w
+     1a1: 86 00        	movwf	0x6
+     1a2: 87 01        	clrf	0x7
+     1a3: 31 30        	movlw	0x31
+     1a4: 01 06        	xorwf	0x1, w
+     1a5: 03 1d        	btfss	0x3, 0x2
+     1a6: a8 29        	goto	0x1a8
+     1a7: a9 29        	goto	0x1a9
+     1a8: b3 29        	goto	0x1b3
+     1a9: 70 0a        	incf	0x70, w
+     1aa: 86 00        	movwf	0x6
+     1ab: 87 01        	clrf	0x7
+     1ac: 08 30        	movlw	0x8
+     1ad: 01 06        	xorwf	0x1, w
+     1ae: 03 1d        	btfss	0x3, 0x2
+     1af: b1 29        	goto	0x1b1
+     1b0: b2 29        	goto	0x1b2
+     1b1: b3 29        	goto	0x1b3
+     1b2: db 28        	goto	0xdb
+; D:\yiming\00work\FR685_LIN_RX_V01.X/board.c:181
+;   if ((RxData[1] & HI_BEAM_MASK) == 0U) {
+     1b3: 70 0a        	incf	0x70, w
+     1b4: 86 00        	movwf	0x6
+     1b5: 87 01        	clrf	0x7
+     1b6: 01 08        	movf	0x1, w
+     1b7: c0 39        	andlw	0xc0
+     1b8: 03 1d        	btfss	0x3, 0x2
+     1b9: bb 29        	goto	0x1bb
+     1ba: bc 29        	goto	0x1bc
+     1bb: c5 29        	goto	0x1c5
+; D:\yiming\00work\FR685_LIN_RX_V01.X/board.c:182
+;     led.hiBeam.off();
+     1bc: 67 30        	movlw	0x67
+     1bd: 84 00        	movwf	0x4
+     1be: 85 30        	movlw	0x85
+     1bf: 85 00        	movwf	0x5
+     1c0: 01 3f        	moviw	1[FSR0]
+     1c1: 8a 00        	movwf	0xa
+     1c2: 00 3f        	moviw	0[FSR0]
+     1c3: 0a 00        	callw
+     1c4: 81 31        	movlp	0x1
+; D:\yiming\00work\FR685_LIN_RX_V01.X/board.c:184
+; }
+     1c5: 08 00        	return
+
+000001c6 <__ptext37>:
+; __ptext37():
+; D:\yiming\00work\FR685_LIN_RX_V01.X\mcc_generated_files\LINDrivers/lin_slave.c:122
+;     if (LIN_rxInProgress == true)
+     1c6: 20 00        	movlb	0x0
+     1c7: 52 03        	decf	0x52, w
+     1c8: 03 1d        	btfss	0x3, 0x2
+     1c9: cb 29        	goto	0x1cb
+     1ca: cc 29        	goto	0x1cc
+     1cb: c6 2a        	goto	0x2c6
+; D:\yiming\00work\FR685_LIN_RX_V01.X\mcc_generated_files\LINDrivers/lin_slave.c:124
+;         if (LIN_timerRunning == false)
+     1cc: 4f 08        	movf	0x4f, w
+     1cd: 03 1d        	btfss	0x3, 0x2
+     1ce: d0 29        	goto	0x1d0
+     1cf: d1 29        	goto	0x1d1
+     1d0: c6 2a        	goto	0x2c6
+; D:\yiming\00work\FR685_LIN_RX_V01.X\mcc_generated_files\LINDrivers/lin_slave.c:127
+;             LIN_rxState = LIN_RX_ERROR;
+     1d1: 08 30        	movlw	0x8
+     1d2: ca 00        	movwf	0x4a
+     1d3: c6 2a        	goto	0x2c6
+; D:\yiming\00work\FR685_LIN_RX_V01.X\mcc_generated_files\LINDrivers/lin_slave.c:134
+;         if (EUSART_is_rx_ready() > 0)
+     1d4: 8e 31        	movlp	0xe
+     1d5: a4 26        	call	0x6a4
+     1d6: 81 31        	movlp	0x1
+     1d7: 00 3a        	xorlw	0x0
+     1d8: 03 19        	btfsc	0x3, 0x2
+     1d9: db 29        	goto	0x1db
+     1da: dc 29        	goto	0x1dc
+     1db: ee 2a        	goto	0x2ee
+; D:\yiming\00work\FR685_LIN_RX_V01.X\mcc_generated_files\LINDrivers/lin_slave.c:137
+;             LIN_startTimer(READ_TIMEOUT);
+     1dc: 14 30        	movlw	0x14
+     1dd: 8f 31        	movlp	0xf
+     1de: 61 27        	call	0x761
+     1df: 81 31        	movlp	0x1
+; D:\yiming\00work\FR685_LIN_RX_V01.X\mcc_generated_files\LINDrivers/lin_slave.c:138
+;             LIN_rxInProgress = true;
+     1e0: 01 30        	movlw	0x1
+     1e1: 20 00        	movlb	0x0
+     1e2: d2 00        	movwf	0x52
+; D:\yiming\00work\FR685_LIN_RX_V01.X\mcc_generated_files\LINDrivers/lin_slave.c:139
+;             LIN_rxState = LIN_RX_BREAK;
+     1e3: 01 30        	movlw	0x1
+     1e4: ca 00        	movwf	0x4a
+     1e5: ee 2a        	goto	0x2ee
+; D:\yiming\00work\FR685_LIN_RX_V01.X\mcc_generated_files\LINDrivers/lin_slave.c:143
+;         if (EUSART_is_rx_ready() > 0)
+     1e6: 8e 31        	movlp	0xe
+     1e7: a4 26        	call	0x6a4
+     1e8: 81 31        	movlp	0x1
+     1e9: 00 3a        	xorlw	0x0
+     1ea: 03 19        	btfsc	0x3, 0x2
+     1eb: ed 29        	goto	0x1ed
+     1ec: ee 29        	goto	0x1ee
+     1ed: ee 2a        	goto	0x2ee
+; D:\yiming\00work\FR685_LIN_RX_V01.X\mcc_generated_files\LINDrivers/lin_slave.c:145
+;             if (LIN_breakCheck() == true)
+     1ee: 8f 31        	movlp	0xf
+     1ef: a0 27        	call	0x7a0
+     1f0: 81 31        	movlp	0x1
+     1f1: 01 3a        	xorlw	0x1
+     1f2: 03 1d        	btfss	0x3, 0x2
+     1f3: f5 29        	goto	0x1f5
+     1f4: f6 29        	goto	0x1f6
+     1f5: fa 29        	goto	0x1fa
+; D:\yiming\00work\FR685_LIN_RX_V01.X\mcc_generated_files\LINDrivers/lin_slave.c:147
+;                 LIN_rxState = LIN_RX_SYNC;
+     1f6: 02 30        	movlw	0x2
+     1f7: 20 00        	movlb	0x0
+     1f8: ca 00        	movwf	0x4a
+; D:\yiming\00work\FR685_LIN_RX_V01.X\mcc_generated_files\LINDrivers/lin_slave.c:148
+;             }
+     1f9: ee 2a        	goto	0x2ee
+; D:\yiming\00work\FR685_LIN_RX_V01.X\mcc_generated_files\LINDrivers/lin_slave.c:151
+;                 LIN_rxState = LIN_RX_ERROR;
+     1fa: 08 30        	movlw	0x8
+     1fb: 20 00        	movlb	0x0
+     1fc: ca 00        	movwf	0x4a
+     1fd: ee 2a        	goto	0x2ee
+; D:\yiming\00work\FR685_LIN_RX_V01.X\mcc_generated_files\LINDrivers/lin_slave.c:156
+;         if (EUSART_is_rx_ready() > 0)
+     1fe: 8e 31        	movlp	0xe
+     1ff: a4 26        	call	0x6a4
+     200: 81 31        	movlp	0x1
+     201: 00 3a        	xorlw	0x0
+     202: 03 19        	btfsc	0x3, 0x2
+     203: 05 2a        	goto	0x205
+     204: 06 2a        	goto	0x206
+     205: ee 2a        	goto	0x2ee
+; D:\yiming\00work\FR685_LIN_RX_V01.X\mcc_generated_files\LINDrivers/lin_slave.c:158
+;             if (EUSART_Read() == 0x55)
+     206: 86 31        	movlp	0x6
+     207: 45 26        	call	0x645
+     208: 81 31        	movlp	0x1
+     209: 55 3a        	xorlw	0x55
+     20a: 03 1d        	btfss	0x3, 0x2
+     20b: 0d 2a        	goto	0x20d
+     20c: 0e 2a        	goto	0x20e
+     20d: fa 29        	goto	0x1fa
+; D:\yiming\00work\FR685_LIN_RX_V01.X\mcc_generated_files\LINDrivers/lin_slave.c:160
+;                 LIN_rxState = LIN_RX_PID;
+     20e: 03 30        	movlw	0x3
+     20f: 20 00        	movlb	0x0
+     210: ca 00        	movwf	0x4a
+; D:\yiming\00work\FR685_LIN_RX_V01.X\mcc_generated_files\LINDrivers/lin_slave.c:161
+;             }
+     211: ee 2a        	goto	0x2ee
+; D:\yiming\00work\FR685_LIN_RX_V01.X\mcc_generated_files\LINDrivers/lin_slave.c:169
+;         if (EUSART_is_rx_ready() > 0)
+     212: 8e 31        	movlp	0xe
+     213: a4 26        	call	0x6a4
+     214: 81 31        	movlp	0x1
+     215: 00 3a        	xorlw	0x0
+     216: 03 19        	btfsc	0x3, 0x2
+     217: 19 2a        	goto	0x219
+     218: 1a 2a        	goto	0x21a
+     219: ee 2a        	goto	0x2ee
+; D:\yiming\00work\FR685_LIN_RX_V01.X\mcc_generated_files\LINDrivers/lin_slave.c:171
+;             LIN_packet.PID = EUSART_Read();
+     21a: 86 31        	movlp	0x6
+     21b: 45 26        	call	0x645
+     21c: 81 31        	movlp	0x1
+     21d: 20 00        	movlb	0x0
+     21e: d4 00        	movwf	0x54
+; D:\yiming\00work\FR685_LIN_RX_V01.X\mcc_generated_files\LINDrivers/lin_slave.c:174
+;             if (LIN_checkPID(LIN_packet.PID) == false)
+     21f: 54 08        	movf	0x54, w
+     220: 87 31        	movlp	0x7
+     221: 6d 27        	call	0x76d
+     222: 81 31        	movlp	0x1
+     223: 00 3a        	xorlw	0x0
+     224: 03 1d        	btfss	0x3, 0x2
+     225: 27 2a        	goto	0x227
+     226: 28 2a        	goto	0x228
+     227: 29 2a        	goto	0x229
+     228: fa 29        	goto	0x1fa
+; D:\yiming\00work\FR685_LIN_RX_V01.X\mcc_generated_files\LINDrivers/lin_slave.c:179
+;             LIN_packet.type = LIN_getFromTable(LIN_packet.PID, TYPE);
+     229: f0 01        	clrf	0x70
+     22a: f0 0a        	incf	0x70, f
+     22b: 20 00        	movlb	0x0
+     22c: 54 08        	movf	0x54, w
+     22d: 83 31        	movlp	0x3
+     22e: d8 23        	call	0x3d8
+     22f: 81 31        	movlp	0x1
+     230: 20 00        	movlb	0x0
+     231: de 00        	movwf	0x5e
+; D:\yiming\00work\FR685_LIN_RX_V01.X\mcc_generated_files\LINDrivers/lin_slave.c:180
+;             if (LIN_packet.type == RECEIVE)
+     232: 5e 03        	decf	0x5e, w
+     233: 03 1d        	btfss	0x3, 0x2
+     234: 36 2a        	goto	0x236
+     235: 37 2a        	goto	0x237
+     236: 42 2a        	goto	0x242
+; D:\yiming\00work\FR685_LIN_RX_V01.X\mcc_generated_files\LINDrivers/lin_slave.c:183
+;                 LIN_packet.length = LIN_getFromTable(LIN_packet.PID, LENGTH);
+     237: 02 30        	movlw	0x2
+     238: f0 00        	movwf	0x70
+     239: 54 08        	movf	0x54, w
+     23a: 83 31        	movlp	0x3
+     23b: d8 23        	call	0x3d8
+     23c: 81 31        	movlp	0x1
+     23d: 20 00        	movlb	0x0
+     23e: df 00        	movwf	0x5f
+; D:\yiming\00work\FR685_LIN_RX_V01.X\mcc_generated_files\LINDrivers/lin_slave.c:184
+;                 LIN_rxState = LIN_RX_DATA;
+     23f: 04 30        	movlw	0x4
+     240: ca 00        	movwf	0x4a
+; D:\yiming\00work\FR685_LIN_RX_V01.X\mcc_generated_files\LINDrivers/lin_slave.c:185
+;             }
+     241: ee 2a        	goto	0x2ee
+; D:\yiming\00work\FR685_LIN_RX_V01.X\mcc_generated_files\LINDrivers/lin_slave.c:189
+;                 LIN_disableRx();
+     242: 8e 31        	movlp	0xe
+     243: 50 26        	call	0x650
+     244: 81 31        	movlp	0x1
+; D:\yiming\00work\FR685_LIN_RX_V01.X\mcc_generated_files\LINDrivers/lin_slave.c:190
+;                 LIN_rxState = LIN_RX_TX_DATA;
+     245: 06 30        	movlw	0x6
+     246: 20 00        	movlb	0x0
+     247: ca 00        	movwf	0x4a
+     248: ee 2a        	goto	0x2ee
+; D:\yiming\00work\FR685_LIN_RX_V01.X\mcc_generated_files\LINDrivers/lin_slave.c:195
+;         if (EUSART_is_rx_ready() > 0)
+     249: 8e 31        	movlp	0xe
+     24a: a4 26        	call	0x6a4
+     24b: 81 31        	movlp	0x1
+     24c: 00 3a        	xorlw	0x0
+     24d: 03 19        	btfsc	0x3, 0x2
+     24e: 50 2a        	goto	0x250
+     24f: 51 2a        	goto	0x251
+     250: ee 2a        	goto	0x2ee
+; D:\yiming\00work\FR685_LIN_RX_V01.X\mcc_generated_files\LINDrivers/lin_slave.c:198
+;             LIN_packet.data[rxDataIndex] = EUSART_Read();
+     251: 86 31        	movlp	0x6
+     252: 45 26        	call	0x645
+     253: 81 31        	movlp	0x1
+     254: 20 00        	movlb	0x0
+     255: ea 00        	movwf	0x6a
+     256: 55 30        	movlw	0x55
+     257: eb 00        	movwf	0x6b
+     258: 00 30        	movlw	0x0
+     259: ec 00        	movwf	0x6c
+     25a: 49 08        	movf	0x49, w
+     25b: 6b 07        	addwf	0x6b, w
+     25c: ed 00        	movwf	0x6d
+     25d: 00 30        	movlw	0x0
+     25e: 6c 3d        	addwfc	0x6c, w
+     25f: ee 00        	movwf	0x6e
+     260: 6d 08        	movf	0x6d, w
+     261: 86 00        	movwf	0x6
+     262: 6e 08        	movf	0x6e, w
+     263: 87 00        	movwf	0x7
+     264: 6a 08        	movf	0x6a, w
+     265: 81 00        	movwf	0x1
+; D:\yiming\00work\FR685_LIN_RX_V01.X\mcc_generated_files\LINDrivers/lin_slave.c:199
+;             if (++rxDataIndex >= LIN_packet.length)
+     266: 01 30        	movlw	0x1
+     267: c9 07        	addwf	0x49, f
+     268: 5f 08        	movf	0x5f, w
+     269: 49 02        	subwf	0x49, w
+     26a: 03 1c        	btfss	0x3, 0x0
+     26b: 6d 2a        	goto	0x26d
+     26c: 6e 2a        	goto	0x26e
+     26d: ee 2a        	goto	0x2ee
+; D:\yiming\00work\FR685_LIN_RX_V01.X\mcc_generated_files\LINDrivers/lin_slave.c:202
+;                 rxDataIndex = 0;
+     26e: c9 01        	clrf	0x49
+; D:\yiming\00work\FR685_LIN_RX_V01.X\mcc_generated_files\LINDrivers/lin_slave.c:203
+;                 LIN_rxState = LIN_RX_CHECKSUM;
+     26f: 05 30        	movlw	0x5
+     270: ca 00        	movwf	0x4a
+     271: ee 2a        	goto	0x2ee
+; D:\yiming\00work\FR685_LIN_RX_V01.X\mcc_generated_files\LINDrivers/lin_slave.c:208
+;         if (EUSART_is_rx_ready() > 0)
+     272: 8e 31        	movlp	0xe
+     273: a4 26        	call	0x6a4
+     274: 81 31        	movlp	0x1
+     275: 00 3a        	xorlw	0x0
+     276: 03 19        	btfsc	0x3, 0x2
+     277: 79 2a        	goto	0x279
+     278: 7a 2a        	goto	0x27a
+     279: ee 2a        	goto	0x2ee
+; D:\yiming\00work\FR685_LIN_RX_V01.X\mcc_generated_files\LINDrivers/lin_slave.c:210
+;             LIN_packet.checksum = EUSART_Read();
+     27a: 86 31        	movlp	0x6
+     27b: 45 26        	call	0x645
+     27c: 81 31        	movlp	0x1
+     27d: 20 00        	movlb	0x0
+     27e: dd 00        	movwf	0x5d
+; D:\yiming\00work\FR685_LIN_RX_V01.X\mcc_generated_files\LINDrivers/lin_slave.c:212
+;             if (LIN_packet.checksum != LIN_getChecksum(LIN_packet.length, LIN_packet.PID, LIN_packet.data))
+     27f: 54 08        	movf	0x54, w
+     280: f0 00        	movwf	0x70
+     281: 55 30        	movlw	0x55
+     282: f1 00        	movwf	0x71
+     283: 00 30        	movlw	0x0
+     284: f2 00        	movwf	0x72
+     285: 5f 08        	movf	0x5f, w
+     286: 85 31        	movlp	0x5
+     287: 21 25        	call	0x521
+     288: 81 31        	movlp	0x1
+     289: 20 00        	movlb	0x0
+     28a: 5d 06        	xorwf	0x5d, w
+     28b: 03 19        	btfsc	0x3, 0x2
+     28c: 8e 2a        	goto	0x28e
+     28d: 8f 2a        	goto	0x28f
+     28e: 90 2a        	goto	0x290
+     28f: fa 29        	goto	0x1fa
+; D:\yiming\00work\FR685_LIN_RX_V01.X\mcc_generated_files\LINDrivers/lin_slave.c:218
+;                 LIN_rxState = LIN_RX_RDY;
+     290: 07 30        	movlw	0x7
+     291: 20 00        	movlb	0x0
+     292: ca 00        	movwf	0x4a
+     293: ee 2a        	goto	0x2ee
+; D:\yiming\00work\FR685_LIN_RX_V01.X\mcc_generated_files\LINDrivers/lin_slave.c:223
+;         TxStatus = LIN_queuePacket(LIN_packet.PID); // 依 PID 自動準備並送出從站回應。
+     294: 54 08        	movf	0x54, w
+     295: 83 31        	movlp	0x3
+     296: 77 23        	call	0x377
+     297: 81 31        	movlp	0x1
+     298: fd 00        	movwf	0x7d
+; D:\yiming\00work\FR685_LIN_RX_V01.X\mcc_generated_files\LINDrivers/lin_slave.c:224
+;         if(TxStatus==true){
+     299: 7d 03        	decf	0x7d, w
+     29a: 03 1d        	btfss	0x3, 0x2
+     29b: 9d 2a        	goto	0x29d
+     29c: 9e 2a        	goto	0x29e
+     29d: fa 29        	goto	0x1fa
+     29e: 90 2a        	goto	0x290
+; D:\yiming\00work\FR685_LIN_RX_V01.X\mcc_generated_files\LINDrivers/lin_slave.c:234
+;         LIN_processData();
+     29f: 3f 08        	movf	0x3f, w
+     2a0: 8a 00        	movwf	0xa
+     2a1: 3e 08        	movf	0x3e, w
+     2a2: 0a 00        	callw
+     2a3: 82 31        	movlp	0x2
+; D:\yiming\00work\FR685_LIN_RX_V01.X\mcc_generated_files\LINDrivers/lin_slave.c:240
+;         CountCallBack = 0;
+     2a4: 20 00        	movlb	0x0
+     2a5: ce 01        	clrf	0x4e
+; D:\yiming\00work\FR685_LIN_RX_V01.X\mcc_generated_files\LINDrivers/lin_slave.c:241
+;         LIN_timerRunning = false;
+     2a6: cf 01        	clrf	0x4f
+; D:\yiming\00work\FR685_LIN_RX_V01.X\mcc_generated_files\LINDrivers/lin_slave.c:243
+;         rxDataIndex = 0;
+     2a7: c9 01        	clrf	0x49
+; D:\yiming\00work\FR685_LIN_RX_V01.X\mcc_generated_files\LINDrivers/lin_slave.c:244
+;         LIN_rxInProgress = false;
+     2a8: d2 01        	clrf	0x52
+; D:\yiming\00work\FR685_LIN_RX_V01.X\mcc_generated_files\LINDrivers/lin_slave.c:245
+;         memset(LIN_packet.rawPacket, 0, sizeof(LIN_packet.rawPacket)); // clear receive data
+     2a9: 54 30        	movlw	0x54
+     2aa: f0 00        	movwf	0x70
+     2ab: 00 30        	movlw	0x0
+     2ac: f1 00        	movwf	0x71
+     2ad: 00 30        	movlw	0x0
+     2ae: f2 00        	movwf	0x72
+     2af: f3 00        	movwf	0x73
+     2b0: 0d 30        	movlw	0xd
+     2b1: f4 00        	movwf	0x74
+     2b2: 00 30        	movlw	0x0
+     2b3: f5 00        	movwf	0x75
+     2b4: 87 31        	movlp	0x7
+     2b5: b5 27        	call	0x7b5
+     2b6: 81 31        	movlp	0x1
+; D:\yiming\00work\FR685_LIN_RX_V01.X\mcc_generated_files\LINDrivers/lin_slave.c:247
+;         if (TXSTAbits.TRMT)
+     2b7: 23 00        	movlb	0x3
+     2b8: 9e 1c        	btfss	0x1e, 0x1
+     2b9: bb 2a        	goto	0x2bb
+     2ba: bc 2a        	goto	0x2bc
+     2bb: c2 2a        	goto	0x2c2
+; D:\yiming\00work\FR685_LIN_RX_V01.X\mcc_generated_files\LINDrivers/lin_slave.c:250
+;             LIN_enableRx();
+     2bc: 8e 31        	movlp	0xe
+     2bd: 55 26        	call	0x655
+     2be: 81 31        	movlp	0x1
+; D:\yiming\00work\FR685_LIN_RX_V01.X\mcc_generated_files\LINDrivers/lin_slave.c:251
+;             LIN_rxState = LIN_RX_IDLE;
+     2bf: 20 00        	movlb	0x0
+     2c0: ca 01        	clrf	0x4a
+; D:\yiming\00work\FR685_LIN_RX_V01.X\mcc_generated_files\LINDrivers/lin_slave.c:252
+;         }
+     2c1: ee 2a        	goto	0x2ee
+; D:\yiming\00work\FR685_LIN_RX_V01.X\mcc_generated_files\LINDrivers/lin_slave.c:255
+;             LIN_rxState = LIN_RX_WAIT;
+     2c2: 09 30        	movlw	0x9
+     2c3: 20 00        	movlb	0x0
+     2c4: ca 00        	movwf	0x4a
+     2c5: ee 2a        	goto	0x2ee
+; D:\yiming\00work\FR685_LIN_RX_V01.X\mcc_generated_files\LINDrivers/lin_slave.c:258
+;     }
+     2c6: 4a 08        	movf	0x4a, w
+     2c7: ea 00        	movwf	0x6a
+     2c8: eb 01        	clrf	0x6b
+     2c9: 6b 08        	movf	0x6b, w
+     2ca: 00 3a        	xorlw	0x0
+     2cb: 03 19        	btfsc	0x3, 0x2
+     2cc: ce 2a        	goto	0x2ce
+     2cd: ee 2a        	goto	0x2ee
+     2ce: 6a 08        	movf	0x6a, w
+     2cf: 00 3a        	xorlw	0x0
+     2d0: 03 19        	btfsc	0x3, 0x2
+     2d1: d4 29        	goto	0x1d4
+     2d2: 01 3a        	xorlw	0x1
+     2d3: 03 19        	btfsc	0x3, 0x2
+     2d4: e6 29        	goto	0x1e6
+     2d5: 03 3a        	xorlw	0x3
+     2d6: 03 19        	btfsc	0x3, 0x2
+     2d7: fe 29        	goto	0x1fe
+     2d8: 01 3a        	xorlw	0x1
+     2d9: 03 19        	btfsc	0x3, 0x2
+     2da: 12 2a        	goto	0x212
+     2db: 07 3a        	xorlw	0x7
+     2dc: 03 19        	btfsc	0x3, 0x2
+     2dd: 49 2a        	goto	0x249
+     2de: 01 3a        	xorlw	0x1
+     2df: 03 19        	btfsc	0x3, 0x2
+     2e0: 72 2a        	goto	0x272
+     2e1: 03 3a        	xorlw	0x3
+     2e2: 03 19        	btfsc	0x3, 0x2
+     2e3: 94 2a        	goto	0x294
+     2e4: 01 3a        	xorlw	0x1
+     2e5: 03 19        	btfsc	0x3, 0x2
+     2e6: 9f 2a        	goto	0x29f
+     2e7: 0f 3a        	xorlw	0xf
+     2e8: 03 19        	btfsc	0x3, 0x2
+     2e9: a4 2a        	goto	0x2a4
+     2ea: 01 3a        	xorlw	0x1
+     2eb: 03 19        	btfsc	0x3, 0x2
+     2ec: b7 2a        	goto	0x2b7
+     2ed: ee 2a        	goto	0x2ee
+; D:\yiming\00work\FR685_LIN_RX_V01.X\mcc_generated_files\LINDrivers/lin_slave.c:259
+;     return LIN_rxState;
+     2ee: 20 00        	movlb	0x0
+     2ef: 4a 08        	movf	0x4a, w
+; D:\yiming\00work\FR685_LIN_RX_V01.X\mcc_generated_files\LINDrivers/lin_slave.c:260
+; }
+     2f0: 08 00        	return
+
+000002f1 <__ptext72>:
+; _LIN_calcParity():
+; D:\yiming\00work\FR685_LIN_RX_V01.X\mcc_generated_files\LINDrivers/lin_slave.c:334
+; uint8_t LIN_calcParity(uint8_t CMD)
+     2f1: f1 00        	movwf	0x71
+; D:\yiming\00work\FR685_LIN_RX_V01.X\mcc_generated_files\LINDrivers/lin_slave.c:337
+;     PID.rawPID = CMD;
+     2f2: 71 08        	movf	0x71, w
+     2f3: f2 00        	movwf	0x72
+; D:\yiming\00work\FR685_LIN_RX_V01.X\mcc_generated_files\LINDrivers/lin_slave.c:347
+;     PID.P0 = PID.ID0 ^ PID.ID1;
+     2f4: f2 18        	btfsc	0x72, 0x1
+     2f5: f7 2a        	goto	0x2f7
+     2f6: f9 2a        	goto	0x2f9
+     2f7: 01 30        	movlw	0x1
+     2f8: fa 2a        	goto	0x2fa
+     2f9: 00 30        	movlw	0x0
+     2fa: f0 00        	movwf	0x70
+     2fb: 72 18        	btfsc	0x72, 0x0
+     2fc: fe 2a        	goto	0x2fe
+     2fd: 00 2b        	goto	0x300
+     2fe: 01 30        	movlw	0x1
+     2ff: 01 2b        	goto	0x301
+     300: 00 30        	movlw	0x0
+     301: 70 06        	xorwf	0x70, w
+     302: 03 1d        	btfss	0x3, 0x2
+     303: 05 2b        	goto	0x305
+     304: 07 2b        	goto	0x307
+     305: 72 17        	bsf	0x72, 0x6
+     306: 08 2b        	goto	0x308
+     307: 72 13        	bcf	0x72, 0x6
+; D:\yiming\00work\FR685_LIN_RX_V01.X\mcc_generated_files\LINDrivers/lin_slave.c:348
+;     PID.P0 = PID.P0 ^ PID.ID2;
+     308: 72 19        	btfsc	0x72, 0x2
+     309: 0b 2b        	goto	0x30b
+     30a: 0d 2b        	goto	0x30d
+     30b: 01 30        	movlw	0x1
+     30c: 0e 2b        	goto	0x30e
+     30d: 00 30        	movlw	0x0
+     30e: f0 00        	movwf	0x70
+     30f: 72 1b        	btfsc	0x72, 0x6
+     310: 12 2b        	goto	0x312
+     311: 14 2b        	goto	0x314
+     312: 01 30        	movlw	0x1
+     313: 15 2b        	goto	0x315
+     314: 00 30        	movlw	0x0
+     315: 70 06        	xorwf	0x70, w
+     316: 03 1d        	btfss	0x3, 0x2
+     317: 19 2b        	goto	0x319
+     318: 1b 2b        	goto	0x31b
+     319: 72 17        	bsf	0x72, 0x6
+     31a: 1c 2b        	goto	0x31c
+     31b: 72 13        	bcf	0x72, 0x6
+; D:\yiming\00work\FR685_LIN_RX_V01.X\mcc_generated_files\LINDrivers/lin_slave.c:349
+;     PID.P0 = PID.P0 ^ PID.ID4;
+     31c: 72 1a        	btfsc	0x72, 0x4
+     31d: 1f 2b        	goto	0x31f
+     31e: 21 2b        	goto	0x321
+     31f: 01 30        	movlw	0x1
+     320: 22 2b        	goto	0x322
+     321: 00 30        	movlw	0x0
+     322: f0 00        	movwf	0x70
+     323: 72 1b        	btfsc	0x72, 0x6
+     324: 26 2b        	goto	0x326
+     325: 28 2b        	goto	0x328
+     326: 01 30        	movlw	0x1
+     327: 29 2b        	goto	0x329
+     328: 00 30        	movlw	0x0
+     329: 70 06        	xorwf	0x70, w
+     32a: 03 1d        	btfss	0x3, 0x2
+     32b: 2d 2b        	goto	0x32d
+     32c: 2f 2b        	goto	0x32f
+     32d: 72 17        	bsf	0x72, 0x6
+     32e: 30 2b        	goto	0x330
+     32f: 72 13        	bcf	0x72, 0x6
+; D:\yiming\00work\FR685_LIN_RX_V01.X\mcc_generated_files\LINDrivers/lin_slave.c:350
+;     PID.P1 = PID.ID1 ^ PID.ID3;
+     330: f2 19        	btfsc	0x72, 0x3
+     331: 33 2b        	goto	0x333
+     332: 35 2b        	goto	0x335
+     333: 01 30        	movlw	0x1
+     334: 36 2b        	goto	0x336
+     335: 00 30        	movlw	0x0
+     336: f0 00        	movwf	0x70
+     337: f2 18        	btfsc	0x72, 0x1
+     338: 3a 2b        	goto	0x33a
+     339: 3c 2b        	goto	0x33c
+     33a: 01 30        	movlw	0x1
+     33b: 3d 2b        	goto	0x33d
+     33c: 00 30        	movlw	0x0
+     33d: 70 06        	xorwf	0x70, w
+     33e: 03 1d        	btfss	0x3, 0x2
+     33f: 41 2b        	goto	0x341
+     340: 43 2b        	goto	0x343
+     341: f2 17        	bsf	0x72, 0x7
+     342: 44 2b        	goto	0x344
+     343: f2 13        	bcf	0x72, 0x7
+; D:\yiming\00work\FR685_LIN_RX_V01.X\mcc_generated_files\LINDrivers/lin_slave.c:351
+;     PID.P1 = PID.P1 ^ PID.ID4;
+     344: 72 1a        	btfsc	0x72, 0x4
+     345: 47 2b        	goto	0x347
+     346: 49 2b        	goto	0x349
+     347: 01 30        	movlw	0x1
+     348: 4a 2b        	goto	0x34a
+     349: 00 30        	movlw	0x0
+     34a: f0 00        	movwf	0x70
+     34b: f2 1b        	btfsc	0x72, 0x7
+     34c: 4e 2b        	goto	0x34e
+     34d: 50 2b        	goto	0x350
+     34e: 01 30        	movlw	0x1
+     34f: 51 2b        	goto	0x351
+     350: 00 30        	movlw	0x0
+     351: 70 06        	xorwf	0x70, w
+     352: 03 1d        	btfss	0x3, 0x2
+     353: 55 2b        	goto	0x355
+     354: 57 2b        	goto	0x357
+     355: f2 17        	bsf	0x72, 0x7
+     356: 58 2b        	goto	0x358
+     357: f2 13        	bcf	0x72, 0x7
+; D:\yiming\00work\FR685_LIN_RX_V01.X\mcc_generated_files\LINDrivers/lin_slave.c:352
+;     PID.P1 = PID.P1 ^ PID.ID5;
+     358: f2 1a        	btfsc	0x72, 0x5
+     359: 5b 2b        	goto	0x35b
+     35a: 5d 2b        	goto	0x35d
+     35b: 01 30        	movlw	0x1
+     35c: 5e 2b        	goto	0x35e
+     35d: 00 30        	movlw	0x0
+     35e: f0 00        	movwf	0x70
+     35f: f2 1b        	btfsc	0x72, 0x7
+     360: 62 2b        	goto	0x362
+     361: 64 2b        	goto	0x364
+     362: 01 30        	movlw	0x1
+     363: 65 2b        	goto	0x365
+     364: 00 30        	movlw	0x0
+     365: 70 06        	xorwf	0x70, w
+     366: 03 1d        	btfss	0x3, 0x2
+     367: 69 2b        	goto	0x369
+     368: 6b 2b        	goto	0x36b
+     369: f2 17        	bsf	0x72, 0x7
+     36a: 6c 2b        	goto	0x36c
+     36b: f2 13        	bcf	0x72, 0x7
+; D:\yiming\00work\FR685_LIN_RX_V01.X\mcc_generated_files\LINDrivers/lin_slave.c:353
+;     PID.P1 = ~PID.P1;
+     36c: 03 10        	bcf	0x3, 0x0
+     36d: f2 1f        	btfss	0x72, 0x7
+     36e: 03 14        	bsf	0x3, 0x0
+     36f: 03 18        	btfsc	0x3, 0x0
+     370: 72 2b        	goto	0x372
+     371: 74 2b        	goto	0x374
+     372: f2 17        	bsf	0x72, 0x7
+     373: 75 2b        	goto	0x375
+     374: f2 13        	bcf	0x72, 0x7
+; D:\yiming\00work\FR685_LIN_RX_V01.X\mcc_generated_files\LINDrivers/lin_slave.c:355
+;     return PID.rawPID;
+     375: 72 08        	movf	0x72, w
+; D:\yiming\00work\FR685_LIN_RX_V01.X\mcc_generated_files\LINDrivers/lin_slave.c:356
+; }
+     376: 08 00        	return
+
+00000377 <__ptext63>:
+; __end_of_LIN_calcParity():
+; D:\yiming\00work\FR685_LIN_RX_V01.X\mcc_generated_files\LINDrivers/lin_slave.c:75
+; bool LIN_queuePacket(uint8_t cmd)
+     377: 20 00        	movlb	0x0
+     378: e5 00        	movwf	0x65
+; D:\yiming\00work\FR685_LIN_RX_V01.X\mcc_generated_files\LINDrivers/lin_slave.c:78
+;     const lin_rx_cmd_t *tempSchedule = LIN_rxCommand; // copy table pointer so we can modify it
+     379: 51 08        	movf	0x51, w
+     37a: e8 00        	movwf	0x68
+; D:\yiming\00work\FR685_LIN_RX_V01.X\mcc_generated_files\LINDrivers/lin_slave.c:79
+;     bool found=false;
+     37b: e7 01        	clrf	0x67
+; D:\yiming\00work\FR685_LIN_RX_V01.X\mcc_generated_files\LINDrivers/lin_slave.c:81
+;     cmd &= 0x3F; // command 只使用 PID 的 ID0~ID5，清除可能存在的 parity bits。
+     37c: 3f 30        	movlw	0x3f
+     37d: e5 05        	andwf	0x65, f
+; D:\yiming\00work\FR685_LIN_RX_V01.X\mcc_generated_files\LINDrivers/lin_slave.c:82
+;     for (uint8_t i = 0; i < LIN_rxCommandLength; i++)
+     37e: e6 01        	clrf	0x66
+     37f: 90 2b        	goto	0x390
+; D:\yiming\00work\FR685_LIN_RX_V01.X\mcc_generated_files\LINDrivers/lin_slave.c:84
+;         if (cmd == tempSchedule->cmd)
+     380: 68 08        	movf	0x68, w
+     381: 86 00        	movwf	0x6
+     382: 87 01        	clrf	0x7
+     383: 01 08        	movf	0x1, w
+     384: 65 06        	xorwf	0x65, w
+     385: 03 1d        	btfss	0x3, 0x2
+     386: 88 2b        	goto	0x388
+     387: 89 2b        	goto	0x389
+     388: 8c 2b        	goto	0x38c
+; D:\yiming\00work\FR685_LIN_RX_V01.X\mcc_generated_files\LINDrivers/lin_slave.c:86
+;             found=true;
+     389: 01 30        	movlw	0x1
+     38a: e7 00        	movwf	0x67
+; D:\yiming\00work\FR685_LIN_RX_V01.X\mcc_generated_files\LINDrivers/lin_slave.c:87
+;             break;
+     38b: 96 2b        	goto	0x396
+; D:\yiming\00work\FR685_LIN_RX_V01.X\mcc_generated_files\LINDrivers/lin_slave.c:89
+;         tempSchedule++; // go to next entry
+     38c: 05 30        	movlw	0x5
+     38d: e8 07        	addwf	0x68, f
+; D:\yiming\00work\FR685_LIN_RX_V01.X\mcc_generated_files\LINDrivers/lin_slave.c:90
+;     }
+     38e: 01 30        	movlw	0x1
+     38f: e6 07        	addwf	0x66, f
+     390: 50 08        	movf	0x50, w
+     391: 66 02        	subwf	0x66, w
+     392: 03 1c        	btfss	0x3, 0x0
+     393: 95 2b        	goto	0x395
+     394: 96 2b        	goto	0x396
+     395: 80 2b        	goto	0x380
+; D:\yiming\00work\FR685_LIN_RX_V01.X\mcc_generated_files\LINDrivers/lin_slave.c:93
+;     if(found==false){
+     396: 67 08        	movf	0x67, w
+     397: 03 1d        	btfss	0x3, 0x2
+     398: 9a 2b        	goto	0x39a
+     399: 9b 2b        	goto	0x39b
+     39a: 9e 2b        	goto	0x39e
+; D:\yiming\00work\FR685_LIN_RX_V01.X\mcc_generated_files\LINDrivers/lin_slave.c:94
+;         return found;
+     39b: 20 00        	movlb	0x0
+     39c: 67 08        	movf	0x67, w
+     39d: d7 2b        	goto	0x3d7
+; D:\yiming\00work\FR685_LIN_RX_V01.X\mcc_generated_files\LINDrivers/lin_slave.c:97
+;     LIN_packet.type = tempSchedule->type;
+     39e: 68 0a        	incf	0x68, w
+     39f: 86 00        	movwf	0x6
+     3a0: 87 01        	clrf	0x7
+     3a1: 01 08        	movf	0x1, w
+     3a2: de 00        	movwf	0x5e
+; D:\yiming\00work\FR685_LIN_RX_V01.X\mcc_generated_files\LINDrivers/lin_slave.c:98
+;     LIN_packet.length = tempSchedule->length;
+     3a3: 68 08        	movf	0x68, w
+     3a4: 02 3e        	addlw	0x2, w
+     3a5: 86 00        	movwf	0x6
+     3a6: 87 01        	clrf	0x7
+     3a7: 01 08        	movf	0x1, w
+     3a8: df 00        	movwf	0x5f
+; D:\yiming\00work\FR685_LIN_RX_V01.X\mcc_generated_files\LINDrivers/lin_slave.c:104
+;     memcpy(LIN_packet.data, tempSchedule->data, LIN_packet.length);
+     3a9: 55 30        	movlw	0x55
+     3aa: f0 00        	movwf	0x70
+     3ab: 00 30        	movlw	0x0
+     3ac: f1 00        	movwf	0x71
+     3ad: 68 08        	movf	0x68, w
+     3ae: 03 3e        	addlw	0x3, w
+     3af: 86 00        	movwf	0x6
+     3b0: 87 01        	clrf	0x7
+     3b1: 40 3f        	moviw	0[FSR1]
+     3b2: f2 00        	movwf	0x72
+     3b3: 41 3f        	moviw	1[FSR1]
+     3b4: f3 00        	movwf	0x73
+     3b5: 5f 08        	movf	0x5f, w
+     3b6: e3 00        	movwf	0x63
+     3b7: e4 01        	clrf	0x64
+     3b8: 63 08        	movf	0x63, w
+     3b9: f4 00        	movwf	0x74
+     3ba: 64 08        	movf	0x64, w
+     3bb: f5 00        	movwf	0x75
+     3bc: 86 31        	movlp	0x6
+     3bd: 89 26        	call	0x689
+     3be: 83 31        	movlp	0x3
+; D:\yiming\00work\FR685_LIN_RX_V01.X\mcc_generated_files\LINDrivers/lin_slave.c:107
+;     LIN_packet.checksum = LIN_getChecksum(LIN_packet.length, LIN_packet.PID, LIN_packet.data);
+     3bf: 20 00        	movlb	0x0
+     3c0: 54 08        	movf	0x54, w
+     3c1: f0 00        	movwf	0x70
+     3c2: 55 30        	movlw	0x55
+     3c3: f1 00        	movwf	0x71
+     3c4: 00 30        	movlw	0x0
+     3c5: f2 00        	movwf	0x72
+     3c6: 5f 08        	movf	0x5f, w
+     3c7: 85 31        	movlp	0x5
+     3c8: 21 25        	call	0x521
+     3c9: 83 31        	movlp	0x3
+     3ca: 20 00        	movlb	0x0
+     3cb: dd 00        	movwf	0x5d
+; D:\yiming\00work\FR685_LIN_RX_V01.X\mcc_generated_files\LINDrivers/lin_slave.c:108
+;     LIN_sendPacket(LIN_packet.length, LIN_packet.PID, LIN_packet.data);
+     3cc: 54 08        	movf	0x54, w
+     3cd: fa 00        	movwf	0x7a
+     3ce: 55 30        	movlw	0x55
+     3cf: fb 00        	movwf	0x7b
+     3d0: 00 30        	movlw	0x0
+     3d1: fc 00        	movwf	0x7c
+     3d2: 5f 08        	movf	0x5f, w
+     3d3: 86 31        	movlp	0x6
+     3d4: 20 26        	call	0x620
+     3d5: 83 31        	movlp	0x3
+     3d6: 9b 2b        	goto	0x39b
+; D:\yiming\00work\FR685_LIN_RX_V01.X\mcc_generated_files\LINDrivers/lin_slave.c:110
+; }
+     3d7: 08 00        	return
+
+000003d8 <__ptext71>:
+; __end_of_LIN_queuePacket():
+; D:\yiming\00work\FR685_LIN_RX_V01.X\mcc_generated_files\LINDrivers/lin_slave.c:286
+; uint8_t LIN_getFromTable(uint8_t cmd, lin_sch_param_t param)
+     3d8: f3 00        	movwf	0x73
+; D:\yiming\00work\FR685_LIN_RX_V01.X\mcc_generated_files\LINDrivers/lin_slave.c:288
+;     const lin_rx_cmd_t *rxCommand = LIN_rxCommand; // copy table pointer so we can modify it
+     3d9: 20 00        	movlb	0x0
+     3da: 51 08        	movf	0x51, w
+     3db: f5 00        	movwf	0x75
+; D:\yiming\00work\FR685_LIN_RX_V01.X\mcc_generated_files\LINDrivers/lin_slave.c:291
+;     cmd &= 0x3F; // table 以 6-bit command 比對，不包含 PID parity bits。
+     3dc: 3f 30        	movlw	0x3f
+     3dd: f3 05        	andwf	0x73, f
+; D:\yiming\00work\FR685_LIN_RX_V01.X\mcc_generated_files\LINDrivers/lin_slave.c:293
+;     for (uint8_t length = 0; length < LIN_rxCommandLength; length++)
+     3de: f4 01        	clrf	0x74
+     3df: fe 2b        	goto	0x3fe
+; D:\yiming\00work\FR685_LIN_RX_V01.X\mcc_generated_files\LINDrivers/lin_slave.c:295
+;         if (cmd == rxCommand->cmd)
+     3e0: 75 08        	movf	0x75, w
+     3e1: 86 00        	movwf	0x6
+     3e2: 87 01        	clrf	0x7
+     3e3: 01 08        	movf	0x1, w
+     3e4: 73 06        	xorwf	0x73, w
+     3e5: 03 1d        	btfss	0x3, 0x2
+     3e6: e8 2b        	goto	0x3e8
+     3e7: e9 2b        	goto	0x3e9
+     3e8: ea 2b        	goto	0x3ea
+     3e9: 15 2c        	goto	0x415
+; D:\yiming\00work\FR685_LIN_RX_V01.X\mcc_generated_files\LINDrivers/lin_slave.c:299
+;         rxCommand++; // go to next entry
+     3ea: 05 30        	movlw	0x5
+     3eb: f5 07        	addwf	0x75, f
+; D:\yiming\00work\FR685_LIN_RX_V01.X\mcc_generated_files\LINDrivers/lin_slave.c:301
+;         if (length == (LIN_rxCommandLength - 1))
+     3ec: 50 08        	movf	0x50, w
+     3ed: ff 3e        	addlw	0x7f, f
+     3ee: f1 00        	movwf	0x71
+     3ef: ff 30        	movlw	0xff
+     3f0: 03 18        	btfsc	0x3, 0x0
+     3f1: 00 30        	movlw	0x0
+     3f2: f2 00        	movwf	0x72
+     3f3: 74 08        	movf	0x74, w
+     3f4: 71 06        	xorwf	0x71, w
+     3f5: 72 04        	iorwf	0x72, w
+     3f6: 03 1d        	btfss	0x3, 0x2
+     3f7: f9 2b        	goto	0x3f9
+     3f8: fa 2b        	goto	0x3fa
+     3f9: fc 2b        	goto	0x3fc
+; D:\yiming\00work\FR685_LIN_RX_V01.X\mcc_generated_files\LINDrivers/lin_slave.c:303
+;             return ERROR; // command 不存在於 schedule table。
+     3fa: 02 30        	movlw	0x2
+     3fb: 28 2c        	goto	0x428
+; D:\yiming\00work\FR685_LIN_RX_V01.X\mcc_generated_files\LINDrivers/lin_slave.c:305
+;     }
+     3fc: 01 30        	movlw	0x1
+     3fd: f4 07        	addwf	0x74, f
+     3fe: 50 08        	movf	0x50, w
+     3ff: 74 02        	subwf	0x74, w
+     400: 03 1c        	btfss	0x3, 0x0
+     401: 03 2c        	goto	0x403
+     402: 04 2c        	goto	0x404
+     403: e0 2b        	goto	0x3e0
+     404: 15 2c        	goto	0x415
+; D:\yiming\00work\FR685_LIN_RX_V01.X\mcc_generated_files\LINDrivers/lin_slave.c:310
+;         return (uint8_t)rxCommand->cmd;
+     405: 75 08        	movf	0x75, w
+     406: 86 00        	movwf	0x6
+     407: 87 01        	clrf	0x7
+     408: 01 08        	movf	0x1, w
+     409: 28 2c        	goto	0x428
+; D:\yiming\00work\FR685_LIN_RX_V01.X\mcc_generated_files\LINDrivers/lin_slave.c:312
+;         return (uint8_t)rxCommand->type;
+     40a: 75 0a        	incf	0x75, w
+     40b: 86 00        	movwf	0x6
+     40c: 87 01        	clrf	0x7
+     40d: 01 08        	movf	0x1, w
+     40e: 28 2c        	goto	0x428
+; D:\yiming\00work\FR685_LIN_RX_V01.X\mcc_generated_files\LINDrivers/lin_slave.c:314
+;         return (uint8_t)rxCommand->length;
+     40f: 75 08        	movf	0x75, w
+     410: 02 3e        	addlw	0x2, w
+     411: 86 00        	movwf	0x6
+     412: 87 01        	clrf	0x7
+     413: 01 08        	movf	0x1, w
+     414: 28 2c        	goto	0x428
+; D:\yiming\00work\FR685_LIN_RX_V01.X\mcc_generated_files\LINDrivers/lin_slave.c:317
+;     }
+     415: 70 08        	movf	0x70, w
+     416: f1 00        	movwf	0x71
+     417: f2 01        	clrf	0x72
+     418: 72 08        	movf	0x72, w
+     419: 00 3a        	xorlw	0x0
+     41a: 03 19        	btfsc	0x3, 0x2
+     41b: 1d 2c        	goto	0x41d
+     41c: fa 2b        	goto	0x3fa
+     41d: 71 08        	movf	0x71, w
+     41e: 00 3a        	xorlw	0x0
+     41f: 03 19        	btfsc	0x3, 0x2
+     420: 05 2c        	goto	0x405
+     421: 01 3a        	xorlw	0x1
+     422: 03 19        	btfsc	0x3, 0x2
+     423: 0a 2c        	goto	0x40a
+     424: 03 3a        	xorlw	0x3
+     425: 03 19        	btfsc	0x3, 0x2
+     426: 0f 2c        	goto	0x40f
+     427: fa 2b        	goto	0x3fa
+; D:\yiming\00work\FR685_LIN_RX_V01.X\mcc_generated_files\LINDrivers/lin_slave.c:320
+; }
+     428: 08 00        	return
+
+00000429 <__ptext8>:
+; __ptext8():
+; D:\yiming\00work\FR685_LIN_RX_V01.X/LED.c:171
+;   led.pos.off();
+     429: 55 30        	movlw	0x55
+     42a: 84 00        	movwf	0x4
+     42b: 85 30        	movlw	0x85
+     42c: 85 00        	movwf	0x5
+     42d: 01 3f        	moviw	1[FSR0]
+     42e: 8a 00        	movwf	0xa
+     42f: 00 3f        	moviw	0[FSR0]
+     430: 0a 00        	callw
+     431: 84 31        	movlp	0x4
+; D:\yiming\00work\FR685_LIN_RX_V01.X/LED.c:172
+;   led.drl.off();
+     432: 5b 30        	movlw	0x5b
+     433: 84 00        	movwf	0x4
+     434: 85 30        	movlw	0x85
+     435: 85 00        	movwf	0x5
+     436: 01 3f        	moviw	1[FSR0]
+     437: 8a 00        	movwf	0xa
+     438: 00 3f        	moviw	0[FSR0]
+     439: 0a 00        	callw
+     43a: 84 31        	movlp	0x4
+; D:\yiming\00work\FR685_LIN_RX_V01.X/LED.c:173
+;   led.loBeam.off();
+     43b: 61 30        	movlw	0x61
+     43c: 84 00        	movwf	0x4
+     43d: 85 30        	movlw	0x85
+     43e: 85 00        	movwf	0x5
+     43f: 01 3f        	moviw	1[FSR0]
+     440: 8a 00        	movwf	0xa
+     441: 00 3f        	moviw	0[FSR0]
+     442: 0a 00        	callw
+     443: 84 31        	movlp	0x4
+; D:\yiming\00work\FR685_LIN_RX_V01.X/LED.c:174
+;   led.hiBeam.off();
+     444: 67 30        	movlw	0x67
+     445: 84 00        	movwf	0x4
+     446: 85 30        	movlw	0x85
+     447: 85 00        	movwf	0x5
+     448: 01 3f        	moviw	1[FSR0]
+     449: 8a 00        	movwf	0xa
+     44a: 00 3f        	moviw	0[FSR0]
+     44b: 0a 00        	callw
+     44c: 84 31        	movlp	0x4
+; D:\yiming\00work\FR685_LIN_RX_V01.X/LED.c:175
+;   led.turnLeft.off();
+     44d: 6d 30        	movlw	0x6d
+     44e: 84 00        	movwf	0x4
+     44f: 85 30        	movlw	0x85
+     450: 85 00        	movwf	0x5
+     451: 01 3f        	moviw	1[FSR0]
+     452: 8a 00        	movwf	0xa
+     453: 00 3f        	moviw	0[FSR0]
+     454: 0a 00        	callw
+     455: 84 31        	movlp	0x4
+; D:\yiming\00work\FR685_LIN_RX_V01.X/LED.c:176
+;   led.turnRight.off();
+     456: 73 30        	movlw	0x73
+     457: 84 00        	movwf	0x4
+     458: 85 30        	movlw	0x85
+     459: 85 00        	movwf	0x5
+     45a: 01 3f        	moviw	1[FSR0]
+     45b: 8a 00        	movwf	0xa
+     45c: 00 3f        	moviw	0[FSR0]
+     45d: 0a 00        	callw
+     45e: 84 31        	movlp	0x4
+; D:\yiming\00work\FR685_LIN_RX_V01.X/LED.c:180
+;   uint8_t tmp_pos = LED_POS_IS_ON();
+     45f: 8e 31        	movlp	0xe
+     460: 2b 26        	call	0x62b
+     461: 84 31        	movlp	0x4
+; D:\yiming\00work\FR685_LIN_RX_V01.X/LED.c:181
+;   uint8_t tmp_drl = LED_DRL_IS_ON();
+     462: 8e 31        	movlp	0xe
+     463: 22 26        	call	0x622
+     464: 84 31        	movlp	0x4
+; D:\yiming\00work\FR685_LIN_RX_V01.X/LED.c:182
+;   uint8_t tmp_loBeam = LED_LO_BEAM_IS_ON();
+     465: 8e 31        	movlp	0xe
+     466: 28 26        	call	0x628
+     467: 84 31        	movlp	0x4
+; D:\yiming\00work\FR685_LIN_RX_V01.X/LED.c:183
+;   uint8_t tmp_hiBeam = LED_HI_BEAM_IS_ON();
+     468: 8e 31        	movlp	0xe
+     469: 25 26        	call	0x625
+     46a: 84 31        	movlp	0x4
+; D:\yiming\00work\FR685_LIN_RX_V01.X/LED.c:184
+;   uint8_t tmp_turnLeft = LED_TURN_LEFT_IS_ON();
+     46b: 8e 31        	movlp	0xe
+     46c: 2e 26        	call	0x62e
+     46d: 84 31        	movlp	0x4
+; D:\yiming\00work\FR685_LIN_RX_V01.X/LED.c:185
+;   uint8_t tmp_turnRight = LED_TURN_RIGHT_IS_ON();
+     46e: 8e 31        	movlp	0xe
+     46f: 31 26        	call	0x631
+     470: 84 31        	movlp	0x4
+; D:\yiming\00work\FR685_LIN_RX_V01.X/LED.c:188
+; }
+     471: 08 00        	return
+
+00000472 <__ptext31>:
+; __end_of_LED_Init():
+; D:\yiming\00work\FR685_LIN_RX_V01.X\mcc_generated_files/eusart.c:91
+;     PIE1bits.RCIE = 0;
+     472: 21 00        	movlb	0x1
+     473: 91 12        	bcf	0x11, 0x5
+; D:\yiming\00work\FR685_LIN_RX_V01.X\mcc_generated_files/eusart.c:92
+;     EUSART_SetRxInterruptHandler(EUSART_Receive_ISR);
+     474: b0 30        	movlw	0xb0
+     475: f0 00        	movwf	0x70
+     476: 04 30        	movlw	0x4
+     477: f1 00        	movwf	0x71
+     478: 8e 31        	movlp	0xe
+     479: 76 26        	call	0x676
+     47a: 84 31        	movlp	0x4
+; D:\yiming\00work\FR685_LIN_RX_V01.X\mcc_generated_files/eusart.c:93
+;     PIE1bits.TXIE = 0;
+     47b: 21 00        	movlb	0x1
+     47c: 11 12        	bcf	0x11, 0x4
+; D:\yiming\00work\FR685_LIN_RX_V01.X\mcc_generated_files/eusart.c:94
+;     EUSART_SetTxInterruptHandler(EUSART_Transmit_ISR);
+     47d: a9 30        	movlw	0xa9
+     47e: f0 00        	movwf	0x70
+     47f: 06 30        	movlw	0x6
+     480: f1 00        	movwf	0x71
+     481: 8e 31        	movlp	0xe
+     482: 7c 26        	call	0x67c
+     483: 84 31        	movlp	0x4
+; D:\yiming\00work\FR685_LIN_RX_V01.X\mcc_generated_files/eusart.c:98
+;     BAUDCON = 0x18;
+     484: 18 30        	movlw	0x18
+     485: 23 00        	movlb	0x3
+     486: 9f 00        	movwf	0x1f
+; D:\yiming\00work\FR685_LIN_RX_V01.X\mcc_generated_files/eusart.c:101
+;     RCSTA = 0x90;
+     487: 90 30        	movlw	0x90
+     488: 9d 00        	movwf	0x1d
+; D:\yiming\00work\FR685_LIN_RX_V01.X\mcc_generated_files/eusart.c:104
+;     TXSTA = 0x24;
+     489: 24 30        	movlw	0x24
+     48a: 9e 00        	movwf	0x1e
+; D:\yiming\00work\FR685_LIN_RX_V01.X\mcc_generated_files/eusart.c:107
+;     SPBRGL = 0xFF;
+     48b: ff 30        	movlw	0xff
+     48c: 9b 00        	movwf	0x1b
+; D:\yiming\00work\FR685_LIN_RX_V01.X\mcc_generated_files/eusart.c:110
+;     SPBRGH = 0x02;
+     48d: 02 30        	movlw	0x2
+     48e: 9c 00        	movwf	0x1c
+; D:\yiming\00work\FR685_LIN_RX_V01.X\mcc_generated_files/eusart.c:113
+;     EUSART_SetFramingErrorHandler(EUSART_DefaultFramingErrorHandler);
+     48f: 1d 30        	movlw	0x1d
+     490: f0 00        	movwf	0x70
+     491: 0e 30        	movlw	0xe
+     492: f1 00        	movwf	0x71
+     493: 8e 31        	movlp	0xe
+     494: 6a 26        	call	0x66a
+     495: 84 31        	movlp	0x4
+; D:\yiming\00work\FR685_LIN_RX_V01.X\mcc_generated_files/eusart.c:114
+;     EUSART_SetOverrunErrorHandler(EUSART_DefaultOverrunErrorHandler);
+     496: 38 30        	movlw	0x38
+     497: f0 00        	movwf	0x70
+     498: 0e 30        	movlw	0xe
+     499: f1 00        	movwf	0x71
+     49a: 8e 31        	movlp	0xe
+     49b: 70 26        	call	0x670
+     49c: 84 31        	movlp	0x4
+; D:\yiming\00work\FR685_LIN_RX_V01.X\mcc_generated_files/eusart.c:115
+;     EUSART_SetErrorHandler(EUSART_DefaultErrorHandler);
+     49d: 34 30        	movlw	0x34
+     49e: f0 00        	movwf	0x70
+     49f: 0e 30        	movlw	0xe
+     4a0: f1 00        	movwf	0x71
+     4a1: 8e 31        	movlp	0xe
+     4a2: 64 26        	call	0x664
+     4a3: 84 31        	movlp	0x4
+; D:\yiming\00work\FR685_LIN_RX_V01.X\mcc_generated_files/eusart.c:117
+;     eusartRxLastError.status = 0;
+     4a4: 20 00        	movlb	0x0
+     4a5: c2 01        	clrf	0x42
+; D:\yiming\00work\FR685_LIN_RX_V01.X\mcc_generated_files/eusart.c:120
+;     eusartTxHead = 0;
+     4a6: c8 01        	clrf	0x48
+; D:\yiming\00work\FR685_LIN_RX_V01.X\mcc_generated_files/eusart.c:121
+;     eusartTxTail = 0;
+     4a7: c7 01        	clrf	0x47
+; D:\yiming\00work\FR685_LIN_RX_V01.X\mcc_generated_files/eusart.c:122
+;     eusartTxBufferRemaining = sizeof(eusartTxBuffer);
+     4a8: 08 30        	movlw	0x8
+     4a9: c6 00        	movwf	0x46
+; D:\yiming\00work\FR685_LIN_RX_V01.X\mcc_generated_files/eusart.c:124
+;     eusartRxHead = 0;
+     4aa: c5 01        	clrf	0x45
+; D:\yiming\00work\FR685_LIN_RX_V01.X\mcc_generated_files/eusart.c:125
+;     eusartRxTail = 0;
+     4ab: c4 01        	clrf	0x44
+; D:\yiming\00work\FR685_LIN_RX_V01.X\mcc_generated_files/eusart.c:126
+;     eusartRxCount = 0;
+     4ac: c3 01        	clrf	0x43
+; D:\yiming\00work\FR685_LIN_RX_V01.X\mcc_generated_files/eusart.c:129
+;     PIE1bits.RCIE = 1;
+     4ad: 21 00        	movlb	0x1
+     4ae: 91 16        	bsf	0x11, 0x5
+; D:\yiming\00work\FR685_LIN_RX_V01.X\mcc_generated_files/eusart.c:130
+; }
+     4af: 08 00        	return
+
+000004b0 <__ptext78>:
+; _EUSART_Receive_ISR():
+; D:\yiming\00work\FR685_LIN_RX_V01.X\mcc_generated_files/eusart.c:219
+;     eusartRxStatusBuffer[eusartRxHead].status = 0;
+     4b0: 20 00        	movlb	0x0
+     4b1: 45 08        	movf	0x45, w
+     4b2: 20 3e        	addlw	0x20, w
+     4b3: 86 00        	movwf	0x6
+     4b4: 87 01        	clrf	0x7
+     4b5: 81 01        	clrf	0x1
+; D:\yiming\00work\FR685_LIN_RX_V01.X\mcc_generated_files/eusart.c:221
+;     if(RCSTAbits.FERR){
+     4b6: 23 00        	movlb	0x3
+     4b7: 1d 1d        	btfss	0x1d, 0x2
+     4b8: ba 2c        	goto	0x4ba
+     4b9: bb 2c        	goto	0x4bb
+     4ba: c6 2c        	goto	0x4c6
+; D:\yiming\00work\FR685_LIN_RX_V01.X\mcc_generated_files/eusart.c:222
+;         eusartRxStatusBuffer[eusartRxHead].ferr = 1;
+     4bb: 20 00        	movlb	0x0
+     4bc: 45 08        	movf	0x45, w
+     4bd: 20 3e        	addlw	0x20, w
+     4be: 86 00        	movwf	0x6
+     4bf: 87 01        	clrf	0x7
+     4c0: 81 14        	bsf	0x1, 0x1
+; D:\yiming\00work\FR685_LIN_RX_V01.X\mcc_generated_files/eusart.c:223
+;         EUSART_FramingErrorHandler();
+     4c1: 37 08        	movf	0x37, w
+     4c2: 8a 00        	movwf	0xa
+     4c3: 36 08        	movf	0x36, w
+     4c4: 0a 00        	callw
+     4c5: 84 31        	movlp	0x4
+; D:\yiming\00work\FR685_LIN_RX_V01.X\mcc_generated_files/eusart.c:226
+;     if(RCSTAbits.OERR){
+     4c6: 23 00        	movlb	0x3
+     4c7: 9d 1c        	btfss	0x1d, 0x1
+     4c8: ca 2c        	goto	0x4ca
+     4c9: cb 2c        	goto	0x4cb
+     4ca: d6 2c        	goto	0x4d6
+; D:\yiming\00work\FR685_LIN_RX_V01.X\mcc_generated_files/eusart.c:227
+;         eusartRxStatusBuffer[eusartRxHead].oerr = 1;
+     4cb: 20 00        	movlb	0x0
+     4cc: 45 08        	movf	0x45, w
+     4cd: 20 3e        	addlw	0x20, w
+     4ce: 86 00        	movwf	0x6
+     4cf: 87 01        	clrf	0x7
+     4d0: 01 15        	bsf	0x1, 0x2
+; D:\yiming\00work\FR685_LIN_RX_V01.X\mcc_generated_files/eusart.c:228
+;         EUSART_OverrunErrorHandler();
+     4d1: 35 08        	movf	0x35, w
+     4d2: 8a 00        	movwf	0xa
+     4d3: 34 08        	movf	0x34, w
+     4d4: 0a 00        	callw
+     4d5: 84 31        	movlp	0x4
+; D:\yiming\00work\FR685_LIN_RX_V01.X\mcc_generated_files/eusart.c:231
+;     if(eusartRxStatusBuffer[eusartRxHead].status){
+     4d6: 20 00        	movlb	0x0
+     4d7: 45 08        	movf	0x45, w
+     4d8: 20 3e        	addlw	0x20, w
+     4d9: 86 00        	movwf	0x6
+     4da: 87 01        	clrf	0x7
+     4db: 01 08        	movf	0x1, w
+     4dc: 03 19        	btfsc	0x3, 0x2
+     4dd: df 2c        	goto	0x4df
+     4de: e0 2c        	goto	0x4e0
+     4df: e6 2c        	goto	0x4e6
+; D:\yiming\00work\FR685_LIN_RX_V01.X\mcc_generated_files/eusart.c:232
+;         EUSART_ErrorHandler();
+     4e0: 33 08        	movf	0x33, w
+     4e1: 8a 00        	movwf	0xa
+     4e2: 32 08        	movf	0x32, w
+     4e3: 0a 00        	callw
+     4e4: 84 31        	movlp	0x4
+; D:\yiming\00work\FR685_LIN_RX_V01.X\mcc_generated_files/eusart.c:233
+;     } else {
+     4e5: e9 2c        	goto	0x4e9
+; D:\yiming\00work\FR685_LIN_RX_V01.X\mcc_generated_files/eusart.c:234
+;         EUSART_RxDataHandler();
+     4e6: 87 31        	movlp	0x7
+     4e7: cc 27        	call	0x7cc
+     4e8: 84 31        	movlp	0x4
+; D:\yiming\00work\FR685_LIN_RX_V01.X\mcc_generated_files/eusart.c:238
+; }
+     4e9: 08 00        	return
+
+000004ea <__ptext3>:
+; __ptext3():
+; D:\yiming\00work\FR685_LIN_RX_V01.X/uart_rx_guard.c:62
+;     if (uartRxOverflow == true) {
+     4ea: 20 00        	movlb	0x0
+     4eb: 40 03        	decf	0x40, w
+     4ec: 03 1d        	btfss	0x3, 0x2
+     4ed: ef 2c        	goto	0x4ef
+     4ee: f0 2c        	goto	0x4f0
+     4ef: 1e 2d        	goto	0x51e
+; D:\yiming\00work\FR685_LIN_RX_V01.X/uart_rx_guard.c:63
+;         Is_RxOverflow = true;
+     4f0: 01 30        	movlw	0x1
+     4f1: f2 00        	movwf	0x72
+; D:\yiming\00work\FR685_LIN_RX_V01.X/uart_rx_guard.c:69
+;         while (EUSART_is_rx_ready()) {
+     4f2: f6 2c        	goto	0x4f6
+; D:\yiming\00work\FR685_LIN_RX_V01.X/uart_rx_guard.c:70
+;             (void) EUSART_Read();
+     4f3: 86 31        	movlp	0x6
+     4f4: 45 26        	call	0x645
+     4f5: 84 31        	movlp	0x4
+; D:\yiming\00work\FR685_LIN_RX_V01.X/uart_rx_guard.c:69
+;         while (EUSART_is_rx_ready()) {
+     4f6: 8e 31        	movlp	0xe
+     4f7: a4 26        	call	0x6a4
+     4f8: 84 31        	movlp	0x4
+     4f9: 00 3a        	xorlw	0x0
+     4fa: 03 1d        	btfss	0x3, 0x2
+     4fb: fd 2c        	goto	0x4fd
+     4fc: fe 2c        	goto	0x4fe
+     4fd: f3 2c        	goto	0x4f3
+; D:\yiming\00work\FR685_LIN_RX_V01.X/uart_rx_guard.c:73
+;         rxInterruptWasEnabled = (PIE1bits.RCIE != 0U);
+     4fe: 21 00        	movlb	0x1
+     4ff: 11 0e        	swapf	0x11, w
+     500: 89 0c        	rrf	0x9, f
+     501: 01 39        	andlw	0x1
+     502: f1 00        	movwf	0x71
+; D:\yiming\00work\FR685_LIN_RX_V01.X/uart_rx_guard.c:74
+;         PIE1bits.RCIE = 0U;
+     503: 91 12        	bcf	0x11, 0x5
+; D:\yiming\00work\FR685_LIN_RX_V01.X/uart_rx_guard.c:76
+;         if (RCSTAbits.OERR != 0U) {
+     504: 23 00        	movlb	0x3
+     505: 9d 1c        	btfss	0x1d, 0x1
+     506: 08 2d        	goto	0x508
+     507: 09 2d        	goto	0x509
+     508: 0e 2d        	goto	0x50e
+; D:\yiming\00work\FR685_LIN_RX_V01.X/uart_rx_guard.c:77
+;             RCSTAbits.CREN = 0U;
+     509: 1d 12        	bcf	0x1d, 0x4
+; D:\yiming\00work\FR685_LIN_RX_V01.X/uart_rx_guard.c:78
+;             RCSTAbits.CREN = 1U;
+     50a: 1d 16        	bsf	0x1d, 0x4
+     50b: 0e 2d        	goto	0x50e
+; D:\yiming\00work\FR685_LIN_RX_V01.X/uart_rx_guard.c:85
+;             uint8_t discardedData = RCREG;
+     50c: 23 00        	movlb	0x3
+     50d: 19 08        	movf	0x19, w
+; D:\yiming\00work\FR685_LIN_RX_V01.X/uart_rx_guard.c:84
+;         while (PIR1bits.RCIF != 0U) {
+     50e: 20 00        	movlb	0x0
+     50f: 91 1a        	btfsc	0x11, 0x5
+     510: 12 2d        	goto	0x512
+     511: 13 2d        	goto	0x513
+     512: 0c 2d        	goto	0x50c
+; D:\yiming\00work\FR685_LIN_RX_V01.X/uart_rx_guard.c:89
+;         uartRxOverflow = false;
+     513: c0 01        	clrf	0x40
+; D:\yiming\00work\FR685_LIN_RX_V01.X/uart_rx_guard.c:91
+;         PIE1bits.RCIE = rxInterruptWasEnabled ? 1U : 0U;
+     514: 71 08        	movf	0x71, w
+     515: 03 1d        	btfss	0x3, 0x2
+     516: 18 2d        	goto	0x518
+     517: 1b 2d        	goto	0x51b
+     518: 21 00        	movlb	0x1
+     519: 91 16        	bsf	0x11, 0x5
+     51a: 1d 2d        	goto	0x51d
+     51b: 21 00        	movlb	0x1
+     51c: 91 12        	bcf	0x11, 0x5
+; D:\yiming\00work\FR685_LIN_RX_V01.X/uart_rx_guard.c:92
+;     } else {
+     51d: 1f 2d        	goto	0x51f
+; D:\yiming\00work\FR685_LIN_RX_V01.X/uart_rx_guard.c:93
+;         Is_RxOverflow = false;
+     51e: f2 01        	clrf	0x72
+; D:\yiming\00work\FR685_LIN_RX_V01.X/uart_rx_guard.c:96
+;     return Is_RxOverflow;
+     51f: 72 08        	movf	0x72, w
+; D:\yiming\00work\FR685_LIN_RX_V01.X/uart_rx_guard.c:97
+; }
+     520: 08 00        	return
+
+00000521 <__ptext66>:
+; __ptext66():
+; D:\yiming\00work\FR685_LIN_RX_V01.X\mcc_generated_files\LINDrivers/lin_slave.c:358
+; uint8_t LIN_getChecksum(uint8_t length, uint8_t pid, uint8_t *data)
+     521: f5 00        	movwf	0x75
+; D:\yiming\00work\FR685_LIN_RX_V01.X\mcc_generated_files\LINDrivers/lin_slave.c:364
+;     uint16_t checksum = pid;
+     522: 70 08        	movf	0x70, w
+     523: f3 00        	movwf	0x73
+     524: f4 01        	clrf	0x74
+     525: 73 08        	movf	0x73, w
+     526: f7 00        	movwf	0x77
+     527: 74 08        	movf	0x74, w
+     528: f8 00        	movwf	0x78
+; D:\yiming\00work\FR685_LIN_RX_V01.X\mcc_generated_files\LINDrivers/lin_slave.c:366
+;     for (uint8_t i = 0; i < length; i++)
+     529: f6 01        	clrf	0x76
+     52a: 49 2d        	goto	0x549
+; D:\yiming\00work\FR685_LIN_RX_V01.X\mcc_generated_files\LINDrivers/lin_slave.c:368
+;         checksum = checksum + *data++;
+     52b: 71 08        	movf	0x71, w
+     52c: 86 00        	movwf	0x6
+     52d: 72 08        	movf	0x72, w
+     52e: 87 00        	movwf	0x7
+     52f: 01 08        	movf	0x1, w
+     530: 77 07        	addwf	0x77, w
+     531: f7 00        	movwf	0x77
+     532: 78 08        	movf	0x78, w
+     533: 03 18        	btfsc	0x3, 0x0
+     534: 78 0a        	incf	0x78, w
+     535: f8 00        	movwf	0x78
+     536: 01 30        	movlw	0x1
+     537: f1 07        	addwf	0x71, f
+     538: 00 30        	movlw	0x0
+     539: f2 3d        	addwfc	0x72, f
+; D:\yiming\00work\FR685_LIN_RX_V01.X\mcc_generated_files\LINDrivers/lin_slave.c:369
+;         if (checksum > 0xFF)
+     53a: 01 30        	movlw	0x1
+     53b: 78 02        	subwf	0x78, w
+     53c: 00 30        	movlw	0x0
+     53d: 03 19        	btfsc	0x3, 0x2
+     53e: 77 02        	subwf	0x77, w
+     53f: 03 1c        	btfss	0x3, 0x0
+     540: 42 2d        	goto	0x542
+     541: 43 2d        	goto	0x543
+     542: 47 2d        	goto	0x547
+; D:\yiming\00work\FR685_LIN_RX_V01.X\mcc_generated_files\LINDrivers/lin_slave.c:371
+;             checksum -= 0xFF;
+     543: ff 30        	movlw	0xff
+     544: f7 02        	subwf	0x77, f
+     545: 00 30        	movlw	0x0
+     546: f8 3b        	<unknown>
+; D:\yiming\00work\FR685_LIN_RX_V01.X\mcc_generated_files\LINDrivers/lin_slave.c:372
+;     }
+     547: 01 30        	movlw	0x1
+     548: f6 07        	addwf	0x76, f
+     549: 75 08        	movf	0x75, w
+     54a: 76 02        	subwf	0x76, w
+     54b: 03 1c        	btfss	0x3, 0x0
+     54c: 4e 2d        	goto	0x54e
+     54d: 4f 2d        	goto	0x54f
+     54e: 2b 2d        	goto	0x52b
+; D:\yiming\00work\FR685_LIN_RX_V01.X\mcc_generated_files\LINDrivers/lin_slave.c:373
+;     checksum = ~checksum;
+     54f: f7 09        	comf	0x77, f
+     550: f8 09        	comf	0x78, f
+; D:\yiming\00work\FR685_LIN_RX_V01.X\mcc_generated_files\LINDrivers/lin_slave.c:375
+;     return (uint8_t)checksum;
+     551: 77 08        	movf	0x77, w
+; D:\yiming\00work\FR685_LIN_RX_V01.X\mcc_generated_files\LINDrivers/lin_slave.c:376
+; }
+     552: 08 00        	return
+
+Disassembly of section text15:
+
+00000002 <__ptext15>:
+; _Clear_No_Call_Warning():
+; D:\yiming\00work\FR685_LIN_RX_V01.X/Warning_ignored.c:36
+; }
+       2: 08 00        	return
+
+Disassembly of section clrtext:
+
+00000e88 <clear_ram0>:
+; clear_ram0():
+     e88: 64 00        	tris	0x4
+     e89: 80 01        	clrf	0x0
+     e8a: 01 31        	addfsr	0, 0x1
+     e8b: 89 0b        	decfsz	0x9, f
+     e8c: 89 2e        	goto	0x689
+     e8d: 00 34        	retlw	0x0
